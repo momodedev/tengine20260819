@@ -1,0 +1,1 @@
+$ bash -o pipefail -c find\ /var/log\ /usr/local/nginx/logs\ /opt\ -maxdepth\ 5\ -type\ f\ \\\(\ -iname\ \'\*nginx\*\'\ -o\ -iname\ \'\*access\*.log\'\ -o\ -iname\ \'\*error\*.log\'\ \\\)\ -printf\ \'%TY-%Tm-%TdT%TH:%TM:%TS\ %s\ %p\\n\'\ 2\>/dev/null\ \|\ sort

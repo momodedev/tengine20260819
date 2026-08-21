@@ -1,0 +1,2 @@
+$ journalctl -u nginx --since 48\ hours\ ago --no-pager -o short-iso
+-- No entries --

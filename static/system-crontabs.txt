@@ -1,0 +1,56 @@
+$ bash -o pipefail -c $'\n    for file in /etc/crontab /var/spool/cron/* /etc/cron.d/*; do\n      [[ -f "$file" ]] || continue\n      printf "\\n===== %s =====\\n" "$file"\n      cat "$file"\n    done\n  '
+
+===== /etc/crontab =====
+SHELL=/bin/bash
+PATH=/sbin:/bin:/usr/sbin:/usr/bin
+MAILTO=root
+
+# For details see man 4 crontabs
+
+# Example of job definition:
+# .---------------- minute (0 - 59)
+# |  .------------- hour (0 - 23)
+# |  |  .---------- day of month (1 - 31)
+# |  |  |  .------- month (1 - 12) OR jan,feb,mar,apr ...
+# |  |  |  |  .---- day of week (0 - 6) (Sunday=0 or 7) OR sun,mon,tue,wed,thu,fri,sat
+# |  |  |  |  |
+# *  *  *  *  * user-name  command to be executed
+
+
+===== /var/spool/cron/root =====
+*/1 * * * * (/usr/sbin/ntpdate 0.centos.pool.ntp.org && /sbin/hwclock -w &>/dev/null)
+#02 04 * * * (/bin/bash /opt/huan/logUpload2s3.sh >/tmp/logUpload2s3_$(date +\%Y-\%m-\%d).log 2>&1)
+
+#clean nginx logs
+0 0 * * * /bin/sh /hwdata/ops/scripts/clean_log.sh > /dev/null 2>&1
+* * * * * /bin/sh /hwdata/ops/scripts/collect_nginxstatus.sh
+
+#count nginx 200
+0 5 * * * /bin/sh /hwdata/ops/scripts/count_uc_xxx.sh
+#30 4 * * * /bin/sh /hwdata/ops/scripts/count_2_oss.sh
+01 04 * * * (/bin/bash /hwdata/script/na-cisa-syslog-s3.sh >/tmp/na-cisa-syslog-s3_$(date +\%Y-\%m-\%d).log 2>&1)
+
+48 */2 * * * /bin/bash /etc/titanagent/agent_update_cron.sh >> /var/log/titanagent/check.o.log 2>> /var/log/titanagent/check.e.log
+*/2 * * * * /bin/bash /etc/titanagent/agent_update_exception_cron.sh >> /var/log/titanagent/check.o.log 2>> /var/log/titanagent/check.e.log
+*/2 * * * * /bin/bash /etc/titanagent/agent_monitor_cron.sh >> /var/log/titanagent/edog.o.log 2>> /var/log/titanagent/edog.e.log
+
+===== /etc/cron.d/0hourly =====
+# Run the hourly jobs
+SHELL=/bin/bash
+PATH=/sbin:/bin:/usr/sbin:/usr/bin
+MAILTO=root
+01 * * * * root run-parts /etc/cron.hourly
+
+===== /etc/cron.d/nginx =====
+#clean nginx logs
+0 0 * * * root /bin/sh /hwdata/ops/scripts/clean_log.sh > /dev/null 2>&1
+#collect nginx status
+* * * * * root /bin/sh /hwdata/ops/scripts/collect_nginxstatus.sh
+
+===== /etc/cron.d/sysstat =====
+# Run system activity accounting tool every 10 minutes
+*/10 * * * * root /usr/lib64/sa/sa1 1 1
+# 0 * * * * root /usr/lib64/sa/sa1 600 6 &
+# Generate a daily summary of process accounting at 23:53
+53 23 * * * root /usr/lib64/sa/sa2 -A
+

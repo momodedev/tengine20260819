@@ -1,0 +1,3 @@
+$ vgs -a
+  VG   #PV #LV #SN Attr   VSize  VFree  
+  hwvg   2   1   0 wz--n- 99.99g 116.00m

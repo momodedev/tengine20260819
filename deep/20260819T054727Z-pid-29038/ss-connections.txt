@@ -1,0 +1,10 @@
+$ bash -o pipefail -c ss\ -antp\ 2\>\&1\ \|\ grep\ -F\ \'pid=29038\,\'\ \|\|\ true
+LISTEN     0      511          *:80                       *:*                   users:(("nginx",pid=29038,fd=6),("nginx",pid=29021,fd=6),("nginx",pid=28982,fd=6),("nginx",pid=28954,fd=6),("nginx",pid=6570,fd=6))
+LISTEN     0      511          *:88                       *:*                   users:(("nginx",pid=29038,fd=7),("nginx",pid=29021,fd=7),("nginx",pid=28982,fd=7),("nginx",pid=28954,fd=7),("nginx",pid=6570,fd=7))
+LISTEN     0      511          *:443                      *:*                   users:(("nginx",pid=29038,fd=5),("nginx",pid=29021,fd=5),("nginx",pid=28982,fd=5),("nginx",pid=28954,fd=5),("nginx",pid=6570,fd=5))
+CLOSE-WAIT 533    0      10.69.3.26:80                 10.69.8.29:36020               users:(("nginx",pid=29038,fd=8))
+CLOSE-WAIT 1      0      10.69.3.26:80                 10.69.8.10:25728               users:(("nginx",pid=29038,fd=19))
+CLOSE-WAIT 1098   0      10.69.3.26:80                 10.69.8.9:33816               users:(("nginx",pid=29038,fd=21))
+CLOSE-WAIT 897    0      10.69.3.26:80                 10.69.8.29:28072               users:(("nginx",pid=29038,fd=22))
+CLOSE-WAIT 340    0      10.69.3.26:12268              10.69.3.37:80                  users:(("nginx",pid=29038,fd=14))
+CLOSE-WAIT 1      0      10.69.3.26:80                 10.69.8.8:34146               users:(("nginx",pid=29038,fd=4))

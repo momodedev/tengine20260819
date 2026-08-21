@@ -1,0 +1,6 @@
+$ systemctl list-timers --all --no-pager
+NEXT                         LEFT          LAST                         PASSED  UNIT                         ACTIVATES
+Wed 2026-08-19 09:12:52 UTC  3h 25min left Tue 2026-08-18 09:12:52 UTC  20h ago systemd-tmpfiles-clean.timer systemd-tmpfiles-clean.service
+n/a                          n/a           n/a                          n/a     systemd-readahead-done.timer systemd-readahead-done.service
+
+2 timers listed.

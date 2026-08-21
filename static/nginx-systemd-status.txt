@@ -1,0 +1,2 @@
+$ systemctl status nginx --no-pager -l
+Unit nginx.service could not be found.

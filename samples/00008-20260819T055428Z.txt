@@ -1,0 +1,504 @@
+===== TIMESTAMP =====
+2026-08-19T05:54:28Z
+ 05:54:28 up 34 days, 20:57,  3 users,  load average: 1.00, 1.01, 1.05
+
+===== LOAD =====
+1.00 1.01 1.05 3/271 30121
+
+===== MEMORY =====
+              total        used        free      shared  buff/cache   available
+Mem:           7821        3382         176         780        4262        3352
+Swap:          4095         562        3533
+NAME  TYPE SIZE   USED PRIO
+/SWAP file   4G 562.7M   -2
+MemTotal:        8009036 kB
+MemFree:          180052 kB
+MemAvailable:    3432060 kB
+Buffers:            2244 kB
+Cached:          4139192 kB
+SwapCached:         8064 kB
+Active:          6021028 kB
+Inactive:        1068084 kB
+SwapTotal:       4194300 kB
+SwapFree:        3618132 kB
+Dirty:               248 kB
+Writeback:             0 kB
+AnonPages:       2941136 kB
+Mapped:           161220 kB
+Shmem:            799028 kB
+Slab:             527840 kB
+SReclaimable:     223688 kB
+SUnreclaim:       304152 kB
+
+===== VMSTAT KEY COUNTERS =====
+nr_dirty 62
+nr_writeback 0
+pswpin 2703940
+pswpout 34724759
+pgfault 9862013813
+pgmajfault 1343666
+allocstall 12737
+
+===== PROCESSES BY RSS =====
+  PID  PPID USER                      STARTED ELAPSED PSR STAT %CPU %MEM   RSS    VSZ NLWP CMD
+29038  6570 root     Wed Aug 19 01:22:49 2026   16299   1 R    43.1 35.5 2843220 3335244 1 nginx: worker process
+28982  6570 root     Wed Aug 19 01:22:28 2026   16320   0 S     0.5  2.0 167496 659760   1 nginx: worker process
+29021  6570 root     Wed Aug 19 01:22:42 2026   16306   0 S     1.1  2.0 167492 659888   1 nginx: worker process
+28954  6570 root     Wed Aug 19 01:22:20 2026   16328   3 S     0.1  2.0 166728 660024   1 nginx: worker process
+10291  6570 root     Thu Aug  6 02:52:31 2026 1134117   3 S     0.0  0.8 69104 614944    1 nginx: cache manager process
+ 1829     1 root     Wed Jul 15 08:58:01 2026 3012987   3 Tl    0.5  0.5 44900 752404   49 ./titanagent -d -b /etc/titanagent
+  508     1 root     Wed Jul 15 08:57:32 2026 3013016   3 Ss    0.0  0.4 36412  80404    1 /usr/lib/systemd/systemd-journald
+ 1294     1 root     Wed Jul 15 08:57:40 2026 3013008   0 Ssl   0.0  0.2 20300 568656    3 /usr/sbin/rsyslogd -n
+12753  1296 root     Mon Aug 10 23:53:25 2026  712863   0 Sl    0.2  0.2 17496 540000    5 /usr/bin/python -u bin/WALinuxAgent-2.16.0.2-py3.12.egg -run-exthandlers
+22627 22988 root     Wed Aug 19 05:21:09 2026    1999   3 Ss    0.0  0.0  5560 161012    1 sshd: chenzhanhong [priv]
+22681 22645 root     Wed Aug 19 05:21:15 2026    1993   3 S     0.0  0.0  4660 241372    1 sudo su -
+25759 25720 root     Wed Aug 19 05:36:47 2026    1061   1 S     0.0  0.0  4660 241372    1 sudo su -
+28229 28193 root     Wed Aug 19 05:47:39 2026     409   3 S     0.0  0.0  4660 241372    1 sudo su -
+27976 25761 root     Wed Aug 19 05:47:23 2026     425   2 S+    0.0  0.0  4656 241372    1 sudo bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+24839  1219 postfix  Wed Aug 19 05:32:00 2026    1348   2 S     0.0  0.0  4652  89960    1 local -t unix
+28371  1219 postfix  Wed Aug 19 05:48:00 2026     388   3 S     0.0  0.0  4652  89960    1 local -t unix
+24044  1219 postfix  Wed Aug 19 05:28:00 2026    1588   3 S     0.0  0.0  4144  90000    1 cleanup -z -t unix -u
+26278  1219 postfix  Wed Aug 19 05:39:08 2026     920   2 S     0.0  0.0  4108  89856    1 trivial-rewrite -n rewrite -t unix -u
+27148  1219 postfix  Wed Aug 19 05:43:00 2026     688   3 S     0.0  0.0  4088  89892    1 bounce -z -t unix -u
+28608  1219 postfix  Wed Aug 19 05:48:41 2026     347   3 S     0.0  0.0  4084  89852    1 pickup -l -t unix -u
+29741  1219 postfix  Wed Aug 19 05:53:00 2026      88   3 S     0.0  0.0  4084  89892    1 bounce -z -t unix -u
+    1     0 root     Wed Jul 15 08:57:28 2026 3013020   0 Ss    0.0  0.0  2960 191260    1 /usr/lib/systemd/systemd --switched-root --system --deserialize 21
+22644 22627 chenzha+ Wed Aug 19 05:21:12 2026    1996   2 S     0.0  0.0  2548 161012    1 sshd: chenzhanhong@pts/0,pts/1,pts/2
+22682 22681 root     Wed Aug 19 05:21:15 2026    1993   3 S     0.0  0.0  2352 191884    1 su -
+25760 25759 root     Wed Aug 19 05:36:47 2026    1061   3 S     0.0  0.0  2352 191884    1 su -
+28230 28229 root     Wed Aug 19 05:47:39 2026     409   3 S     0.0  0.0  2352 191884    1 su -
+22683 22682 root     Wed Aug 19 05:21:15 2026    1993   1 S+    0.0  0.0  2260 115640    1 -bash
+30126 27977 root     Wed Aug 19 05:54:28 2026       0   2 R+    0.0  0.0  2208 155756    1 ps -eo pid,ppid,user,lstart,etimes,psr,stat,pcpu,pmem,rss,vsz,nlwp,cmd --sort=-rss
+25761 25760 root     Wed Aug 19 05:36:47 2026    1061   3 S     0.0  0.0  2200 115640    1 -bash
+28231 28230 root     Wed Aug 19 05:47:39 2026     409   2 S+    0.0  0.0  2160 115636    1 -bash
+22645 22644 chenzha+ Wed Aug 19 05:21:13 2026    1995   3 Ss    0.0  0.0  1928 115544    1 -bash
+28193 22644 chenzha+ Wed Aug 19 05:47:37 2026     411   2 Ss    0.0  0.0  1928 115544    1 -bash
+25720 22644 chenzha+ Wed Aug 19 05:36:46 2026    1062   1 Ss    0.0  0.0  1924 115544    1 -bash
+28079 28073 root     Wed Aug 19 05:47:27 2026     421   2 S     0.0  0.0  1860 351916    1 journalctl -kf --no-pager -o short-iso
+27977 27976 root     Wed Aug 19 05:47:23 2026     425   2 S+    0.0  0.0  1844 113420    1 bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+28062 28061 root     Wed Aug 19 05:47:27 2026     421   3 S+    0.0  0.0  1408 152704    1 vmstat 60 10
+28068 28065 root     Wed Aug 19 05:47:27 2026     421   0 S+    0.0  0.0  1264 108524    1 pidstat -druw -p ALL 60 10
+ 1291     1 root     Wed Jul 15 08:57:40 2026 3013008   0 Ss    0.0  0.0  1152 228332    1 /usr/sbin/snmpd -LS0-6d -f
+  721     1 root     Wed Jul 15 08:57:35 2026 3013013   2 Ss    0.0  0.0  1068  26616    1 /usr/lib/systemd/systemd-logind
+  724     1 polkitd  Wed Jul 15 08:57:35 2026 3013013   0 Ssl   0.0  0.0  1040 612360    7 /usr/lib/polkit-1/polkitd --no-debug
+29509 29504 zabbix   Wed Jul 15 11:28:48 2026 3003940   0 S     0.0  0.0  1008  81260    1 /usr/sbin/zabbix_agentd: active checks #1 [idle 1 sec]
+  725     1 dbus     Wed Jul 15 08:57:35 2026 3013013   2 Ss    0.0  0.0   996  58220    1 /usr/bin/dbus-daemon --system --address=systemd: --nofork --nopidfile --systemd-activation
+28076 28070 root     Wed Aug 19 05:47:27 2026     421   0 S+    0.0  0.0   932 113316    1 sadc 60 11 -z
+28084 28081 root     Wed Aug 19 05:47:27 2026     421   0 S+    0.0  0.0   928 113316    1 sadc 60 11 -z
+28080 28063 root     Wed Aug 19 05:47:27 2026     421   0 S+    0.0  0.0   852 108100    1 iostat -xz 60 10
+28066 28064 root     Wed Aug 19 05:47:27 2026     421   0 S+    0.0  0.0   832 108088    1 mpstat -P ALL 60 10
+28063 27977 root     Wed Aug 19 05:47:27 2026     421   0 S+    0.0  0.0   772 113420    1 bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+28071 27977 root     Wed Aug 19 05:47:27 2026     421   2 S+    0.0  0.0   772 113420    1 bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+28064 27977 root     Wed Aug 19 05:47:27 2026     421   2 S+    0.0  0.0   768 113420    1 bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+28065 27977 root     Wed Aug 19 05:47:27 2026     421   3 S+    0.0  0.0   768 113420    1 bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+28067 27977 root     Wed Aug 19 05:47:27 2026     421   2 S+    0.0  0.0   768 113420    1 bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+28069 27977 root     Wed Aug 19 05:47:27 2026     421   0 S+    0.0  0.0   768 113420    1 bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+28061 27977 root     Wed Aug 19 05:47:27 2026     421   2 S+    0.0  0.0   764 113420    1 bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+28072 27977 root     Wed Aug 19 05:47:27 2026     421   3 S+    0.0  0.0   764 113420    1 bash collect-tengine-guest-diagnostics.sh 600 60 /var/tmp
+ 1835  1829 root     Wed Jul 15 08:58:01 2026 3012987   2 S<l   0.0  0.0   756  87744    2 titan_monitor -p 1829 -l 50 -c 150 -g 0 -b /etc/titanagent
+28070 28067 root     Wed Aug 19 05:47:27 2026     421   2 S+    0.0  0.0   732 108140    1 sar -u -P ALL 60 10
+28081 28069 root     Wed Aug 19 05:47:27 2026     421   2 S+    0.0  0.0   732 108140    1 sar -r -S -W -B 60 10
+ 1101     1 root     Wed Jul 15 08:57:39 2026 3013009   2 Ssl   0.0  0.0   724 574280    5 /usr/bin/python2 -Es /usr/sbin/tuned -l -P
+29505 29504 zabbix   Wed Jul 15 11:28:48 2026 3003940   3 S     0.0  0.0   704  81112    1 /usr/sbin/zabbix_agentd: collector [idle 1 sec]
+ 6570     1 root     Fri Jul 17 09:29:28 2026 2838300   3 Ss    0.0  0.0   684 615072    1 nginx: master process /hwdata/app/tengine/sbin/nginx
+28073 28071 root     Wed Aug 19 05:47:27 2026     421   2 S     0.0  0.0   676 112324    1 timeout 600s journalctl -kf --no-pager -o short-iso
+28075 28072 root     Wed Aug 19 05:47:27 2026     421   3 S     0.0  0.0   676 112324    1 timeout 600s tail -F /var/log/messages
+  757     1 chrony   Wed Jul 15 08:57:35 2026 3013013   0 S     0.0  0.0   636 117808    1 /usr/sbin/chronyd
+28078 28075 root     Wed Aug 19 05:47:27 2026     421   3 S     0.0  0.0   616 108096    1 tail -F /var/log/messages
+  552     1 root     Wed Jul 15 08:57:32 2026 3013016   2 Ss    0.0  0.0   568  45352    1 /usr/lib/systemd/systemd-udevd
+  537     1 root     Wed Jul 15 08:57:32 2026 3013016   3 Ss    0.0  0.0   536 272304    1 /usr/sbin/lvmetad -f
+ 1231  1219 postfix  Wed Jul 15 08:57:40 2026 3013008   0 S     0.0  0.0   500  90028    1 qmgr -l -t unix -u
+ 1314     1 root     Wed Jul 15 08:57:40 2026 3013008   3 Ss    0.0  0.0   424 126420    1 /usr/sbin/crond -n
+  737     1 root     Wed Jul 15 08:57:35 2026 3013013   0 Ss    0.0  0.0   404  21540    1 /usr/sbin/irqbalance --foreground
+  694     1 root     Wed Jul 15 08:57:35 2026 3013013   0 S<sl  0.0  0.0   280  55532    2 /sbin/auditd
+22988     1 root     Mon Jul 20 07:07:54 2026 2587594   0 Ss    0.0  0.0   272 112940    1 /usr/sbin/sshd -D
+ 1219     1 root     Wed Jul 15 08:57:40 2026 3013008   2 Ss    0.0  0.0   228  89748    1 /usr/libexec/postfix/master -w
+  728     1 rpc      Wed Jul 15 08:57:35 2026 3013013   2 Ss    0.0  0.0    60  69256    1 /sbin/rpcbind -w
+29504     1 zabbix   Wed Jul 15 11:28:48 2026 3003940   2 S     0.0  0.0    32  81112    1 /usr/sbin/zabbix_agentd -c /etc/zabbix/zabbix_agentd.conf
+29506 29504 zabbix   Wed Jul 15 11:28:48 2026 3003940   1 S     0.0  0.0    28  81112    1 /usr/sbin/zabbix_agentd: listener #1 [waiting for connection]
+29507 29504 zabbix   Wed Jul 15 11:28:48 2026 3003940   0 S     0.0  0.0    28  81112    1 /usr/sbin/zabbix_agentd: listener #2 [waiting for connection]
+29508 29504 zabbix   Wed Jul 15 11:28:48 2026 3003940   0 S     0.0  0.0    28  81112    1 /usr/sbin/zabbix_agentd: listener #3 [waiting for connection]
+ 1594     1 root     Wed Jul 15 08:57:41 2026 3013007   0 Ss+   0.0  0.0     8 110208    1 /sbin/agetty --keep-baud 115200,38400,9600 ttyS0 vt220
+ 1595     1 root     Wed Jul 15 08:57:41 2026 3013007   0 Ss+   0.0  0.0     8 110208    1 /sbin/agetty --noclear tty1 linux
+ 1043     1 root     Wed Jul 15 08:57:39 2026 3013009   3 Ss    0.0  0.0     4 102944    1 /sbin/dhclient -1 -q -lf /var/lib/dhclient/dhclient--eth0.lease -pf /var/run/dhclient-eth0.pid -H ip-10-2-1-119 eth0
+ 1296     1 root     Wed Jul 15 08:57:40 2026 3013008   0 Ss    0.0  0.0     4 242172    1 /usr/bin/python -u /usr/sbin/waagent -daemon
+    2     0 root     Wed Jul 15 08:57:28 2026 3013020   1 S     0.0  0.0     0      0    1 [kthreadd]
+    4     2 root     Wed Jul 15 08:57:28 2026 3013020   0 S<    0.0  0.0     0      0    1 [kworker/0:0H]
+    6     2 root     Wed Jul 15 08:57:28 2026 3013020   0 S     0.0  0.0     0      0    1 [ksoftirqd/0]
+    7     2 root     Wed Jul 15 08:57:28 2026 3013020   0 S     0.0  0.0     0      0    1 [migration/0]
+    8     2 root     Wed Jul 15 08:57:28 2026 3013020   0 S     0.0  0.0     0      0    1 [rcu_bh]
+    9     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S     0.1  0.0     0      0    1 [rcu_sched]
+   10     2 root     Wed Jul 15 08:57:28 2026 3013020   0 S<    0.0  0.0     0      0    1 [lru-add-drain]
+   11     2 root     Wed Jul 15 08:57:28 2026 3013020   0 S     0.0  0.0     0      0    1 [watchdog/0]
+   12     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S     0.0  0.0     0      0    1 [watchdog/1]
+   13     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S     0.0  0.0     0      0    1 [migration/1]
+   14     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S     0.0  0.0     0      0    1 [ksoftirqd/1]
+   16     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S<    0.0  0.0     0      0    1 [kworker/1:0H]
+   17     2 root     Wed Jul 15 08:57:28 2026 3013020   2 S     0.0  0.0     0      0    1 [watchdog/2]
+   18     2 root     Wed Jul 15 08:57:28 2026 3013020   2 S     0.0  0.0     0      0    1 [migration/2]
+   19     2 root     Wed Jul 15 08:57:28 2026 3013020   2 S     0.0  0.0     0      0    1 [ksoftirqd/2]
+   21     2 root     Wed Jul 15 08:57:28 2026 3013020   2 S<    0.0  0.0     0      0    1 [kworker/2:0H]
+   22     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S     0.0  0.0     0      0    1 [watchdog/3]
+   23     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S     0.0  0.0     0      0    1 [migration/3]
+   24     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S     0.0  0.0     0      0    1 [ksoftirqd/3]
+   26     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S<    0.0  0.0     0      0    1 [kworker/3:0H]
+   28     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S     0.0  0.0     0      0    1 [kdevtmpfs]
+   29     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S<    0.0  0.0     0      0    1 [netns]
+   30     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S     0.0  0.0     0      0    1 [khungtaskd]
+   31     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S<    0.0  0.0     0      0    1 [writeback]
+   32     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S<    0.0  0.0     0      0    1 [kintegrityd]
+   33     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S<    0.0  0.0     0      0    1 [bioset]
+   34     2 root     Wed Jul 15 08:57:28 2026 3013020   0 S<    0.0  0.0     0      0    1 [bioset]
+   35     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S<    0.0  0.0     0      0    1 [bioset]
+   36     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S<    0.0  0.0     0      0    1 [kblockd]
+   37     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S<    0.0  0.0     0      0    1 [md]
+   38     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S<    0.0  0.0     0      0    1 [edac-poller]
+   39     2 root     Wed Jul 15 08:57:28 2026 3013020   1 S<    0.0  0.0     0      0    1 [watchdogd]
+   46     2 root     Wed Jul 15 08:57:28 2026 3013020   0 S     0.0  0.0     0      0    1 [kswapd0]
+   47     2 root     Wed Jul 15 08:57:28 2026 3013020   3 SN    0.0  0.0     0      0    1 [ksmd]
+   48     2 root     Wed Jul 15 08:57:28 2026 3013020   2 SN    0.0  0.0     0      0    1 [khugepaged]
+   49     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S<    0.0  0.0     0      0    1 [crypto]
+   57     2 root     Wed Jul 15 08:57:28 2026 3013020   3 S<    0.0  0.0     0      0    1 [kthrotld]
+   59     2 root     Wed Jul 15 08:57:29 2026 3013019   3 S<    0.0  0.0     0      0    1 [kmpath_rdacd]
+   60     2 root     Wed Jul 15 08:57:29 2026 3013019   3 S<    0.0  0.0     0      0    1 [kaluad]
+   61     2 root     Wed Jul 15 08:57:29 2026 3013019   3 S<    0.0  0.0     0      0    1 [kpsmoused]
+   63     2 root     Wed Jul 15 08:57:29 2026 3013019   3 S<    0.0  0.0     0      0    1 [ipv6_addrconf]
+   77     2 root     Wed Jul 15 08:57:29 2026 3013019   1 S<    0.0  0.0     0      0    1 [deferwq]
+  127     2 root     Wed Jul 15 08:57:29 2026 3013019   2 S     0.0  0.0     0      0    1 [kauditd]
+  226     2 root     Wed Jul 15 08:57:29 2026 3013019   1 S<    0.0  0.0     0      0    1 [rpciod]
+  227     2 root     Wed Jul 15 08:57:29 2026 3013019   1 S<    0.0  0.0     0      0    1 [xprtiod]
+  304     2 root     Wed Jul 15 08:57:29 2026 3013019   2 S<    0.0  0.0     0      0    1 [hv_vmbus_con]
+  305     2 root     Wed Jul 15 08:57:29 2026 3013019   2 S<    0.0  0.0     0      0    1 [hv_pri_chan]
+  306     2 root     Wed Jul 15 08:57:29 2026 3013019   2 S<    0.0  0.0     0      0    1 [hv_sub_chan]
+  309     2 root     Wed Jul 15 08:57:29 2026 3013019   0 S<    0.0  0.0     0      0    1 [ata_sff]
+  311     2 root     Wed Jul 15 08:57:29 2026 3013019   0 S     0.0  0.0     0      0    1 [scsi_eh_0]
+  312     2 root     Wed Jul 15 08:57:29 2026 3013019   1 S<    0.0  0.0     0      0    1 [scsi_tmf_0]
+  313     2 root     Wed Jul 15 08:57:29 2026 3013019   2 S     0.0  0.0     0      0    1 [scsi_eh_1]
+  314     2 root     Wed Jul 15 08:57:29 2026 3013019   1 S<    0.0  0.0     0      0    1 [scsi_tmf_1]
+  317     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S     0.0  0.0     0      0    1 [scsi_eh_2]
+  318     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [scsi_tmf_2]
+  319     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [storvsc_error_w]
+  322     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S     0.0  0.0     0      0    1 [scsi_eh_3]
+  323     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [scsi_tmf_3]
+  324     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [storvsc_error_w]
+  325     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S     0.0  0.0     0      0    1 [scsi_eh_4]
+  326     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [scsi_tmf_4]
+  327     2 root     Wed Jul 15 08:57:30 2026 3013018   0 S<    0.0  0.0     0      0    1 [storvsc_error_w]
+  388     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [bioset]
+  389     2 root     Wed Jul 15 08:57:30 2026 3013018   1 S<    0.0  0.0     0      0    1 [xfsalloc]
+  390     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [xfs_mru_cache]
+  391     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [xfs-buf/sda1]
+  392     2 root     Wed Jul 15 08:57:30 2026 3013018   0 S<    0.0  0.0     0      0    1 [xfs-data/sda1]
+  393     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [xfs-conv/sda1]
+  394     2 root     Wed Jul 15 08:57:30 2026 3013018   2 S<    0.0  0.0     0      0    1 [xfs-cil/sda1]
+  395     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [xfs-reclaim/sda]
+  396     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [xfs-log/sda1]
+  397     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S<    0.0  0.0     0      0    1 [xfs-eofblocks/s]
+  398     2 root     Wed Jul 15 08:57:30 2026 3013018   3 S     0.0  0.0     0      0    1 [xfsaild/sda1]
+  399     2 root     Wed Jul 15 08:57:30 2026 3013018   0 S<    0.0  0.0     0      0    1 [kworker/0:1H]
+  601     2 root     Wed Jul 15 08:57:33 2026 3013015   3 S<    0.0  0.0     0      0    1 [kvm-irqfd-clean]
+  602     2 root     Wed Jul 15 08:57:33 2026 3013015   3 S<    0.0  0.0     0      0    1 [nfit]
+  612     2 root     Wed Jul 15 08:57:33 2026 3013015   3 S     0.0  0.0     0      0    1 [hv_balloon]
+  645     2 root     Wed Jul 15 08:57:33 2026 3013015   1 S<    0.0  0.0     0      0    1 [mlx5_healtha7ab]
+  646     2 root     Wed Jul 15 08:57:33 2026 3013015   1 S<    0.0  0.0     0      0    1 [mlx5_cmd_a7ab:0]
+  647     2 root     Wed Jul 15 08:57:33 2026 3013015   1 S<    0.0  0.0     0      0    1 [mlx5_page_alloc]
+  649     2 root     Wed Jul 15 08:57:34 2026 3013014   1 S<    0.0  0.0     0      0    1 [mlx5_fc]
+  651     2 root     Wed Jul 15 08:57:34 2026 3013014   0 S<    0.0  0.0     0      0    1 [mlx5e]
+  652     2 root     Wed Jul 15 08:57:34 2026 3013014   2 S<    0.0  0.0     0      0    1 [ib-comp-wq]
+  653     2 root     Wed Jul 15 08:57:34 2026 3013014   1 S<    0.0  0.0     0      0    1 [kworker/u9:0]
+  654     2 root     Wed Jul 15 08:57:34 2026 3013014   1 S<    0.0  0.0     0      0    1 [ib-comp-unb-wq]
+  655     2 root     Wed Jul 15 08:57:34 2026 3013014   1 S<    0.0  0.0     0      0    1 [ib_mcast]
+  656     2 root     Wed Jul 15 08:57:34 2026 3013014   0 S<    0.0  0.0     0      0    1 [ib_nl_sa_wq]
+  657     2 root     Wed Jul 15 08:57:34 2026 3013014   0 S<    0.0  0.0     0      0    1 [mlx5e_arfs]
+  660     2 root     Wed Jul 15 08:57:34 2026 3013014   3 S<    0.0  0.0     0      0    1 [mkey_cache]
+  661     2 root     Wed Jul 15 08:57:34 2026 3013014   0 S<    0.0  0.0     0      0    1 [kdmflush]
+  662     2 root     Wed Jul 15 08:57:34 2026 3013014   1 S<    0.0  0.0     0      0    1 [bioset]
+  668     2 root     Wed Jul 15 08:57:35 2026 3013013   0 S<    0.0  0.0     0      0    1 [xfs-buf/dm-0]
+  669     2 root     Wed Jul 15 08:57:35 2026 3013013   1 S<    0.0  0.0     0      0    1 [xfs-data/dm-0]
+  670     2 root     Wed Jul 15 08:57:35 2026 3013013   0 S<    0.0  0.0     0      0    1 [xfs-conv/dm-0]
+  671     2 root     Wed Jul 15 08:57:35 2026 3013013   2 S<    0.0  0.0     0      0    1 [xfs-cil/dm-0]
+  672     2 root     Wed Jul 15 08:57:35 2026 3013013   0 S<    0.0  0.0     0      0    1 [xfs-reclaim/dm-]
+  673     2 root     Wed Jul 15 08:57:35 2026 3013013   1 S<    0.0  0.0     0      0    1 [xfs-log/dm-0]
+  674     2 root     Wed Jul 15 08:57:35 2026 3013013   1 S<    0.0  0.0     0      0    1 [xfs-eofblocks/d]
+  675     2 root     Wed Jul 15 08:57:35 2026 3013013   3 S     0.0  0.0     0      0    1 [xfsaild/dm-0]
+  740     2 root     Wed Jul 15 08:57:35 2026 3013013   2 S<    0.0  0.0     0      0    1 [kworker/2:1H]
+  741     2 root     Wed Jul 15 08:57:35 2026 3013013   3 S<    0.0  0.0     0      0    1 [kworker/3:1H]
+  769     1 root     Wed Jul 15 08:57:35 2026 3013013   1 Ssl   0.0  0.0     0 195208    6 /usr/sbin/gssproxy -D
+ 1614     2 root     Wed Jul 15 08:57:42 2026 3013006   1 S<    0.0  0.0     0      0    1 [kworker/1:1H]
+23107     2 root     Wed Aug 19 05:22:56 2026    1892   2 S     0.0  0.0     0      0    1 [kworker/u8:3]
+23960     2 root     Wed Aug 19 05:27:56 2026    1592   3 S     0.0  0.0     0      0    1 [kworker/u8:0]
+24216     2 root     Wed Aug 19 05:28:57 2026    1531   0 S     0.0  0.0     0      0    1 [kworker/0:1]
+24817     2 root     Wed Aug 19 05:32:00 2026    1348   3 S     0.0  0.0     0      0    1 [kworker/3:0]
+25795     2 root     Wed Aug 19 05:36:51 2026    1057   2 S     0.0  0.0     0      0    1 [kworker/2:3]
+26341     2 root     Wed Aug 19 01:10:00 2026   17068   1 S     0.0  0.0     0      0    1 [kworker/1:2]
+26740     2 root     Wed Aug 19 05:41:08 2026     800   1 S     0.0  0.0     0      0    1 [kworker/1:1]
+26867     2 root     Wed Aug 19 05:41:52 2026     756   2 S     0.0  0.0     0      0    1 [kworker/2:2]
+27472     2 root     Wed Aug 19 05:44:33 2026     595   0 S     0.0  0.0     0      0    1 [kworker/0:2]
+27861     2 root     Wed Aug 19 05:46:53 2026     455   2 S     0.0  0.0     0      0    1 [kworker/2:1]
+28016     2 root     Wed Aug 19 05:47:23 2026     425   3 S     0.0  0.0     0      0    1 [kworker/3:3]
+28953     2 root     Wed Aug 19 05:50:01 2026     267   3 S     0.0  0.0     0      0    1 [kworker/u8:1]
+28956     2 root     Wed Aug 19 05:50:02 2026     266   0 S     0.0  0.0     0      0    1 [kworker/0:0]
+29387     2 root     Wed Aug 19 05:51:54 2026     154   2 S     0.0  0.0     0      0    1 [kworker/2:0]
+29742     2 root     Wed Aug 19 05:53:00 2026      88   3 S     0.0  0.0     0      0    1 [kworker/3:1]
+30004     2 root     Wed Aug 19 05:54:00 2026      28   1 S     0.0  0.0     0      0    1 [kworker/1:0]
+
+===== THREADS BY CPU =====
+  PID  PPID   LWP PSR STAT %CPU %MEM   RSS COMMAND         WCHAN
+29038  6570 29038   1 R    43.1 35.5 2843220 nginx         -
+ 1829     1  1829   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1830   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1837   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1838   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1839   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1840   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1841   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1842   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1843   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1844   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1845   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1846   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1848   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1849   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1850   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1851   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1852   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1  1853   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18572   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18573   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18574   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18575   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18576   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18578   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18580   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18581   0 Tl    0.1  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18582   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18583   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18586   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18587   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18588   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18589   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18593   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18594   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18595   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18596   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18597   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18598   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18599   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18600   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18601   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18602   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18605   0 Tl    0.1  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18606   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18607   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18608   0 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18610   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18611   2 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+ 1829     1 18612   3 Tl    0.0  0.5 44900 titanagent      do_signal_stop
+12753  1296 12753   0 Sl    0.1  0.2 17496 python          poll_schedule_timeout
+12753  1296 12808   0 Sl    0.0  0.2 17496 python          poll_schedule_timeout
+12753  1296 12810   2 Sl    0.0  0.2 17496 python          poll_schedule_timeout
+12753  1296 12811   3 Sl    0.0  0.2 17496 python          poll_schedule_timeout
+12753  1296 12814   2 Sl    0.0  0.2 17496 python          poll_schedule_timeout
+  694     1   694   0 S<sl  0.0  0.0   280 auditd          ep_poll
+  694     1   695   3 S<sl  0.0  0.0   280 auditd          futex_wait_queue_me
+  724     1   724   0 Ssl   0.0  0.0  1040 polkitd         poll_schedule_timeout
+  724     1   762   3 Ssl   0.0  0.0  1040 gmain           poll_schedule_timeout
+  724     1   763   0 Ssl   0.0  0.0  1040 gdbus           poll_schedule_timeout
+  724     1   764   1 Ssl   0.0  0.0  1040 polkitd         poll_schedule_timeout
+  724     1   770   3 Ssl   0.0  0.0  1040 JS GC Helper    futex_wait_queue_me
+  724     1   771   2 Ssl   0.0  0.0  1040 JS Sour~ Thread futex_wait_queue_me
+  724     1   777   3 Ssl   0.0  0.0  1040 polkitd         poll_schedule_timeout
+  769     1   769   1 Ssl   0.0  0.0     0 gssproxy        ep_poll
+  769     1   772   0 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+  769     1   773   2 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+  769     1   774   0 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+  769     1   775   0 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+  769     1   776   1 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+ 1101     1  1101   2 Ssl   0.0  0.0   724 tuned           poll_schedule_timeout
+ 1101     1  1227   0 Ssl   0.0  0.0   724 gmain           poll_schedule_timeout
+ 1101     1  1228   2 Ssl   0.0  0.0   724 tuned           poll_schedule_timeout
+ 1101     1  1241   1 Ssl   0.0  0.0   724 tuned           ep_poll
+ 1101     1  1242   0 Ssl   0.0  0.0   724 tuned           poll_schedule_timeout
+ 1294     1  1294   0 Ssl   0.0  0.2 20300 rsyslogd        poll_schedule_timeout
+ 1294     1  1338   2 Ssl   0.0  0.2 20300 in:imjournal    poll_schedule_timeout
+ 1294     1  1341   3 Ssl   0.0  0.2 20300 rs:main Q:Reg   futex_wait_queue_me
+ 1835  1829  1835   2 S<l   0.0  0.0   756 titan_monitor   hrtimer_nanosleep
+ 1835  1829  1836   3 Sl    0.0  0.0   756 titan_monitor   hrtimer_nanosleep
+
+===== NETWORK SUMMARY =====
+Total: 252 (kernel 919)
+TCP:   29 (estab 6, closed 5, orphaned 0, synrecv 0, timewait 4/0), ports 0
+
+Transport Total     IP        IPv6
+*	  919       -         -        
+RAW	  0         0         0        
+UDP	  12        9         3        
+TCP	  24        20        4        
+INET	  36        29        7        
+FRAG	  0         0         0        
+
+
+===== NGINX WORKERS =====
+
+--- PID 6570 ---
+nginx: master process /hwdata/app/tengine/sbin/nginx
+Name:	nginx
+Pid:	6570
+PPid:	1
+VmPeak:	  617644 kB
+VmSize:	  615072 kB
+VmRSS:	     684 kB
+RssAnon:	     460 kB
+RssFile:	     184 kB
+RssShmem:	      40 kB
+VmSwap:	    2252 kB
+Threads:	1
+voluntary_ctxt_switches:	331
+nonvoluntary_ctxt_switches:	0
+FDCount: 17
+SmapsSummaryKB:
+  Anonymous                 460 kB
+  Private_Clean              12 kB
+  Private_Dirty              84 kB
+  Pss                       172 kB
+  Referenced                324 kB
+  Rss                       684 kB
+  Shared_Clean              180 kB
+  Shared_Dirty              408 kB
+  Swap                    97928 kB
+
+--- PID 10291 ---
+nginx: cache manager process   
+Name:	nginx
+Pid:	10291
+PPid:	6570
+VmPeak:	  615104 kB
+VmSize:	  614944 kB
+VmRSS:	   69104 kB
+RssAnon:	     488 kB
+RssFile:	     184 kB
+RssShmem:	   68432 kB
+VmSwap:	    2124 kB
+Threads:	1
+voluntary_ctxt_switches:	1395314
+nonvoluntary_ctxt_switches:	124
+FDCount: 11
+SmapsSummaryKB:
+  Anonymous                 488 kB
+  Private_Clean               0 kB
+  Private_Dirty             172 kB
+  Pss                     13970 kB
+  Referenced              68796 kB
+  Rss                     69192 kB
+  Shared_Clean              188 kB
+  Shared_Dirty            68832 kB
+  Swap                    97800 kB
+
+--- PID 28954 ---
+nginx: worker process          
+Name:	nginx
+Pid:	28954
+PPid:	6570
+VmPeak:	  660024 kB
+VmSize:	  660024 kB
+VmRSS:	  166728 kB
+RssAnon:	   45216 kB
+RssFile:	    3048 kB
+RssShmem:	  118464 kB
+VmSwap:	     868 kB
+Threads:	1
+voluntary_ctxt_switches:	269396
+nonvoluntary_ctxt_switches:	20
+FDCount: 17
+SmapsSummaryKB:
+  Anonymous               45216 kB
+  Private_Clean               0 kB
+  Private_Dirty           44608 kB
+  Pss                     71460 kB
+  Referenced             166908 kB
+  Rss                    166928 kB
+  Shared_Clean             3288 kB
+  Shared_Dirty           119032 kB
+  Swap                    96544 kB
+
+--- PID 28982 ---
+nginx: worker process          
+Name:	nginx
+Pid:	28982
+PPid:	6570
+VmPeak:	  659760 kB
+VmSize:	  659760 kB
+VmRSS:	  167496 kB
+RssAnon:	   44956 kB
+RssFile:	    3112 kB
+RssShmem:	  119428 kB
+VmSwap:	     824 kB
+Threads:	1
+voluntary_ctxt_switches:	772565
+nonvoluntary_ctxt_switches:	72
+FDCount: 18
+SmapsSummaryKB:
+  Anonymous               44956 kB
+  Private_Clean               0 kB
+  Private_Dirty           44276 kB
+  Pss                     71397 kB
+  Referenced             167484 kB
+  Rss                    167500 kB
+  Shared_Clean             3424 kB
+  Shared_Dirty           119800 kB
+  Swap                    96500 kB
+
+--- PID 29021 ---
+nginx: worker process          
+Name:	nginx
+Pid:	29021
+PPid:	6570
+VmPeak:	  659888 kB
+VmSize:	  659888 kB
+VmRSS:	  167492 kB
+RssAnon:	   44820 kB
+RssFile:	    3140 kB
+RssShmem:	  119532 kB
+VmSwap:	     768 kB
+Threads:	1
+voluntary_ctxt_switches:	1743939
+nonvoluntary_ctxt_switches:	112
+FDCount: 19
+SmapsSummaryKB:
+  Anonymous               44904 kB
+  Private_Clean              12 kB
+  Private_Dirty           44212 kB
+  Pss                     71383 kB
+  Referenced             167568 kB
+  Rss                    167588 kB
+  Shared_Clean             3456 kB
+  Shared_Dirty           119908 kB
+  Swap                    96432 kB
+
+--- PID 29038 ---
+nginx: worker process          
+Name:	nginx
+Pid:	29038
+PPid:	6570
+VmPeak:	 3335244 kB
+VmSize:	 3335244 kB
+VmRSS:	 2843220 kB
+RssAnon:	 2720536 kB
+RssFile:	    3160 kB
+RssShmem:	  119524 kB
+VmSwap:	     712 kB
+Threads:	1
+voluntary_ctxt_switches:	1768745
+nonvoluntary_ctxt_switches:	11056
+FDCount: 24
+SmapsSummaryKB:
+  Anonymous             2720604 kB
+  Private_Clean              36 kB
+  Private_Dirty         2719916 kB
+  Pss                   2747102 kB
+  Referenced            2843268 kB
+  Rss                   2843288 kB
+  Shared_Clean             3448 kB
+  Shared_Dirty           119888 kB
+  Swap                    96388 kB
+DeepCaptureTriggered: RSS=2843220 kB threshold=1048576 kB

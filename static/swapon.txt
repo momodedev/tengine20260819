@@ -1,0 +1,3 @@
+$ swapon --show
+NAME  TYPE SIZE   USED PRIO
+/SWAP file   4G 575.9M   -2

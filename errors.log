@@ -1,0 +1,4 @@
+[2026-08-19T05:47:24Z] Command failed with exit code 1: systemctl cat nginx (output: /var/tmp/tengine-diag-ip-10-2-1-119-20260819T054724Z/static/nginx-systemd-unit.txt)
+[2026-08-19T05:47:24Z] Command failed with exit code 4: systemctl status nginx --no-pager -l (output: /var/tmp/tengine-diag-ip-10-2-1-119-20260819T054724Z/static/nginx-systemd-status.txt)
+[2026-08-19T05:47:24Z] Command failed with exit code 3: systemctl status amazon-cloudwatch-agent --no-pager -l (output: /var/tmp/tengine-diag-ip-10-2-1-119-20260819T054724Z/static/cloudwatch-systemd-status.txt)
+[2026-08-19T05:47:27Z] Shell probe failed with exit code 1: find /var/log /usr/local/nginx/logs /opt -maxdepth 5 -type f \( -iname '*nginx*' -o -iname '*access*.log' -o -iname '*error*.log' \) -printf '%TY-%Tm-%TdT%TH:%TM:%TS %s %p\n' 2>/dev/null | sort (output: /var/tmp/tengine-diag-ip-10-2-1-119-20260819T054724Z/logs/nginx-log-files.txt)

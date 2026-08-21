@@ -1,0 +1,10 @@
+$ df -hT
+Filesystem            Type      Size  Used Avail Use% Mounted on
+devtmpfs              devtmpfs  3.8G     0  3.8G   0% /dev
+tmpfs                 tmpfs     3.9G  613M  3.3G  16% /dev/shm
+tmpfs                 tmpfs     3.9G  426M  3.5G  11% /run
+tmpfs                 tmpfs     3.9G     0  3.9G   0% /sys/fs/cgroup
+/dev/sda1             xfs        20G  8.9G   12G  45% /
+/dev/mapper/hwvg-hwlv xfs       100G   14G   87G  14% /hwdata
+tmpfs                 tmpfs     783M     0  783M   0% /run/user/0
+tmpfs                 tmpfs     783M     0  783M   0% /run/user/10053

@@ -1,0 +1,25 @@
+$ bash -o pipefail -c find\ /proc/29038/fd\ -maxdepth\ 1\ -mindepth\ 1\ -printf\ \'%f\ -\>\ %l\\n\'\ 2\>\&1
+0 -> /dev/null
+1 -> /dev/null
+2 -> /hwdata/app/tengine/logs/error.log
+3 -> socket:[507311532]
+4 -> socket:[509220519]
+5 -> socket:[5014745]
+6 -> socket:[5014746]
+7 -> socket:[5014747]
+8 -> socket:[509221605]
+9 -> /hwdata/app/tengine/logs/error.log
+10 -> socket:[507309278]
+11 -> socket:[507313286]
+12 -> /hwdata/app/tengine/logs/uc.2026-08-19.log
+13 -> socket:[507300644]
+14 -> socket:[509222349]
+15 -> anon_inode:[eventpoll]
+16 -> anon_inode:[eventfd]
+17 -> socket:[507597586]
+18 -> /hwdata/app/tengine/logs/na-filter-uc-80.2026-08-19.log
+19 -> socket:[509221812]
+20 -> socket:[509220465]
+21 -> socket:[509221802]
+22 -> socket:[509222082]
+23 -> socket:[273270446]

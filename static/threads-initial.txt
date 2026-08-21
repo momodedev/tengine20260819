@@ -1,0 +1,82 @@
+$ ps -eLo pid\,ppid\,lwp\,psr\,stat\,pcpu\,pmem\,rss\,comm\,wchan:32 --sort=-pcpu
+  PID  PPID   LWP PSR STAT %CPU %MEM   RSS COMMAND         WCHAN
+29038  6570 29038   1 R    41.6 34.5 2769036 nginx         -
+ 1829     1  1829   2 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1830   3 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1837   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1838   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1839   2 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1840   3 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1841   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1842   3 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1843   2 Sl    0.0  0.5 43484 titanagent      sys_restart_syscall
+ 1829     1  1844   3 Sl    0.0  0.5 43484 titanagent      poll_schedule_timeout
+ 1829     1  1845   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1846   2 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1848   3 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1849   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1850   2 Sl    0.0  0.5 43484 titanagent      sys_restart_syscall
+ 1829     1  1851   3 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1852   2 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1  1853   0 Sl    0.0  0.5 43484 titanagent      poll_schedule_timeout
+ 1829     1 18572   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18573   2 Sl    0.0  0.5 43484 titanagent      sys_restart_syscall
+ 1829     1 18574   2 Sl    0.0  0.5 43484 titanagent      poll_schedule_timeout
+ 1829     1 18575   3 Sl    0.0  0.5 43484 titanagent      sys_restart_syscall
+ 1829     1 18576   2 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18578   2 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18580   0 Sl    0.0  0.5 43484 titanagent      hrtimer_nanosleep
+ 1829     1 18581   2 Sl    0.1  0.5 43484 titanagent      poll_schedule_timeout
+ 1829     1 18582   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18583   0 Sl    0.0  0.5 43484 titanagent      hrtimer_nanosleep
+ 1829     1 18586   0 Sl    0.0  0.5 43484 titanagent      hrtimer_nanosleep
+ 1829     1 18587   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18588   0 Sl    0.0  0.5 43484 titanagent      hrtimer_nanosleep
+ 1829     1 18589   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18593   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18594   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18595   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18596   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18597   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18598   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18599   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18600   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18601   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18602   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18605   0 Sl    0.1  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18606   0 Sl    0.0  0.5 43484 titanagent      poll_schedule_timeout
+ 1829     1 18607   0 Sl    0.0  0.5 43484 titanagent      hrtimer_nanosleep
+ 1829     1 18608   0 Sl    0.0  0.5 43484 titanagent      hrtimer_nanosleep
+ 1829     1 18610   0 Sl    0.0  0.5 43484 titanagent      hrtimer_nanosleep
+ 1829     1 18611   0 Sl    0.0  0.5 43484 titanagent      futex_wait_queue_me
+ 1829     1 18612   0 Sl    0.0  0.5 43484 titanagent      hrtimer_nanosleep
+12753  1296 12753   0 Sl    0.1  0.2 17496 python          poll_schedule_timeout
+12753  1296 12808   0 Sl    0.0  0.2 17496 python          poll_schedule_timeout
+12753  1296 12810   3 Sl    0.0  0.2 17496 python          poll_schedule_timeout
+12753  1296 12811   3 Sl    0.0  0.2 17496 python          poll_schedule_timeout
+12753  1296 12814   3 Sl    0.0  0.2 17496 python          poll_schedule_timeout
+  694     1   694   0 S<sl  0.0  0.0   280 auditd          ep_poll
+  694     1   695   2 S<sl  0.0  0.0   280 auditd          futex_wait_queue_me
+  724     1   724   0 Ssl   0.0  0.0  1040 polkitd         poll_schedule_timeout
+  724     1   762   3 Ssl   0.0  0.0  1040 gmain           poll_schedule_timeout
+  724     1   763   3 Ssl   0.0  0.0  1040 gdbus           poll_schedule_timeout
+  724     1   764   1 Ssl   0.0  0.0  1040 polkitd         poll_schedule_timeout
+  724     1   770   3 Ssl   0.0  0.0  1040 JS GC Helper    futex_wait_queue_me
+  724     1   771   2 Ssl   0.0  0.0  1040 JS Sour~ Thread futex_wait_queue_me
+  724     1   777   3 Ssl   0.0  0.0  1040 polkitd         poll_schedule_timeout
+  769     1   769   1 Ssl   0.0  0.0     0 gssproxy        ep_poll
+  769     1   772   0 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+  769     1   773   2 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+  769     1   774   0 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+  769     1   775   0 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+  769     1   776   1 Ssl   0.0  0.0     0 gssproxy        futex_wait_queue_me
+ 1101     1  1101   2 Ssl   0.0  0.0   724 tuned           poll_schedule_timeout
+ 1101     1  1227   0 Ssl   0.0  0.0   724 gmain           poll_schedule_timeout
+ 1101     1  1228   3 Ssl   0.0  0.0   724 tuned           poll_schedule_timeout
+ 1101     1  1241   1 Ssl   0.0  0.0   724 tuned           ep_poll
+ 1101     1  1242   0 Ssl   0.0  0.0   724 tuned           poll_schedule_timeout
+ 1294     1  1294   0 Ssl   0.0  0.2 20076 rsyslogd        poll_schedule_timeout
+ 1294     1  1338   0 Ssl   0.0  0.2 20076 in:imjournal    poll_schedule_timeout
+ 1294     1  1341   3 Ssl   0.0  0.2 20076 rs:main Q:Reg   futex_wait_queue_me
+ 1835  1829  1835   3 S<l   0.0  0.0   756 titan_monitor   hrtimer_nanosleep
+ 1835  1829  1836   2 Sl    0.0  0.0   756 titan_monitor   hrtimer_nanosleep

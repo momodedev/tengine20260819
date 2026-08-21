@@ -1,0 +1,138 @@
+$ pmap -x 29038
+29038:   nginx: worker process         
+Address           Kbytes     RSS   Dirty Mode  Mapping
+0000000000400000    1460     752       0 r-x-- nginx
+000000000076c000       4       4       0 r---- nginx
+000000000076d000     140     136      60 rw--- nginx
+0000000000790000    7460      44      44 rw---   [ anon ]
+00000000024d0000     792     480     364 rw---   [ anon ]
+0000000002596000    1708    1520    1516 rw---   [ anon ]
+0000000002741000 2527180 2527176 2527176 rw---   [ anon ]
+00007fa1d64f5000   25216   25216   25216 rw---   [ anon ]
+00007fa1d7d95000    1028    1028    1028 rw---   [ anon ]
+00007fa1d7e96000   22400   22400   22400 rw---   [ anon ]
+00007fa1d9477000   12928   12928   12928 rw---   [ anon ]
+00007fa1da118000    6912    6912    6912 rw---   [ anon ]
+00007fa1da7d9000    4480    4480    4480 rw---   [ anon ]
+00007fa1dac39000      32      28       0 r-x-- cjson.so
+00007fa1dac41000    2044       0       0 ----- cjson.so
+00007fa1dae40000       4       4       4 r---- cjson.so
+00007fa1dae41000       4       4       4 rw--- cjson.so
+00007fa1dae42000   42412   42400   42400 rw---   [ anon ]
+00007fa1dd7ad000   16384      16      16 rw-s- zero (deleted)
+00007fa1de7ad000   10240       0       0 rw-s- zero (deleted)
+00007fa1df1ad000  204800       0       0 rw-s- zero (deleted)
+00007fa1eb9ad000  204800   68452   68452 rw-s- zero (deleted)
+00007fa1f81ad000   51200   50956   50956 rw-s- zero (deleted)
+00007fa1fb3ad000   10240       8       8 rw-s- zero (deleted)
+00007fa1fbdad000   51200      88      88 rw-s- zero (deleted)
+00007fa1fefad000      24       4       0 r-x-- libnss_dns-2.17.so
+00007fa1fefb3000    2044       0       0 ----- libnss_dns-2.17.so
+00007fa1ff1b2000       4       4       0 r---- libnss_dns-2.17.so
+00007fa1ff1b3000       4       0       0 rw--- libnss_dns-2.17.so
+00007fa1ff1b4000      48      20       0 r-x-- libnss_files-2.17.so
+00007fa1ff1c0000    2044       0       0 ----- libnss_files-2.17.so
+00007fa1ff3bf000       4       4       0 r---- libnss_files-2.17.so
+00007fa1ff3c0000       4       4       0 rw--- libnss_files-2.17.so
+00007fa1ff3c1000      24       0       0 rw---   [ anon ]
+00007fa1ff3c7000     144       8       0 r-x-- libselinux.so.1
+00007fa1ff3eb000    2044       0       0 ----- libselinux.so.1
+00007fa1ff5ea000       4       4       0 r---- libselinux.so.1
+00007fa1ff5eb000       4       0       0 rw--- libselinux.so.1
+00007fa1ff5ec000       8       0       0 rw---   [ anon ]
+00007fa1ff5ee000      88       8       0 r-x-- libresolv-2.17.so
+00007fa1ff604000    2048       0       0 ----- libresolv-2.17.so
+00007fa1ff804000       4       4       0 r---- libresolv-2.17.so
+00007fa1ff805000       4       0       0 rw--- libresolv-2.17.so
+00007fa1ff806000       8       0       0 rw---   [ anon ]
+00007fa1ff808000      12       4       0 r-x-- libkeyutils.so.1.5
+00007fa1ff80b000    2044       0       0 ----- libkeyutils.so.1.5
+00007fa1ffa0a000       4       4       0 r---- libkeyutils.so.1.5
+00007fa1ffa0b000       4       0       0 rw--- libkeyutils.so.1.5
+00007fa1ffa0c000      56       8       0 r-x-- libkrb5support.so.0.1
+00007fa1ffa1a000    2048       0       0 ----- libkrb5support.so.0.1
+00007fa1ffc1a000       4       4       0 r---- libkrb5support.so.0.1
+00007fa1ffc1b000       4       0       0 rw--- libkrb5support.so.0.1
+00007fa1ffc1c000     196       8       0 r-x-- libk5crypto.so.3.1
+00007fa1ffc4d000    2044       0       0 ----- libk5crypto.so.3.1
+00007fa1ffe4c000       8       4       0 r---- libk5crypto.so.3.1
+00007fa1ffe4e000       4       0       0 rw--- libk5crypto.so.3.1
+00007fa1ffe4f000      12       4       0 r-x-- libcom_err.so.2.1
+00007fa1ffe52000    2044       0       0 ----- libcom_err.so.2.1
+00007fa200051000       4       4       0 r---- libcom_err.so.2.1
+00007fa200052000       4       0       0 rw--- libcom_err.so.2.1
+00007fa200053000     868       8       0 r-x-- libkrb5.so.3.3
+00007fa20012c000    2044       0       0 ----- libkrb5.so.3.3
+00007fa20032b000      56       4       0 r---- libkrb5.so.3.3
+00007fa200339000      12       0       0 rw--- libkrb5.so.3.3
+00007fa20033c000     296       8       0 r-x-- libgssapi_krb5.so.2.2
+00007fa200386000    2048       0       0 ----- libgssapi_krb5.so.2.2
+00007fa200586000       4       4       0 r---- libgssapi_krb5.so.2.2
+00007fa200587000       8       0       0 rw--- libgssapi_krb5.so.2.2
+00007fa200589000      84      44       0 r-x-- libgcc_s-4.8.5-20150702.so.1
+00007fa20059e000    2044       0       0 ----- libgcc_s-4.8.5-20150702.so.1
+00007fa20079d000       4       4       4 r---- libgcc_s-4.8.5-20150702.so.1
+00007fa20079e000       4       4       4 rw--- libgcc_s-4.8.5-20150702.so.1
+00007fa20079f000       8       4       0 r-x-- libfreebl3.so
+00007fa2007a1000    2044       0       0 ----- libfreebl3.so
+00007fa2009a0000       4       4       0 r---- libfreebl3.so
+00007fa2009a1000       4       0       0 rw--- libfreebl3.so
+00007fa2009a2000    1808     528       8 r-x-- libc-2.17.so
+00007fa200b66000    2044       0       0 ----- libc-2.17.so
+00007fa200d65000      16      16       4 r---- libc-2.17.so
+00007fa200d69000       8       8       8 rw--- libc-2.17.so
+00007fa200d6b000      20      20      20 rw---   [ anon ]
+00007fa200d70000      84       8       0 r-x-- libz.so.1.2.7
+00007fa200d85000    2044       0       0 ----- libz.so.1.2.7
+00007fa200f84000       4       4       0 r---- libz.so.1.2.7
+00007fa200f85000       4       0       0 rw--- libz.so.1.2.7
+00007fa200f86000    2264     932       0 r-x-- libcrypto.so.1.0.2k
+00007fa2011bc000    2048       0       0 ----- libcrypto.so.1.0.2k
+00007fa2013bc000     112      64      44 r---- libcrypto.so.1.0.2k
+00007fa2013d8000      52      28      28 rw--- libcrypto.so.1.0.2k
+00007fa2013e5000      16       8       8 rw---   [ anon ]
+00007fa2013e9000     412     260       0 r-x-- libssl.so.1.0.2k
+00007fa201450000    2048       0       0 ----- libssl.so.1.0.2k
+00007fa201650000      16       8       8 r---- libssl.so.1.0.2k
+00007fa201654000      28      28      20 rw--- libssl.so.1.0.2k
+00007fa20165b000     384       4       0 r-x-- libpcre.so.1.2.0
+00007fa2016bb000    2048       0       0 ----- libpcre.so.1.2.0
+00007fa2018bb000       4       4       0 r---- libpcre.so.1.2.0
+00007fa2018bc000       4       0       0 rw--- libpcre.so.1.2.0
+00007fa2018bd000    1028      24       0 r-x-- libm-2.17.so
+00007fa2019be000    2044       0       0 ----- libm-2.17.so
+00007fa201bbd000       4       4       0 r---- libm-2.17.so
+00007fa201bbe000       4       0       0 rw--- libm-2.17.so
+00007fa201bbf000     496     324       0 r-x-- libluajit-5.1.so.2.1.0
+00007fa201c3b000    2048       0       0 ----- libluajit-5.1.so.2.1.0
+00007fa201e3b000       8       8       8 r---- libluajit-5.1.so.2.1.0
+00007fa201e3d000       4       4       4 rw--- libluajit-5.1.so.2.1.0
+00007fa201e3e000      32       4       0 r-x-- libcrypt-2.17.so
+00007fa201e46000    2044       0       0 ----- libcrypt-2.17.so
+00007fa202045000       4       4       0 r---- libcrypt-2.17.so
+00007fa202046000       4       0       0 rw--- libcrypt-2.17.so
+00007fa202047000     184       0       0 rw---   [ anon ]
+00007fa202075000      92      60       8 r-x-- libpthread-2.17.so
+00007fa20208c000    2044       0       0 ----- libpthread-2.17.so
+00007fa20228b000       4       4       4 r---- libpthread-2.17.so
+00007fa20228c000       4       4       4 rw--- libpthread-2.17.so
+00007fa20228d000      16       4       4 rw---   [ anon ]
+00007fa202291000       8       8       0 r-x-- libdl-2.17.so
+00007fa202293000    2048       0       0 ----- libdl-2.17.so
+00007fa202493000       4       4       0 r---- libdl-2.17.so
+00007fa202494000       4       4       4 rw--- libdl-2.17.so
+00007fa202495000     136     104      12 r-x-- ld-2.17.so
+00007fa2024c2000    1792    1792    1792 rw---   [ anon ]
+00007fa202682000     128     128     128 rw---   [ anon ]
+00007fa2026a2000      44      44      12 rw---   [ anon ]
+00007fa2026b4000       4       4       4 rw-s- zero (deleted)
+00007fa2026b5000       4       4       4 rw---   [ anon ]
+00007fa2026b6000       4       4       4 r---- ld-2.17.so
+00007fa2026b7000       4       4       4 rw--- ld-2.17.so
+00007fa2026b8000       4       4       4 rw---   [ anon ]
+00007fa22bca0000      64       8       8 r-x--   [ anon ]
+00007fff3584d000     132      24      24 rw---   [ stack ]
+00007fff3598b000       8       8       0 r-x--   [ anon ]
+ffffffffff600000       4       0       0 r-x--   [ anon ]
+---------------- ------- ------- ------- 
+total kB         3261572 2769724 2766240

@@ -1,0 +1,82 @@
+$ bash -o pipefail -c grep\ -RhiEn\ \'oom-killer\|out\ of\ memory\|killed\ process\'\ \'/var/tmp/tengine-diag-ip-10-2-1-119-20260819T054724Z/logs\'\ \'/var/tmp/tengine-diag-ip-10-2-1-119-20260819T054724Z/continuous\'\ 2\>/dev/null\ \|\|\ true
+564:[Thu Jul 23 11:26:36 2026] systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+679:[Thu Jul 23 11:26:37 2026] Out of memory: Kill process 19296 (nginx) score 786 or sacrifice child
+680:[Thu Jul 23 11:26:37 2026] Killed process 19296 (nginx), UID 0, total-vm:10474460kB, anon-rss:6576012kB, file-rss:336kB, shmem-rss:9996kB
+682:[Sat Jul 25 00:42:33 2026] python invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+801:[Sat Jul 25 00:42:33 2026] Out of memory: Kill process 19295 (nginx) score 683 or sacrifice child
+802:[Sat Jul 25 00:42:33 2026] Killed process 19295 (nginx), UID 0, total-vm:9179740kB, anon-rss:5767324kB, file-rss:0kB, shmem-rss:12752kB
+803:[Sat Aug  1 00:54:46 2026] systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+923:[Sat Aug  1 00:54:46 2026] Out of memory: Kill process 19293 (nginx) score 683 or sacrifice child
+924:[Sat Aug  1 00:54:46 2026] Killed process 19293 (nginx), UID 0, total-vm:9182180kB, anon-rss:5783588kB, file-rss:0kB, shmem-rss:9460kB
+925:[Tue Aug  4 23:18:16 2026] local invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+1042:[Tue Aug  4 23:18:16 2026] Out of memory: Kill process 20048 (nginx) score 660 or sacrifice child
+1043:[Tue Aug  4 23:18:16 2026] Killed process 20048 (nginx), UID 0, total-vm:8882296kB, anon-rss:5745508kB, file-rss:32kB, shmem-rss:21792kB
+1044:[Wed Aug  5 23:32:11 2026] kthreadd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+1156:[Wed Aug  5 23:32:11 2026] Out of memory: Kill process 7570 (nginx) score 667 or sacrifice child
+1157:[Wed Aug  5 23:32:11 2026] Killed process 7570 (nginx), UID 0, total-vm:8947180kB, anon-rss:5580236kB, file-rss:140kB, shmem-rss:43928kB
+1164:[Sun Aug  9 23:36:01 2026] gdbus invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+1284:[Sun Aug  9 23:36:02 2026] Out of memory: Kill process 10290 (nginx) score 663 or sacrifice child
+1285:[Sun Aug  9 23:36:02 2026] Killed process 10290 (nginx), UID 0, total-vm:8939796kB, anon-rss:5720296kB, file-rss:264kB, shmem-rss:10276kB
+1288:[Mon Aug 17 23:32:37 2026] titanagent invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+1406:[Mon Aug 17 23:32:38 2026] Out of memory: Kill process 31676 (nginx) score 661 or sacrifice child
+1407:[Mon Aug 17 23:32:38 2026] Killed process 31676 (nginx), UID 0, total-vm:8897284kB, anon-rss:5722136kB, file-rss:0kB, shmem-rss:24332kB
+1408:[Tue Aug 18 23:26:05 2026] systemd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+1517:[Tue Aug 18 23:26:05 2026] Out of memory: Kill process 13149 (nginx) score 665 or sacrifice child
+1518:[Tue Aug 18 23:26:05 2026] Killed process 13149 (nginx), UID 0, total-vm:8895624kB, anon-rss:5592612kB, file-rss:28kB, shmem-rss:69920kB
+3:2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: titanagent invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+121:2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Out of memory: Kill process 31676 (nginx) score 661 or sacrifice child
+122:2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Killed process 31676 (nginx), UID 0, total-vm:8897284kB, anon-rss:5722136kB, file-rss:0kB, shmem-rss:24332kB
+123:2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: systemd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+232:2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Out of memory: Kill process 13149 (nginx) score 665 or sacrifice child
+233:2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Killed process 13149 (nginx), UID 0, total-vm:8895624kB, anon-rss:5592612kB, file-rss:28kB, shmem-rss:69920kB
+1:$ bash -o pipefail -c grep\ -hEin\ \'oom-killer\|out\ of\ memory\|killed\ process\|segfault\|hung\ task\|blocked\ for\ more\ than\|I/O\ error\|EXT4-fs\ error\|XFS.\*error\|storvsc.\*error\|scsi.\*error\'\ /var/log/messages\*\ 2\>/dev/null\ \|\|\ true
+55:4783:Jul 23 11:26:38 ip-10-2-1-119 kernel: systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+56:4893:Jul 23 11:26:38 ip-10-2-1-119 kernel: Out of memory: Kill process 19296 (nginx) score 786 or sacrifice child
+57:4894:Jul 23 11:26:38 ip-10-2-1-119 kernel: Killed process 19296 (nginx), UID 0, total-vm:10474460kB, anon-rss:6576012kB, file-rss:336kB, shmem-rss:9996kB
+58:12926:Jul 25 00:42:34 ip-10-2-1-119 kernel: python invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+59:13040:Jul 25 00:42:35 ip-10-2-1-119 kernel: Out of memory: Kill process 19295 (nginx) score 683 or sacrifice child
+60:13041:Jul 25 00:42:35 ip-10-2-1-119 kernel: Killed process 19295 (nginx), UID 0, total-vm:9179740kB, anon-rss:5767324kB, file-rss:0kB, shmem-rss:12752kB
+61:12997:Aug  1 00:54:47 ip-10-2-1-119 kernel: systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+62:13112:Aug  1 00:54:48 ip-10-2-1-119 kernel: Out of memory: Kill process 19293 (nginx) score 683 or sacrifice child
+63:13113:Aug  1 00:54:48 ip-10-2-1-119 kernel: Killed process 19293 (nginx), UID 0, total-vm:9182180kB, anon-rss:5783588kB, file-rss:0kB, shmem-rss:9460kB
+64:12234:Aug  4 23:18:17 ip-10-2-1-119 kernel: local invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+65:12346:Aug  4 23:18:18 ip-10-2-1-119 kernel: Out of memory: Kill process 20048 (nginx) score 660 or sacrifice child
+66:12347:Aug  4 23:18:18 ip-10-2-1-119 kernel: Killed process 20048 (nginx), UID 0, total-vm:8882296kB, anon-rss:5745508kB, file-rss:32kB, shmem-rss:21792kB
+67:12368:Aug  5 23:32:12 ip-10-2-1-119 kernel: kthreadd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+68:12475:Aug  5 23:32:12 ip-10-2-1-119 kernel: Out of memory: Kill process 7570 (nginx) score 667 or sacrifice child
+69:12476:Aug  5 23:32:12 ip-10-2-1-119 kernel: Killed process 7570 (nginx), UID 0, total-vm:8947180kB, anon-rss:5580236kB, file-rss:140kB, shmem-rss:43928kB
+70:12386:Aug  9 23:36:03 ip-10-2-1-119 kernel: gdbus invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+71:12501:Aug  9 23:36:03 ip-10-2-1-119 kernel: Out of memory: Kill process 10290 (nginx) score 663 or sacrifice child
+72:12502:Aug  9 23:36:03 ip-10-2-1-119 kernel: Killed process 10290 (nginx), UID 0, total-vm:8939796kB, anon-rss:5720296kB, file-rss:264kB, shmem-rss:10276kB
+73:12416:Aug 17 23:32:38 ip-10-2-1-119 kernel: titanagent invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+74:12529:Aug 17 23:32:38 ip-10-2-1-119 kernel: Out of memory: Kill process 31676 (nginx) score 661 or sacrifice child
+75:12530:Aug 17 23:32:38 ip-10-2-1-119 kernel: Killed process 31676 (nginx), UID 0, total-vm:8897284kB, anon-rss:5722136kB, file-rss:0kB, shmem-rss:24332kB
+76:12101:Aug 18 23:26:06 ip-10-2-1-119 kernel: systemd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+77:12205:Aug 18 23:26:06 ip-10-2-1-119 kernel: Out of memory: Kill process 13149 (nginx) score 665 or sacrifice child
+78:12206:Aug 18 23:26:06 ip-10-2-1-119 kernel: Killed process 13149 (nginx), UID 0, total-vm:8895624kB, anon-rss:5592612kB, file-rss:28kB, shmem-rss:69920kB
+564:[Thu Jul 23 11:26:36 2026] systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+679:[Thu Jul 23 11:26:37 2026] Out of memory: Kill process 19296 (nginx) score 786 or sacrifice child
+680:[Thu Jul 23 11:26:37 2026] Killed process 19296 (nginx), UID 0, total-vm:10474460kB, anon-rss:6576012kB, file-rss:336kB, shmem-rss:9996kB
+682:[Sat Jul 25 00:42:33 2026] python invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+801:[Sat Jul 25 00:42:33 2026] Out of memory: Kill process 19295 (nginx) score 683 or sacrifice child
+802:[Sat Jul 25 00:42:33 2026] Killed process 19295 (nginx), UID 0, total-vm:9179740kB, anon-rss:5767324kB, file-rss:0kB, shmem-rss:12752kB
+803:[Sat Aug  1 00:54:46 2026] systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+923:[Sat Aug  1 00:54:46 2026] Out of memory: Kill process 19293 (nginx) score 683 or sacrifice child
+924:[Sat Aug  1 00:54:46 2026] Killed process 19293 (nginx), UID 0, total-vm:9182180kB, anon-rss:5783588kB, file-rss:0kB, shmem-rss:9460kB
+925:[Tue Aug  4 23:18:16 2026] local invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+1042:[Tue Aug  4 23:18:16 2026] Out of memory: Kill process 20048 (nginx) score 660 or sacrifice child
+1043:[Tue Aug  4 23:18:16 2026] Killed process 20048 (nginx), UID 0, total-vm:8882296kB, anon-rss:5745508kB, file-rss:32kB, shmem-rss:21792kB
+1044:[Wed Aug  5 23:32:11 2026] kthreadd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+1156:[Wed Aug  5 23:32:11 2026] Out of memory: Kill process 7570 (nginx) score 667 or sacrifice child
+1157:[Wed Aug  5 23:32:11 2026] Killed process 7570 (nginx), UID 0, total-vm:8947180kB, anon-rss:5580236kB, file-rss:140kB, shmem-rss:43928kB
+1164:[Sun Aug  9 23:36:01 2026] gdbus invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+1284:[Sun Aug  9 23:36:02 2026] Out of memory: Kill process 10290 (nginx) score 663 or sacrifice child
+1285:[Sun Aug  9 23:36:02 2026] Killed process 10290 (nginx), UID 0, total-vm:8939796kB, anon-rss:5720296kB, file-rss:264kB, shmem-rss:10276kB
+1288:[Mon Aug 17 23:32:37 2026] titanagent invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+1406:[Mon Aug 17 23:32:38 2026] Out of memory: Kill process 31676 (nginx) score 661 or sacrifice child
+1407:[Mon Aug 17 23:32:38 2026] Killed process 31676 (nginx), UID 0, total-vm:8897284kB, anon-rss:5722136kB, file-rss:0kB, shmem-rss:24332kB
+1408:[Tue Aug 18 23:26:05 2026] systemd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+1517:[Tue Aug 18 23:26:05 2026] Out of memory: Kill process 13149 (nginx) score 665 or sacrifice child
+1518:[Tue Aug 18 23:26:05 2026] Killed process 13149 (nginx), UID 0, total-vm:8895624kB, anon-rss:5592612kB, file-rss:28kB, shmem-rss:69920kB
+7:2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Out of memory: Kill process 13149 (nginx) score 665 or sacrifice child
+8:2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Killed process 13149 (nginx), UID 0, total-vm:8895624kB, anon-rss:5592612kB, file-rss:28kB, shmem-rss:69920kB

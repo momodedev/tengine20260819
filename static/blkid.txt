@@ -1,0 +1,5 @@
+$ blkid
+/dev/sda1: UUID="8c1540fa-e2b4-407d-bcd1-59848a73e463" TYPE="xfs" 
+/dev/sdb: UUID="FsSPL4-37lV-M0eC-UjG4-4P4U-ZMPo-dWivWA" TYPE="LVM2_member" 
+/dev/mapper/hwvg-hwlv: UUID="4d9536a8-0989-4f27-8c0f-f751f927be92" TYPE="xfs" 
+/dev/sdc: UUID="iXmB85-22rA-NnyS-g0iC-u7Uw-RexY-jAJjfQ" TYPE="LVM2_member" 

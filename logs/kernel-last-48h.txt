@@ -1,0 +1,236 @@
+$ journalctl -k --since 48\ hours\ ago --no-pager -o short-iso
+-- Logs begin at Wed 2026-07-15 08:57:29 UTC, end at Wed 2026-08-19 05:47:25 UTC. --
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: titanagent invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: titanagent cpuset=/ mems_allowed=0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: CPU: 0 PID: 18610 Comm: titanagent Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Call Trace:
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81b7e648>] dump_header+0x90/0x229
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff8155db1f>] ? delayacct_end+0x8f/0xb0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81618ea8>] alloc_pages_current+0x98/0x110
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815bdb07>] __page_cache_alloc+0x97/0xb0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815c0aa0>] filemap_fault+0x270/0x420
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffffc04a891e>] __xfs_filemap_fault+0x7e/0x1d0 [xfs]
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffffc04a8b1c>] xfs_filemap_fault+0x2c/0x30 [xfs]
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815ee2aa>] __do_fault.isra.61+0x8a/0x100
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81435c19>] ? sched_clock+0x9/0x10
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff814e6021>] ? put_prev_entity+0x31/0x400
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815ee85c>] do_read_fault.isra.63+0x4c/0x1b0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815f60a0>] handle_mm_fault+0xa20/0xfb0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff814ca3b9>] ? hrtimer_try_to_cancel+0x29/0x120
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81b90653>] __do_page_fault+0x213/0x500
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81b90975>] do_page_fault+0x35/0x90
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81b8c778>] page_fault+0x28/0x30
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Mem-Info:
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: active_anon:1512727 inactive_anon:265917 isolated_anon:0
+                                                             active_file:1290 inactive_file:1392 isolated_file:64
+                                                             unevictable:0 dirty:0 writeback:0 unstable:0
+                                                             slab_reclaimable:37616 slab_unreclaimable:102299
+                                                             mapped:16925 shmem:325404 pagetables:7274 bounce:0
+                                                             free:32026 free_pcp:257 free_cma:0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: lowmem_reserve[]: 0 782 7802 7802
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 DMA32 free:34596kB min:6764kB low:8452kB high:10144kB active_anon:226928kB inactive_anon:227652kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:0kB writeback:0kB mapped:13988kB shmem:62652kB slab_reclaimable:36240kB slab_unreclaimable:261424kB kernel_stack:960kB pagetables:2780kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: lowmem_reserve[]: 0 0 7020 7020
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 Normal free:78420kB min:60680kB low:75848kB high:91020kB active_anon:5823980kB inactive_anon:835824kB active_file:3868kB inactive_file:5076kB unevictable:0kB isolated(anon):0kB isolated(file):256kB present:7340032kB managed:7191432kB mlocked:0kB dirty:0kB writeback:0kB mapped:53968kB shmem:1238964kB slab_reclaimable:114224kB slab_unreclaimable:147520kB kernel_stack:3168kB pagetables:26316kB unstable:0kB bounce:0kB free_pcp:1032kB local_pcp:196kB free_cma:0kB writeback_tmp:0kB pages_scanned:32 all_unreclaimable? no
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: lowmem_reserve[]: 0 0 0 0
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 DMA32: 2033*4kB (UEM) 690*8kB (UEM) 655*16kB (UEM) 74*32kB (UEM) 23*64kB (UEM) 9*128kB (UM) 7*256kB (UM) 2*512kB (M) 1*1024kB (M) 1*2048kB (M) 0*4096kB = 35012kB
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 Normal: 18795*4kB (UEM) 77*8kB (UEM) 6*16kB (M) 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 75892kB
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: 328496 total pagecache pages
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: 126 pages in swap cache
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Swap cache stats: add 33354257, delete 33354109, find 40668219/42620402
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Free swap  = 0kB
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Total swap = 4194300kB
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: 2097038 pages RAM
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: 0 pages HighMem/MovableOnly
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: 94779 pages reserved
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  508]     0   508    20101      742      46       55             0 systemd-journal
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  537]     0   537    66027        0      31      117             0 lvmetad
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  552]     0   552    11338        2      23      121         -1000 systemd-udevd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  694]     0   694    13883       26      27       84         -1000 auditd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  721]     0   721     6654       69      18       74             0 systemd-logind
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  724]   999   724   153090      120      61     1550             0 polkitd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  725]    81   725    14555       79      33       81          -900 dbus-daemon
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  728]    32   728    17314       15      37      121             0 rpcbind
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  737]     0   737     5385       32      14       32             0 irqbalance
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  757]   998   757    29452       29      29       85             0 chronyd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [  769]     0   769    48802        0      35      129             0 gssproxy
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1043]     0  1043    25736        1      50      514             0 dhclient
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1101]     0  1101   143570      133      98     2698             0 tuned
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1219]     0  1219    22437       19      44      240             0 master
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1231]    89  1231    22507       39      46      233             0 qmgr
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1291]     0  1291    57083      112      64      983             0 snmpd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1294]     0  1294   140116      560     122      495             0 rsyslogd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1296]     0  1296    60543        0      74     3305             0 python
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1314]     0  1314    31605       29      18      137             0 crond
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1594]     0  1594    27552        2      11       32             0 agetty
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1595]     0  1595    27552        2      10       31             0 agetty
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1829]     0  1829   188116    10323     228    16225             0 titanagent
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 1835]     0  1835    21936      149      13       26             0 titan_monitor
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [29504]   997 29504    20278        8      39      197             0 zabbix_agentd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [29505]   997 29505    20278      131      39      182             0 zabbix_agentd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [29506]   997 29506    20278        7      41      225             0 zabbix_agentd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [29507]   997 29507    20278        7      41      225             0 zabbix_agentd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [29508]   997 29508    20278        7      41      225             0 zabbix_agentd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [29509]   997 29509    20315       74      41      206             0 zabbix_agentd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [ 6570]     0  6570   153768      105      43      580             0 nginx
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [22988]     0 22988    28235        0      55      262         -1000 sshd
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [10289]     0 10289   165059    13709     168    10650             0 nginx
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [10291]     0 10291   153736    11289     117      532             0 nginx
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [21813]     0 21813   164971    14338     168    10766             0 nginx
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [13149]     0 13149   164972    13195     168    10492             0 nginx
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [31676]     0 31676  2224321  1436840    4190   640285             0 nginx
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [12753]     0 12753   135001     2442      82     1938             0 python
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [15379]     0 15379    22490      268      44        0             0 local
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [15597]    89 15597    22500      263      44        0             0 cleanup
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [15962]    89 15962    22500      263      46        0             0 cleanup
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [16116]     0 16116    22490      268      44        0             0 local
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [17402]    89 17402    22464      257      44        0             0 trivial-rewrite
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [18320]    89 18320    22473      259      46        0             0 bounce
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [18925]    89 18925    22463      255      43        0             0 pickup
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [18926]    89 18926    22473      258      46        0             0 bounce
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20273]     0 20273    46266      769      45      113             0 crond
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20275]     0 20275    45626      122      44      118             0 crond
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20276]     0 20276    46266      769      45      113             0 crond
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20277]     0 20277    46266      769      45      113             0 crond
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20278]     0 20278    28321       44      12        0             0 sh
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20284]     0 20284    28321       44      12        0             0 bash
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20287]     0 20287    28388      127      12        0             0 bash
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20346]     0 20346    22454      253      45        0             0 sendmail
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20347]     0 20347    22454      253      46        0             0 sendmail
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20367]     0 20367    22462      268      43        0             0 sendmail
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20403]     0 20403    28388      128      11        0             0 bash
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20404]     0 20404    28388      129      11        0             0 bash
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20405]     0 20405    40461      186      33        0             0 top
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20406]     0 20406    28203       33      11        0             0 grep
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20407]     0 20407    28411       37      12        0             0 awk
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20413]     0 20413    21890      100      41        0             0 postdrop
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20414]     0 20414    21890      100      41        0             0 postdrop
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20416]   997 20416    28852      194      12        0             0 sh
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: [20417]     0 20417     4606        1       4        0             0 start-amazon-cl
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Out of memory: Kill process 31676 (nginx) score 661 or sacrifice child
+2026-08-17T23:32:38+0000 ip-10-2-1-119.ec2.internal kernel: Killed process 31676 (nginx), UID 0, total-vm:8897284kB, anon-rss:5722136kB, file-rss:0kB, shmem-rss:24332kB
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: systemd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: systemd cpuset=/ mems_allowed=0
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: CPU: 3 PID: 1 Comm: systemd Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Call Trace:
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81b7e648>] dump_header+0x90/0x229
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff8155db1f>] ? delayacct_end+0x8f/0xb0
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff814987fd>] copy_process+0x1dd/0x1a80
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff8149a251>] do_fork+0x91/0x330
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff8149a576>] SyS_clone+0x16/0x20
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81b96374>] stub_clone+0x44/0x70
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel:  [<ffffffff81b95f92>] ? system_call_fastpath+0x25/0x2a
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Mem-Info:
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: active_anon:1504671 inactive_anon:269433 isolated_anon:0
+                                                             active_file:1349 inactive_file:1215 isolated_file:0
+                                                             unevictable:0 dirty:20 writeback:64 unstable:0
+                                                             slab_reclaimable:37797 slab_unreclaimable:102018
+                                                             mapped:29054 shmem:352809 pagetables:7103 bounce:0
+                                                             free:36587 free_pcp:583 free_cma:0
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: lowmem_reserve[]: 0 782 7802 7802
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 DMA32 free:46880kB min:6764kB low:8452kB high:10144kB active_anon:243232kB inactive_anon:248332kB active_file:3168kB inactive_file:3152kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:76kB writeback:0kB mapped:14920kB shmem:246556kB slab_reclaimable:31624kB slab_unreclaimable:210672kB kernel_stack:912kB pagetables:1996kB unstable:0kB bounce:0kB free_pcp:1252kB local_pcp:8kB free_cma:0kB writeback_tmp:0kB pages_scanned:79 all_unreclaimable? no
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: lowmem_reserve[]: 0 0 7020 7020
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 Normal free:86604kB min:60680kB low:75848kB high:91020kB active_anon:5775452kB inactive_anon:829400kB active_file:660kB inactive_file:548kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:7340032kB managed:7191432kB mlocked:0kB dirty:4kB writeback:256kB mapped:101040kB shmem:1164680kB slab_reclaimable:119564kB slab_unreclaimable:197228kB kernel_stack:3184kB pagetables:26416kB unstable:0kB bounce:0kB free_pcp:1292kB local_pcp:172kB free_cma:0kB writeback_tmp:0kB pages_scanned:1892 all_unreclaimable? yes
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: lowmem_reserve[]: 0 0 0 0
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 DMA32: 6492*4kB (UEM) 2119*8kB (UEM) 3*16kB (UM) 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 42968kB
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 Normal: 13246*4kB (UEM) 3313*8kB (UEM) 72*16kB (EM) 4*32kB (M) 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 80768kB
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: 357555 total pagecache pages
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: 714 pages in swap cache
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Swap cache stats: add 37406117, delete 37405374, find 42336731/44557626
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Free swap  = 0kB
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Total swap = 4194300kB
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: 2097038 pages RAM
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: 0 pages HighMem/MovableOnly
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: 94779 pages reserved
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  508]     0   508    11909     2355      30       54             0 systemd-journal
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  537]     0   537    66027        0      31      117             0 lvmetad
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  552]     0   552    11338        2      23      121         -1000 systemd-udevd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  694]     0   694    13883       29      27       81         -1000 auditd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  721]     0   721     6654       69      18       74             0 systemd-logind
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  724]   999   724   153090      170      61     1549             0 polkitd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  725]    81   725    14555       82      33       80          -900 dbus-daemon
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  728]    32   728    17314       15      37      121             0 rpcbind
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  737]     0   737     5385       73      14       32             0 irqbalance
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  757]   998   757    29452       29      29       85             0 chronyd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [  769]     0   769    48802        0      35      129             0 gssproxy
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1043]     0  1043    25736        1      50      514             0 dhclient
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1101]     0  1101   143570      133      98     2698             0 tuned
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1219]     0  1219    22437       19      44      240             0 master
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1231]    89  1231    22507       39      46      233             0 qmgr
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1291]     0  1291    57083      117      64      983             0 snmpd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1294]     0  1294   133972     1766     111      462             0 rsyslogd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1296]     0  1296    60543        1      74     3304             0 python
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1314]     0  1314    31605       31      18      137             0 crond
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1594]     0  1594    27552        2      11       32             0 agetty
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1595]     0  1595    27552        2      10       31             0 agetty
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1829]     0  1829   188100    10333     228    16044             0 titanagent
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 1835]     0  1835    21936      116      13       27             0 titan_monitor
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [29504]   997 29504    20278        8      39      197             0 zabbix_agentd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [29505]   997 29505    20278      133      39      182             0 zabbix_agentd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [29506]   997 29506    20278        7      41      225             0 zabbix_agentd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [29507]   997 29507    20278        7      41      225             0 zabbix_agentd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [29508]   997 29508    20278        6      41      226             0 zabbix_agentd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [29509]   997 29509    20315       78      41      211             0 zabbix_agentd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 6570]     0  6570   153768      103      43      582             0 nginx
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [22988]     0 22988    28235        0      55      262         -1000 sshd
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [10289]     0 10289   165059    25811     168    10634             0 nginx
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [10291]     0 10291   153736    14950     117      532             0 nginx
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [21813]     0 21813   164971    25334     168    10989             0 nginx
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [13149]     0 13149  2223906  1415645    4189   672259             0 nginx
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [12753]     0 12753   135000     2766      82     1640             0 python
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [20441]     0 20441   165005    26528     168     9846             0 nginx
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 3320]    89  3320    22500      264      45        0             0 cleanup
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 3685]    89  3685    22473      259      45        0             0 bounce
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 4046]    89  4046    22463      256      44        0             0 pickup
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 4049]     0  4049    22490      267      46        0             0 local
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 4243]    89  4243    22473      263      44        0             0 bounce
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 4262]    89  4262    22473      259      44        0             0 bounce
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 6065]    89  6065    22464      255      45        0             0 trivial-rewrite
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 6981]     0  6981    22490      266      45        0             0 local
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7072]     0  7072    46266      782      45      109             0 crond
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7074]     0  7074    45626      129      44      114             0 crond
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7075]     0  7075    46266      782      45      109             0 crond
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7076]     0  7076    45626      129      44      114             0 crond
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7078]     0  7078    28321       45      12        0             0 sh
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7079]     0  7079    28321       43      12        0             0 sh
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7083]     0  7083    28321       45      11        0             0 bash
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7084]     0  7084    28321       45      11        0             0 sh
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7085]     0  7085    28388      130      11        0             0 bash
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7086]     0  7086     5912       91      17        0             0 ntpdate
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7148]     0  7148    22454      360      44        0             0 sendmail
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7149]     0  7149    22454      360      43        0             0 sendmail
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7189]     0  7189    28388      130      11        0             0 bash
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7190]     0  7190    28388      142      11        0             0 bash
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7191]     0  7191    13390      121      30        0             0 top
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7192]     0  7192    28203      108      12        0             0 grep
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7193]     0  7193    28411       69      11        0             0 awk
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7194]     0  7194    11200       99      22        0             0 postdrop
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: [ 7195]     0  7195    11760       97      21        0             0 postdrop
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Out of memory: Kill process 13149 (nginx) score 665 or sacrifice child
+2026-08-18T23:26:06+0000 ip-10-2-1-119.ec2.internal kernel: Killed process 13149 (nginx), UID 0, total-vm:8895624kB, anon-rss:5592612kB, file-rss:28kB, shmem-rss:69920kB
+2026-08-19T01:20:05+0000 ip-10-2-1-119.ec2.internal kernel: Process accounting resumed
+2026-08-19T01:21:53+0000 ip-10-2-1-119.ec2.internal kernel: Process accounting resumed
+2026-08-19T05:47:24+0000 ip-10-2-1-119.ec2.internal kernel: blk_update_request: I/O error, dev fd0, sector 0

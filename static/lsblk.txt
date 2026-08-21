@@ -1,0 +1,9 @@
+$ lsblk -o NAME\,KNAME\,TYPE\,SIZE\,FSTYPE\,MOUNTPOINT\,UUID\,MODEL\,SERIAL\,ROTA\,SCHED
+NAME        KNAME TYPE  SIZE FSTYPE      MOUNTPOINT UUID                                   MODEL            SERIAL                           ROTA SCHED
+fd0         fd0   disk    4K                                                                                                                    1 deadline
+sda         sda   disk   20G                                                               Virtual Disk     60022480aadc008ed32c6ecb3ccff9c2    1 deadline
+└─sda1      sda1  part   20G xfs         /          8c1540fa-e2b4-407d-bcd1-59848a73e463                                                        1 deadline
+sdb         sdb   disk   50G LVM2_member            FsSPL4-37lV-M0eC-UjG4-4P4U-ZMPo-dWivWA Virtual Disk     60022480ca3abc9ec8f09ae64aff74d2    1 deadline
+└─hwvg-hwlv dm-0  lvm  99.9G xfs         /hwdata    4d9536a8-0989-4f27-8c0f-f751f927be92                                                        1 
+sdc         sdc   disk   50G LVM2_member            iXmB85-22rA-NnyS-g0iC-u7Uw-RexY-jAJjfQ Virtual Disk     600224802b74dc67516306b58438c3f0    1 deadline
+└─hwvg-hwlv dm-0  lvm  99.9G xfs         /hwdata    4d9536a8-0989-4f27-8c0f-f751f927be92                                                        1 

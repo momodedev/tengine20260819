@@ -1,0 +1,2 @@
+$ bash -c tr\ \'\\0\'\ \'\ \'\ \</proc/29038/cmdline\;\ echo
+nginx: worker process          

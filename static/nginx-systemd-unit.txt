@@ -1,0 +1,2 @@
+$ systemctl cat nginx
+No files found for nginx.service.

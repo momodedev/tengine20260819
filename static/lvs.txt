@@ -1,0 +1,4 @@
+$ lvs -a -o +devices
+  LV   VG   Attr       LSize   Pool Origin Data%  Meta%  Move Log Cpy%Sync Convert Devices    
+  hwlv hwvg -wi-ao---- <99.88g                                                     /dev/sdb(0)
+  hwlv hwvg -wi-ao---- <99.88g                                                     /dev/sdc(0)

@@ -1,0 +1,4 @@
+$ bash -o pipefail -c find\ /etc/cron.hourly\ /etc/cron.daily\ /etc/cron.weekly\ /etc/cron.monthly\ -maxdepth\ 2\ -type\ f\ -ls\ 2\>/dev/null
+12869255    4 -rwxr-xr-x   1 root     root          392 Aug  8  2019 /etc/cron.hourly/0anacron
+8600409    4 -rwx------   1 root     root          219 Apr  1  2020 /etc/cron.daily/logrotate
+8771895    4 -rwxr-xr-x   1 root     root          618 Oct 30  2018 /etc/cron.daily/man-db.cron

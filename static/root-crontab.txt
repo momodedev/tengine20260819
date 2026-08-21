@@ -1,0 +1,16 @@
+$ crontab -l
+*/1 * * * * (/usr/sbin/ntpdate 0.centos.pool.ntp.org && /sbin/hwclock -w &>/dev/null)
+#02 04 * * * (/bin/bash /opt/huan/logUpload2s3.sh >/tmp/logUpload2s3_$(date +\%Y-\%m-\%d).log 2>&1)
+
+#clean nginx logs
+0 0 * * * /bin/sh /hwdata/ops/scripts/clean_log.sh > /dev/null 2>&1
+* * * * * /bin/sh /hwdata/ops/scripts/collect_nginxstatus.sh
+
+#count nginx 200
+0 5 * * * /bin/sh /hwdata/ops/scripts/count_uc_xxx.sh
+#30 4 * * * /bin/sh /hwdata/ops/scripts/count_2_oss.sh
+01 04 * * * (/bin/bash /hwdata/script/na-cisa-syslog-s3.sh >/tmp/na-cisa-syslog-s3_$(date +\%Y-\%m-\%d).log 2>&1)
+
+48 */2 * * * /bin/bash /etc/titanagent/agent_update_cron.sh >> /var/log/titanagent/check.o.log 2>> /var/log/titanagent/check.e.log
+*/2 * * * * /bin/bash /etc/titanagent/agent_update_exception_cron.sh >> /var/log/titanagent/check.o.log 2>> /var/log/titanagent/check.e.log
+*/2 * * * * /bin/bash /etc/titanagent/agent_monitor_cron.sh >> /var/log/titanagent/edog.o.log 2>> /var/log/titanagent/edog.e.log

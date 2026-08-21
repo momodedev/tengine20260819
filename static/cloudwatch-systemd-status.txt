@@ -1,0 +1,11 @@
+$ systemctl status amazon-cloudwatch-agent --no-pager -l
+● amazon-cloudwatch-agent.service - Amazon CloudWatch Agent
+   Loaded: loaded (/etc/systemd/system/amazon-cloudwatch-agent.service; enabled; vendor preset: disabled)
+   Active: activating (auto-restart) (Result: exit-code) since Wed 2026-08-19 05:47:17 UTC; 6s ago
+  Process: 27953 ExecStart=/opt/aws/amazon-cloudwatch-agent/bin/start-amazon-cloudwatch-agent (code=exited, status=1/FAILURE)
+ Main PID: 27953 (code=exited, status=1/FAILURE)
+   CGroup: /system.slice/amazon-cloudwatch-agent.service
+
+Aug 19 05:47:17 ip-10-2-1-119.ec2.internal systemd[1]: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:47:17 ip-10-2-1-119.ec2.internal systemd[1]: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:47:17 ip-10-2-1-119.ec2.internal systemd[1]: amazon-cloudwatch-agent.service failed.

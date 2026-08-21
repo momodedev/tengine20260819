@@ -1,0 +1,10 @@
+Collection name: tengine-diag-ip-10-2-1-119-20260819T054724Z
+Host: ip-10-2-1-119
+Start UTC: 20260819T054724Z
+End UTC: 20260819T055629Z
+Requested duration seconds: 600
+Interval seconds: 60
+Deep-capture RSS threshold kB: 1048576
+Collection directory: /var/tmp/tengine-diag-ip-10-2-1-119-20260819T054724Z
+Error count: 4
+Missing-tool count: 3

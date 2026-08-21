@@ -1,0 +1,1521 @@
+$ dmesg -T
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys cpuset
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys cpu
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys cpuacct
+[Wed Jul 15 08:57:28 2026] Linux version 3.10.0-1160.31.1.el7.x86_64 (mockbuild@kbuilder.bsys.centos.org) (gcc version 4.8.5 20150623 (Red Hat 4.8.5-44) (GCC) ) #1 SMP Thu Jun 10 13:32:12 UTC 2021
+[Wed Jul 15 08:57:28 2026] Command line: BOOT_IMAGE=/boot/vmlinuz-3.10.0-1160.31.1.el7.x86_64 root=UUID=8c1540fa-e2b4-407d-bcd1-59848a73e463 ro console=tty0 console=ttyS0,115200n8 crashkernel=auto console=ttyS0,115200 LANG=en_US.UTF-8 rootdelay=300 console=ttyS0 earlyprintk=ttyS0 net.ifnames=0
+[Wed Jul 15 08:57:28 2026] e820: BIOS-provided physical RAM map:
+[Wed Jul 15 08:57:28 2026] BIOS-e820: [mem 0x0000000000000000-0x000000000009fbff] usable
+[Wed Jul 15 08:57:28 2026] BIOS-e820: [mem 0x000000000009fc00-0x000000000009ffff] reserved
+[Wed Jul 15 08:57:28 2026] BIOS-e820: [mem 0x00000000000e0000-0x00000000000fffff] reserved
+[Wed Jul 15 08:57:28 2026] BIOS-e820: [mem 0x0000000000100000-0x000000003ffeffff] usable
+[Wed Jul 15 08:57:28 2026] BIOS-e820: [mem 0x000000003fff0000-0x000000003fffefff] ACPI data
+[Wed Jul 15 08:57:28 2026] BIOS-e820: [mem 0x000000003ffff000-0x000000003fffffff] ACPI NVS
+[Wed Jul 15 08:57:28 2026] BIOS-e820: [mem 0x0000000100000000-0x00000002bfffffff] usable
+[Wed Jul 15 08:57:28 2026] bootconsole [earlyser0] enabled
+[Wed Jul 15 08:57:28 2026] NX (Execute Disable) protection: active
+[Wed Jul 15 08:57:28 2026] SMBIOS 2.3 present.
+[Wed Jul 15 08:57:28 2026] DMI: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+[Wed Jul 15 08:57:28 2026] Hypervisor detected: Microsoft HyperV
+[Wed Jul 15 08:57:28 2026] HyperV: features 0xae7f, hints 0x164e24
+[Wed Jul 15 08:57:28 2026] Hyper-V Host Build:26102-10.0-3-0.3611
+[Wed Jul 15 08:57:28 2026] HyperV: LAPIC Timer Frequency: 0x30d40
+[Wed Jul 15 08:57:28 2026] tsc: Marking TSC unstable due to running on Hyper-V
+[Wed Jul 15 08:57:28 2026] Hyper-V: Using ext hypercall for remote TLB flush
+[Wed Jul 15 08:57:28 2026] e820: update [mem 0x00000000-0x00000fff] usable ==> reserved
+[Wed Jul 15 08:57:28 2026] e820: remove [mem 0x000a0000-0x000fffff] usable
+[Wed Jul 15 08:57:28 2026] e820: last_pfn = 0x2c0000 max_arch_pfn = 0x400000000
+[Wed Jul 15 08:57:28 2026] MTRR default type: uncachable
+[Wed Jul 15 08:57:28 2026] MTRR fixed ranges enabled:
+[Wed Jul 15 08:57:28 2026]   00000-9FFFF write-back
+[Wed Jul 15 08:57:28 2026]   A0000-DFFFF uncachable
+[Wed Jul 15 08:57:28 2026]   E0000-FFFFF write-back
+[Wed Jul 15 08:57:28 2026] MTRR variable ranges enabled:
+[Wed Jul 15 08:57:28 2026]   0 base 000000000000 mask 3FFFC0000000 write-back
+[Wed Jul 15 08:57:28 2026]   1 base 000100000000 mask 3FF000000000 write-back
+[Wed Jul 15 08:57:28 2026]   2 disabled
+[Wed Jul 15 08:57:28 2026]   3 disabled
+[Wed Jul 15 08:57:28 2026]   4 disabled
+[Wed Jul 15 08:57:28 2026]   5 disabled
+[Wed Jul 15 08:57:28 2026]   6 disabled
+[Wed Jul 15 08:57:28 2026]   7 disabled
+[Wed Jul 15 08:57:28 2026] PAT configuration [0-7]: WB  WC  UC- UC  WB  WP  UC- UC  
+[Wed Jul 15 08:57:28 2026] e820: update [mem 0x40000000-0xffffffff] usable ==> reserved
+[Wed Jul 15 08:57:28 2026] e820: last_pfn = 0x3fff0 max_arch_pfn = 0x400000000
+[Wed Jul 15 08:57:28 2026] found SMP MP-table at [mem 0x000ff780-0x000ff78f] mapped at [ffffffffff200780]
+[Wed Jul 15 08:57:28 2026] Base memory trampoline at [ffff9736c0099000] 99000 size 24576
+[Wed Jul 15 08:57:28 2026] Using GB pages for direct mapping
+[Wed Jul 15 08:57:28 2026] BRK [0x193e74000, 0x193e74fff] PGTABLE
+[Wed Jul 15 08:57:28 2026] BRK [0x193e75000, 0x193e75fff] PGTABLE
+[Wed Jul 15 08:57:28 2026] BRK [0x193e76000, 0x193e76fff] PGTABLE
+[Wed Jul 15 08:57:28 2026] BRK [0x193e77000, 0x193e77fff] PGTABLE
+[Wed Jul 15 08:57:28 2026] BRK [0x193e78000, 0x193e78fff] PGTABLE
+[Wed Jul 15 08:57:28 2026] RAMDISK: [mem 0x31dbb000-0x34ed5fff]
+[Wed Jul 15 08:57:28 2026] Early table checksum verification disabled
+[Wed Jul 15 08:57:28 2026] ACPI: RSDP 00000000000f5c10 00014 (v00 ACPIAM)
+[Wed Jul 15 08:57:28 2026] ACPI: RSDT 000000003fff0000 00040 (v01 VRTUAL MICROSFT 02002327 MSFT 00000097)
+[Wed Jul 15 08:57:28 2026] ACPI: FACP 000000003fff0200 00081 (v02 VRTUAL MICROSFT 02002327 MSFT 00000097)
+[Wed Jul 15 08:57:28 2026] ACPI: DSDT 000000003fff1d24 03CD5 (v01 MSFTVM MSFTVM02 00000002 INTL 02002026)
+[Wed Jul 15 08:57:28 2026] ACPI: FACS 000000003ffff000 00040
+[Wed Jul 15 08:57:28 2026] ACPI: WAET 000000003fff1a80 00028 (v01 VRTUAL MICROSFT 02002327 MSFT 00000097)
+[Wed Jul 15 08:57:28 2026] ACPI: SLIC 000000003fff1ac0 00176 (v01 VRTUAL MICROSFT 02002327 MSFT 00000097)
+[Wed Jul 15 08:57:28 2026] ACPI: OEM0 000000003fff1cc0 00064 (v01 VRTUAL MICROSFT 02002327 MSFT 00000097)
+[Wed Jul 15 08:57:28 2026] ACPI: SRAT 000000003fff0800 00160 (v02 VRTUAL MICROSFT 00000001 MSFT 00000001)
+[Wed Jul 15 08:57:28 2026] ACPI: APIC 000000003fff0300 00072 (v01 VRTUAL MICROSFT 02002327 MSFT 00000097)
+[Wed Jul 15 08:57:28 2026] ACPI: OEMB 000000003ffff040 00064 (v01 VRTUAL MICROSFT 02002327 MSFT 00000097)
+[Wed Jul 15 08:57:28 2026] ACPI: Local APIC address 0xfee00000
+[Wed Jul 15 08:57:28 2026] SRAT: PXM 0 -> APIC 0x00 -> Node 0
+[Wed Jul 15 08:57:28 2026] SRAT: PXM 0 -> APIC 0x01 -> Node 0
+[Wed Jul 15 08:57:28 2026] SRAT: PXM 0 -> APIC 0x02 -> Node 0
+[Wed Jul 15 08:57:28 2026] SRAT: PXM 0 -> APIC 0x03 -> Node 0
+[Wed Jul 15 08:57:28 2026] SRAT: Node 0 PXM 0 [mem 0x00000000-0x3fffffff] hotplug
+[Wed Jul 15 08:57:28 2026] SRAT: Node 0 PXM 0 [mem 0x100000000-0x2bfffffff] hotplug
+[Wed Jul 15 08:57:28 2026] SRAT: Node 0 PXM 0 [mem 0x2c0000000-0xfbfffffff] hotplug
+[Wed Jul 15 08:57:28 2026] SRAT: Node 0 PXM 0 [mem 0x1000000000-0xffffffffff] hotplug
+[Wed Jul 15 08:57:28 2026] SRAT: Node 0 PXM 0 [mem 0x10000000000-0x1ffffffffff] hotplug
+[Wed Jul 15 08:57:28 2026] SRAT: Node 0 PXM 0 [mem 0x20000000000-0x3ffffffffff] hotplug
+[Wed Jul 15 08:57:28 2026] NUMA: Node 0 [mem 0x00000000-0x3fffffff] + [mem 0x100000000-0x2bfffffff] -> [mem 0x00000000-0x2bfffffff]
+[Wed Jul 15 08:57:28 2026] NODE_DATA(0) allocated [mem 0x2bffd9000-0x2bfffffff]
+[Wed Jul 15 08:57:28 2026] Reserving 161MB of memory at 624MB for crashkernel (System RAM: 8191MB)
+[Wed Jul 15 08:57:28 2026] Zone ranges:
+[Wed Jul 15 08:57:28 2026]   DMA      [mem 0x00001000-0x00ffffff]
+[Wed Jul 15 08:57:28 2026]   DMA32    [mem 0x01000000-0xffffffff]
+[Wed Jul 15 08:57:28 2026]   Normal   [mem 0x100000000-0x2bfffffff]
+[Wed Jul 15 08:57:28 2026] Movable zone start for each node
+[Wed Jul 15 08:57:28 2026] Early memory node ranges
+[Wed Jul 15 08:57:28 2026]   node   0: [mem 0x00001000-0x0009efff]
+[Wed Jul 15 08:57:28 2026]   node   0: [mem 0x00100000-0x3ffeffff]
+[Wed Jul 15 08:57:28 2026]   node   0: [mem 0x100000000-0x2bfffffff]
+[Wed Jul 15 08:57:28 2026] Initmem setup node 0 [mem 0x00001000-0x2bfffffff]
+[Wed Jul 15 08:57:28 2026] On node 0 totalpages: 2097038
+[Wed Jul 15 08:57:28 2026]   DMA zone: 64 pages used for memmap
+[Wed Jul 15 08:57:28 2026]   DMA zone: 21 pages reserved
+[Wed Jul 15 08:57:28 2026]   DMA zone: 3998 pages, LIFO batch:0
+[Wed Jul 15 08:57:28 2026]   DMA32 zone: 4032 pages used for memmap
+[Wed Jul 15 08:57:28 2026]   DMA32 zone: 258032 pages, LIFO batch:31
+[Wed Jul 15 08:57:28 2026]   Normal zone: 28672 pages used for memmap
+[Wed Jul 15 08:57:28 2026]   Normal zone: 1835008 pages, LIFO batch:31
+[Wed Jul 15 08:57:28 2026] ACPI: PM-Timer IO Port: 0x408
+[Wed Jul 15 08:57:28 2026] ACPI: Local APIC address 0xfee00000
+[Wed Jul 15 08:57:28 2026] ACPI: LAPIC (acpi_id[0x01] lapic_id[0x00] enabled)
+[Wed Jul 15 08:57:28 2026] ACPI: LAPIC (acpi_id[0x02] lapic_id[0x01] enabled)
+[Wed Jul 15 08:57:28 2026] ACPI: LAPIC (acpi_id[0x03] lapic_id[0x02] enabled)
+[Wed Jul 15 08:57:28 2026] ACPI: LAPIC (acpi_id[0x04] lapic_id[0x03] enabled)
+[Wed Jul 15 08:57:28 2026] ACPI: LAPIC_NMI (acpi_id[0xff] dfl dfl lint[0x1])
+[Wed Jul 15 08:57:28 2026] ACPI: IOAPIC (id[0x00] address[0xfec00000] gsi_base[0])
+[Wed Jul 15 08:57:28 2026] IOAPIC[0]: apic_id 0, version 17, address 0xfec00000, GSI 0-23
+[Wed Jul 15 08:57:28 2026] ACPI: INT_SRC_OVR (bus 0 bus_irq 0 global_irq 2 dfl dfl)
+[Wed Jul 15 08:57:28 2026] ACPI: INT_SRC_OVR (bus 0 bus_irq 9 global_irq 9 high level)
+[Wed Jul 15 08:57:28 2026] ACPI: IRQ0 used by override.
+[Wed Jul 15 08:57:28 2026] ACPI: IRQ9 used by override.
+[Wed Jul 15 08:57:28 2026] Using ACPI (MADT) for SMP configuration information
+[Wed Jul 15 08:57:28 2026] smpboot: Allowing 4 CPUs, 0 hotplug CPUs
+[Wed Jul 15 08:57:28 2026] PM: Registered nosave memory: [mem 0x0009f000-0x0009ffff]
+[Wed Jul 15 08:57:28 2026] PM: Registered nosave memory: [mem 0x000a0000-0x000dffff]
+[Wed Jul 15 08:57:28 2026] PM: Registered nosave memory: [mem 0x000e0000-0x000fffff]
+[Wed Jul 15 08:57:28 2026] PM: Registered nosave memory: [mem 0x3fff0000-0x3fffefff]
+[Wed Jul 15 08:57:28 2026] PM: Registered nosave memory: [mem 0x3ffff000-0x3fffffff]
+[Wed Jul 15 08:57:28 2026] PM: Registered nosave memory: [mem 0x40000000-0xffffffff]
+[Wed Jul 15 08:57:28 2026] e820: [mem 0x40000000-0xffffffff] available for PCI devices
+[Wed Jul 15 08:57:28 2026] Booting paravirtualized kernel on bare hardware
+[Wed Jul 15 08:57:28 2026] setup_percpu: NR_CPUS:5120 nr_cpumask_bits:4 nr_cpu_ids:4 nr_node_ids:1
+[Wed Jul 15 08:57:28 2026] percpu: Embedded 38 pages/cpu s118784 r8192 d28672 u524288
+[Wed Jul 15 08:57:28 2026] pcpu-alloc: s118784 r8192 d28672 u524288 alloc=1*2097152
+[Wed Jul 15 08:57:28 2026] pcpu-alloc: [0] 0 1 2 3 
+[Wed Jul 15 08:57:28 2026] Built 1 zonelists in Zone order, mobility grouping on.  Total pages: 2064249
+[Wed Jul 15 08:57:28 2026] Policy zone: Normal
+[Wed Jul 15 08:57:28 2026] Kernel command line: BOOT_IMAGE=/boot/vmlinuz-3.10.0-1160.31.1.el7.x86_64 root=UUID=8c1540fa-e2b4-407d-bcd1-59848a73e463 ro console=tty0 console=ttyS0,115200n8 crashkernel=auto console=ttyS0,115200 LANG=en_US.UTF-8 rootdelay=300 console=ttyS0 earlyprintk=ttyS0 net.ifnames=0
+[Wed Jul 15 08:57:28 2026] PID hash table entries: 4096 (order: 3, 32768 bytes)
+[Wed Jul 15 08:57:28 2026] x86/fpu: xstate_offset[2]: 0240, xstate_sizes[2]: 0100
+[Wed Jul 15 08:57:28 2026] x86/fpu: xstate_offset[3]: 0000, xstate_sizes[3]: 0000
+[Wed Jul 15 08:57:28 2026] x86/fpu: xstate_offset[4]: 0000, xstate_sizes[4]: 0000
+[Wed Jul 15 08:57:28 2026] x86/fpu: xstate_offset[5]: 0440, xstate_sizes[5]: 0040
+[Wed Jul 15 08:57:28 2026] x86/fpu: xstate_offset[6]: 0480, xstate_sizes[6]: 0200
+[Wed Jul 15 08:57:28 2026] x86/fpu: xstate_offset[7]: 0680, xstate_sizes[7]: 0400
+[Wed Jul 15 08:57:28 2026] xsave: enabled xstate_bv 0xe7, cntxt size 0xa80 using standard form
+[Wed Jul 15 08:57:28 2026] Memory: 2864472k/11534336k available (7796k kernel code, 3146184k absent, 432324k reserved, 5947k data, 1980k init)
+[Wed Jul 15 08:57:28 2026] SLUB: HWalign=64, Order=0-3, MinObjects=0, CPUs=4, Nodes=1
+[Wed Jul 15 08:57:28 2026] Hierarchical RCU implementation.
+[Wed Jul 15 08:57:28 2026] 	RCU restricting CPUs from NR_CPUS=5120 to nr_cpu_ids=4.
+[Wed Jul 15 08:57:28 2026] NR_IRQS:327936 nr_irqs:456 0
+[Wed Jul 15 08:57:28 2026] Console: colour VGA+ 80x25
+[Wed Jul 15 08:57:28 2026] console [tty0] enabled
+[Wed Jul 15 08:57:28 2026] console [ttyS0] enabled, bootconsole disabled
+[Wed Jul 15 08:57:28 2026] allocated 67108864 bytes of page_cgroup
+[Wed Jul 15 08:57:28 2026] please try 'cgroup_disable=memory' option if you don't want memory cgroups
+[Wed Jul 15 08:57:28 2026] tsc: Detected 2793.437 MHz processor
+[Wed Jul 15 08:57:28 2026] Calibrating delay loop (skipped), value calculated using timer frequency.. 5586.87 BogoMIPS (lpj=2793437)
+[Wed Jul 15 08:57:28 2026] pid_max: default: 32768 minimum: 301
+[Wed Jul 15 08:57:28 2026] Security Framework initialized
+[Wed Jul 15 08:57:28 2026] SELinux:  Initializing.
+[Wed Jul 15 08:57:28 2026] SELinux:  Starting in permissive mode
+[Wed Jul 15 08:57:28 2026] Yama: becoming mindful.
+[Wed Jul 15 08:57:28 2026] Dentry cache hash table entries: 1048576 (order: 11, 8388608 bytes)
+[Wed Jul 15 08:57:28 2026] Inode-cache hash table entries: 524288 (order: 10, 4194304 bytes)
+[Wed Jul 15 08:57:28 2026] Mount-cache hash table entries: 16384 (order: 5, 131072 bytes)
+[Wed Jul 15 08:57:28 2026] Mountpoint-cache hash table entries: 16384 (order: 5, 131072 bytes)
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys memory
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys devices
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys freezer
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys net_cls
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys blkio
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys perf_event
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys hugetlb
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys pids
+[Wed Jul 15 08:57:28 2026] Initializing cgroup subsys net_prio
+[Wed Jul 15 08:57:28 2026] x86/cpu: User Mode Instruction Prevention (UMIP) activated
+[Wed Jul 15 08:57:28 2026] Last level iTLB entries: 4KB 0, 2MB 0, 4MB 0
+[Wed Jul 15 08:57:28 2026] Last level dTLB entries: 4KB 0, 2MB 0, 4MB 0
+[Wed Jul 15 08:57:28 2026] tlb_flushall_shift: 6
+[Wed Jul 15 08:57:28 2026] FEATURE SPEC_CTRL Not Present
+[Wed Jul 15 08:57:28 2026] FEATURE IBPB_SUPPORT Not Present
+[Wed Jul 15 08:57:28 2026] Spectre V1 : Mitigation: Load fences, usercopy/swapgs barriers and __user pointer sanitization
+[Wed Jul 15 08:57:28 2026] Spectre V2 : Vulnerable: Retpoline without IBPB
+[Wed Jul 15 08:57:28 2026] Speculative Store Bypass: Vulnerable
+[Wed Jul 15 08:57:28 2026] Freeing SMP alternatives: 28k freed
+[Wed Jul 15 08:57:28 2026] ACPI: Core revision 20130517
+[Wed Jul 15 08:57:28 2026] ACPI: All ACPI Tables successfully acquired
+[Wed Jul 15 08:57:28 2026] ftrace: allocating 29683 entries in 116 pages
+[Wed Jul 15 08:57:28 2026] ..TIMER: vector=0x30 apic1=0 pin1=2 apic2=-1 pin2=-1
+[Wed Jul 15 08:57:28 2026] smpboot: CPU0: Intel(R) Xeon(R) Platinum 8370C CPU @ 2.80GHz (fam: 06, model: 6a, stepping: 06)
+[Wed Jul 15 08:57:28 2026] TSC deadline timer enabled
+[Wed Jul 15 08:57:28 2026] Performance Events: unsupported p6 CPU model 106 no PMU driver, software events only.
+[Wed Jul 15 08:57:28 2026] NMI watchdog: disabled (cpu0): hardware events not enabled
+[Wed Jul 15 08:57:28 2026] NMI watchdog: Shutting down hard lockup detector on all cpus
+[Wed Jul 15 08:57:28 2026] smpboot: Booting Node   0, Processors  #1 #2 #3 OK
+[Wed Jul 15 08:57:28 2026] Brought up 4 CPUs
+[Wed Jul 15 08:57:28 2026] smpboot: Max logical packages: 1
+[Wed Jul 15 08:57:28 2026] smpboot: Total of 4 processors activated (22347.49 BogoMIPS)
+[Wed Jul 15 08:57:28 2026] node 0 initialised, 1272839 pages in 15ms
+[Wed Jul 15 08:57:28 2026] devtmpfs: initialized
+[Wed Jul 15 08:57:28 2026] x86/mm: Memory block size: 128MB
+[Wed Jul 15 08:57:28 2026] EVM: security.selinux
+[Wed Jul 15 08:57:28 2026] EVM: security.ima
+[Wed Jul 15 08:57:28 2026] EVM: security.capability
+[Wed Jul 15 08:57:28 2026] PM: Registering ACPI NVS region [mem 0x3ffff000-0x3fffffff] (4096 bytes)
+[Wed Jul 15 08:57:28 2026] atomic64 test passed for x86-64 platform with CX8 and with SSE
+[Wed Jul 15 08:57:28 2026] pinctrl core: initialized pinctrl subsystem
+[Wed Jul 15 08:57:28 2026] RTC time:  8:57:28, date: 07/15/26
+[Wed Jul 15 08:57:28 2026] NET: Registered protocol family 16
+[Wed Jul 15 08:57:28 2026] ACPI: bus type PCI registered
+[Wed Jul 15 08:57:28 2026] acpiphp: ACPI Hot Plug PCI Controller Driver version: 0.5
+[Wed Jul 15 08:57:28 2026] PCI: Using configuration type 1 for base access
+[Wed Jul 15 08:57:28 2026] ACPI: Added _OSI(Module Device)
+[Wed Jul 15 08:57:28 2026] ACPI: Added _OSI(Processor Device)
+[Wed Jul 15 08:57:28 2026] ACPI: Added _OSI(3.0 _SCP Extensions)
+[Wed Jul 15 08:57:28 2026] ACPI: Added _OSI(Processor Aggregator Device)
+[Wed Jul 15 08:57:28 2026] ACPI: Added _OSI(Linux-Dell-Video)
+[Wed Jul 15 08:57:28 2026] ACPI: EC: Look up EC in DSDT
+[Wed Jul 15 08:57:28 2026] ACPI: Executed 1 blocks of module-level executable AML code
+[Wed Jul 15 08:57:28 2026] ACPI: Interpreter enabled
+[Wed Jul 15 08:57:28 2026] ACPI: (supports S0 S5)
+[Wed Jul 15 08:57:28 2026] ACPI: Using IOAPIC for interrupt routing
+[Wed Jul 15 08:57:28 2026] PCI: Using host bridge windows from ACPI; if necessary, use "pci=nocrs" and report a bug
+[Wed Jul 15 08:57:28 2026] ACPI: Enabled 1 GPEs in block 00 to 0F
+[Wed Jul 15 08:57:28 2026] ACPI: PCI Root Bridge [PCI0] (domain 0000 [bus 00-ff])
+[Wed Jul 15 08:57:28 2026] acpi PNP0A03:00: _OSC: OS supports [ASPM ClockPM Segments MSI]
+[Wed Jul 15 08:57:28 2026] acpi PNP0A03:00: _OSC failed (AE_NOT_FOUND); disabling ASPM
+[Wed Jul 15 08:57:28 2026] acpi PNP0A03:00: fail to add MMCONFIG information, can't access extended PCI configuration space under this bridge.
+[Wed Jul 15 08:57:28 2026] PCI host bridge to bus 0000:00
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: root bus resource [mem 0xfc0000000-0xfffffffff window]
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: root bus resource [io  0x0000-0x0cf7 window]
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: root bus resource [io  0x0d00-0xffff window]
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: root bus resource [mem 0x000a0000-0x000bffff window]
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: root bus resource [mem 0x40000000-0xfffbffff window]
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: root bus resource [bus 00-ff]
+[Wed Jul 15 08:57:28 2026] pci 0000:00:00.0: [8086:7192] type 00 class 0x060000
+[Wed Jul 15 08:57:28 2026] pci 0000:00:07.0: [8086:7110] type 00 class 0x060100
+[Wed Jul 15 08:57:28 2026] pci 0000:00:07.1: [8086:7111] type 00 class 0x010180
+[Wed Jul 15 08:57:28 2026] pci 0000:00:07.1: reg 0x20: [io  0xffa0-0xffaf]
+[Wed Jul 15 08:57:28 2026] pci 0000:00:07.1: legacy IDE quirk: reg 0x10: [io  0x01f0-0x01f7]
+[Wed Jul 15 08:57:28 2026] pci 0000:00:07.1: legacy IDE quirk: reg 0x14: [io  0x03f6]
+[Wed Jul 15 08:57:28 2026] pci 0000:00:07.1: legacy IDE quirk: reg 0x18: [io  0x0170-0x0177]
+[Wed Jul 15 08:57:28 2026] pci 0000:00:07.1: legacy IDE quirk: reg 0x1c: [io  0x0376]
+[Wed Jul 15 08:57:28 2026] pci 0000:00:07.3: [8086:7113] type 00 class 0x068000
+[Wed Jul 15 08:57:28 2026] * Found PM-Timer Bug on the chipset. Due to workarounds for a bug,
+* this clock source is slow. Consider trying other clock sources
+[Wed Jul 15 08:57:28 2026] pci 0000:00:07.3: quirk: [io  0x0400-0x043f] claimed by PIIX4 ACPI
+[Wed Jul 15 08:57:28 2026] pci 0000:00:08.0: [1414:5353] type 00 class 0x030000
+[Wed Jul 15 08:57:28 2026] pci 0000:00:08.0: reg 0x10: [mem 0xf8000000-0xfbffffff]
+[Wed Jul 15 08:57:28 2026] ACPI: PCI Interrupt Link [LNKA] (IRQs 3 4 5 7 9 10 *11 12 14 15)
+[Wed Jul 15 08:57:28 2026] ACPI: PCI Interrupt Link [LNKB] (IRQs 3 4 5 7 9 10 11 12 14 15) *0, disabled.
+[Wed Jul 15 08:57:28 2026] ACPI: PCI Interrupt Link [LNKC] (IRQs 3 4 5 7 9 10 11 12 14 15) *0, disabled.
+[Wed Jul 15 08:57:28 2026] ACPI: PCI Interrupt Link [LNKD] (IRQs 3 4 5 7 9 10 11 12 14 15) *0, disabled.
+[Wed Jul 15 08:57:28 2026] vgaarb: device added: PCI:0000:00:08.0,decodes=io+mem,owns=io+mem,locks=none
+[Wed Jul 15 08:57:28 2026] vgaarb: loaded
+[Wed Jul 15 08:57:28 2026] vgaarb: bridge control possible 0000:00:08.0
+[Wed Jul 15 08:57:28 2026] SCSI subsystem initialized
+[Wed Jul 15 08:57:28 2026] ACPI: bus type USB registered
+[Wed Jul 15 08:57:28 2026] usbcore: registered new interface driver usbfs
+[Wed Jul 15 08:57:28 2026] usbcore: registered new interface driver hub
+[Wed Jul 15 08:57:28 2026] usbcore: registered new device driver usb
+[Wed Jul 15 08:57:28 2026] EDAC MC: Ver: 3.0.0
+[Wed Jul 15 08:57:28 2026] PCI: Using ACPI for IRQ routing
+[Wed Jul 15 08:57:28 2026] PCI: pci_cache_line_size set to 64 bytes
+[Wed Jul 15 08:57:28 2026] e820: reserve RAM buffer [mem 0x0009fc00-0x0009ffff]
+[Wed Jul 15 08:57:28 2026] e820: reserve RAM buffer [mem 0x3fff0000-0x3fffffff]
+[Wed Jul 15 08:57:28 2026] NetLabel: Initializing
+[Wed Jul 15 08:57:28 2026] NetLabel:  domain hash size = 128
+[Wed Jul 15 08:57:28 2026] NetLabel:  protocols = UNLABELED CIPSOv4
+[Wed Jul 15 08:57:28 2026] NetLabel:  unlabeled traffic allowed by default
+[Wed Jul 15 08:57:28 2026] amd_nb: Cannot enumerate AMD northbridges
+[Wed Jul 15 08:57:28 2026] Switched to clocksource hyperv_clocksource_tsc_page
+[Wed Jul 15 08:57:28 2026] pnp: PnP ACPI init
+[Wed Jul 15 08:57:28 2026] ACPI: bus type PNP registered
+[Wed Jul 15 08:57:28 2026] pnp 00:00: Plug and Play ACPI device, IDs PNP0b00 (active)
+[Wed Jul 15 08:57:28 2026] pnp 00:01: Plug and Play ACPI device, IDs PNP0303 PNP030b (active)
+[Wed Jul 15 08:57:28 2026] pnp 00:02: Plug and Play ACPI device, IDs PNP0f03 PNP0f13 (active)
+[Wed Jul 15 08:57:28 2026] pnp 00:03: [dma 0 disabled]
+[Wed Jul 15 08:57:28 2026] pnp 00:03: Plug and Play ACPI device, IDs PNP0501 (active)
+[Wed Jul 15 08:57:28 2026] pnp 00:04: [dma 0 disabled]
+[Wed Jul 15 08:57:28 2026] pnp 00:04: Plug and Play ACPI device, IDs PNP0501 (active)
+[Wed Jul 15 08:57:28 2026] pnp 00:05: [dma 2]
+[Wed Jul 15 08:57:28 2026] pnp 00:05: Plug and Play ACPI device, IDs PNP0700 (active)
+[Wed Jul 15 08:57:28 2026] system 00:06: [io  0x01e0-0x01ef] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:06: [io  0x0160-0x016f] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:06: [io  0x0278-0x027f] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:06: [io  0x0378-0x037f] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:06: [io  0x0678-0x067f] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:06: [io  0x0778-0x077f] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:06: [io  0x04d0-0x04d1] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:06: Plug and Play ACPI device, IDs PNP0c02 (active)
+[Wed Jul 15 08:57:28 2026] system 00:07: [io  0x0400-0x043f] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:07: [io  0x0370-0x0371] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:07: [io  0x0440-0x044f] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:07: [mem 0xfec00000-0xfec00fff] could not be reserved
+[Wed Jul 15 08:57:28 2026] system 00:07: [mem 0xfee00000-0xfee00fff] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:07: Plug and Play ACPI device, IDs PNP0c02 (active)
+[Wed Jul 15 08:57:28 2026] system 00:08: [mem 0x00000000-0x0009ffff] could not be reserved
+[Wed Jul 15 08:57:28 2026] system 00:08: [mem 0x000c0000-0x000dffff] could not be reserved
+[Wed Jul 15 08:57:28 2026] system 00:08: [mem 0x000e0000-0x000fffff] could not be reserved
+[Wed Jul 15 08:57:28 2026] system 00:08: [mem 0x00100000-0x3fffffff] could not be reserved
+[Wed Jul 15 08:57:28 2026] system 00:08: [mem 0xfffc0000-0xffffffff] has been reserved
+[Wed Jul 15 08:57:28 2026] system 00:08: Plug and Play ACPI device, IDs PNP0c01 (active)
+[Wed Jul 15 08:57:28 2026] pnp: PnP ACPI: found 9 devices
+[Wed Jul 15 08:57:28 2026] ACPI: bus type PNP unregistered
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: resource 4 [mem 0xfc0000000-0xfffffffff window]
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: resource 5 [io  0x0000-0x0cf7 window]
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: resource 6 [io  0x0d00-0xffff window]
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: resource 7 [mem 0x000a0000-0x000bffff window]
+[Wed Jul 15 08:57:28 2026] pci_bus 0000:00: resource 8 [mem 0x40000000-0xfffbffff window]
+[Wed Jul 15 08:57:28 2026] NET: Registered protocol family 2
+[Wed Jul 15 08:57:28 2026] TCP established hash table entries: 65536 (order: 7, 524288 bytes)
+[Wed Jul 15 08:57:28 2026] TCP bind hash table entries: 65536 (order: 8, 1048576 bytes)
+[Wed Jul 15 08:57:28 2026] TCP: Hash tables configured (established 65536 bind 65536)
+[Wed Jul 15 08:57:28 2026] TCP: reno registered
+[Wed Jul 15 08:57:28 2026] UDP hash table entries: 4096 (order: 5, 131072 bytes)
+[Wed Jul 15 08:57:28 2026] UDP-Lite hash table entries: 4096 (order: 5, 131072 bytes)
+[Wed Jul 15 08:57:28 2026] NET: Registered protocol family 1
+[Wed Jul 15 08:57:28 2026] pci 0000:00:00.0: Limiting direct PCI/PCI transfers
+[Wed Jul 15 08:57:28 2026] pci 0000:00:08.0: Boot video device
+[Wed Jul 15 08:57:28 2026] PCI: CLS 0 bytes, default 64
+[Wed Jul 15 08:57:28 2026] Unpacking initramfs...
+[Wed Jul 15 08:57:28 2026] Freeing initrd memory: 50284k freed
+[Wed Jul 15 08:57:28 2026] PCI-DMA: Using software bounce buffering for IO (SWIOTLB)
+[Wed Jul 15 08:57:28 2026] software IO TLB [mem 0x3bff0000-0x3fff0000] (64MB) mapped at [ffff9736fbff0000-ffff9736fffeffff]
+[Wed Jul 15 08:57:28 2026] sha1_ssse3: Using SHA-NI optimized SHA-1 implementation
+[Wed Jul 15 08:57:28 2026] sha256_ssse3: Using SHA-256-NI optimized SHA-256 implementation
+[Wed Jul 15 08:57:28 2026] futex hash table entries: 1024 (order: 4, 65536 bytes)
+[Wed Jul 15 08:57:28 2026] Initialise system trusted keyring
+[Wed Jul 15 08:57:28 2026] audit: initializing netlink socket (disabled)
+[Wed Jul 15 08:57:28 2026] type=2000 audit(1784105848.839:1): initialized
+[Wed Jul 15 08:57:28 2026] HugeTLB registered 1 GB page size, pre-allocated 0 pages
+[Wed Jul 15 08:57:28 2026] HugeTLB registered 2 MB page size, pre-allocated 0 pages
+[Wed Jul 15 08:57:28 2026] zpool: loaded
+[Wed Jul 15 08:57:28 2026] zbud: loaded
+[Wed Jul 15 08:57:28 2026] VFS: Disk quotas dquot_6.5.2
+[Wed Jul 15 08:57:28 2026] Dquot-cache hash table entries: 512 (order 0, 4096 bytes)
+[Wed Jul 15 08:57:28 2026] Key type big_key registered
+[Wed Jul 15 08:57:28 2026] SELinux:  Registering netfilter hooks
+[Wed Jul 15 08:57:28 2026] NET: Registered protocol family 38
+[Wed Jul 15 08:57:28 2026] Key type asymmetric registered
+[Wed Jul 15 08:57:28 2026] Asymmetric key parser 'x509' registered
+[Wed Jul 15 08:57:28 2026] Block layer SCSI generic (bsg) driver version 0.4 loaded (major 248)
+[Wed Jul 15 08:57:28 2026] io scheduler noop registered
+[Wed Jul 15 08:57:28 2026] io scheduler deadline registered (default)
+[Wed Jul 15 08:57:28 2026] io scheduler cfq registered
+[Wed Jul 15 08:57:28 2026] io scheduler mq-deadline registered
+[Wed Jul 15 08:57:28 2026] io scheduler kyber registered
+[Wed Jul 15 08:57:28 2026] pci_hotplug: PCI Hot Plug PCI Core version: 0.5
+[Wed Jul 15 08:57:28 2026] pciehp: PCI Express Hot Plug Controller Driver version: 0.4
+[Wed Jul 15 08:57:28 2026] shpchp: Standard Hot Plug PCI Controller Driver version: 0.4
+[Wed Jul 15 08:57:28 2026] intel_idle: does not run on family 6 model 106
+[Wed Jul 15 08:57:28 2026] input: Power Button as /devices/LNXSYSTM:00/LNXPWRBN:00/input/input0
+[Wed Jul 15 08:57:28 2026] ACPI: Power Button [PWRF]
+[Wed Jul 15 08:57:28 2026] GHES: HEST is not enabled!
+[Wed Jul 15 08:57:28 2026] Serial: 8250/16550 driver, 4 ports, IRQ sharing enabled
+[Wed Jul 15 08:57:28 2026] 00:03: ttyS0 at I/O 0x3f8 (irq = 4) is a 16550A
+[Wed Jul 15 08:57:29 2026] 00:04: ttyS1 at I/O 0x2f8 (irq = 3) is a 16550A
+[Wed Jul 15 08:57:29 2026] Non-volatile memory driver v1.3
+[Wed Jul 15 08:57:29 2026] Linux agpgart interface v0.103
+[Wed Jul 15 08:57:29 2026] crash memory driver: version 1.1
+[Wed Jul 15 08:57:29 2026] rdac: device handler registered
+[Wed Jul 15 08:57:29 2026] hp_sw: device handler registered
+[Wed Jul 15 08:57:29 2026] emc: device handler registered
+[Wed Jul 15 08:57:29 2026] alua: device handler registered
+[Wed Jul 15 08:57:29 2026] libphy: Fixed MDIO Bus: probed
+[Wed Jul 15 08:57:29 2026] ehci_hcd: USB 2.0 'Enhanced' Host Controller (EHCI) Driver
+[Wed Jul 15 08:57:29 2026] ehci-pci: EHCI PCI platform driver
+[Wed Jul 15 08:57:29 2026] ohci_hcd: USB 1.1 'Open' Host Controller (OHCI) Driver
+[Wed Jul 15 08:57:29 2026] ohci-pci: OHCI PCI platform driver
+[Wed Jul 15 08:57:29 2026] uhci_hcd: USB Universal Host Controller Interface driver
+[Wed Jul 15 08:57:29 2026] usbcore: registered new interface driver usbserial_generic
+[Wed Jul 15 08:57:29 2026] usbserial: USB Serial support registered for generic
+[Wed Jul 15 08:57:29 2026] i8042: PNP: PS/2 Controller [PNP0303:PS2K,PNP0f03:PS2M] at 0x60,0x64 irq 1,12
+[Wed Jul 15 08:57:29 2026] serio: i8042 KBD port at 0x60,0x64 irq 1
+[Wed Jul 15 08:57:29 2026] serio: i8042 AUX port at 0x60,0x64 irq 12
+[Wed Jul 15 08:57:29 2026] mousedev: PS/2 mouse device common for all mice
+[Wed Jul 15 08:57:29 2026] rtc_cmos 00:00: RTC can wake from S4
+[Wed Jul 15 08:57:29 2026] rtc_cmos 00:00: rtc core: registered rtc_cmos as rtc0
+[Wed Jul 15 08:57:29 2026] rtc_cmos 00:00: alarms up to one month, 114 bytes nvram
+[Wed Jul 15 08:57:29 2026] cpuidle: using governor menu
+[Wed Jul 15 08:57:29 2026] hidraw: raw HID events driver (C) Jiri Kosina
+[Wed Jul 15 08:57:29 2026] input: AT Translated Set 2 keyboard as /devices/platform/i8042/serio0/input/input1
+[Wed Jul 15 08:57:29 2026] usbcore: registered new interface driver usbhid
+[Wed Jul 15 08:57:29 2026] usbhid: USB HID core driver
+[Wed Jul 15 08:57:29 2026] drop_monitor: Initializing network drop monitor service
+[Wed Jul 15 08:57:29 2026] Netfilter messages via NETLINK v0.30.
+[Wed Jul 15 08:57:29 2026] TCP: cubic registered
+[Wed Jul 15 08:57:29 2026] Initializing XFRM netlink socket
+[Wed Jul 15 08:57:29 2026] NET: Registered protocol family 10
+[Wed Jul 15 08:57:29 2026] NET: Registered protocol family 17
+[Wed Jul 15 08:57:29 2026] mpls_gso: MPLS GSO support
+[Wed Jul 15 08:57:29 2026] mce: Using 1 MCE banks
+[Wed Jul 15 08:57:29 2026] PM: Hibernation image not present or could not be loaded.
+[Wed Jul 15 08:57:29 2026] Loading compiled-in X.509 certificates
+[Wed Jul 15 08:57:29 2026] Loaded X.509 cert 'CentOS Linux kpatch signing key: ea0413152cde1d98ebdca3fe6f0230904c9ef717'
+[Wed Jul 15 08:57:29 2026] Loaded X.509 cert 'CentOS Linux Driver update signing key: 7f421ee0ab69461574bb358861dbe77762a4201b'
+[Wed Jul 15 08:57:29 2026] Loaded X.509 cert 'CentOS Linux kernel signing key: 37af3bf21974ad2408256639ae87c7823aa3c04c'
+[Wed Jul 15 08:57:29 2026] registered taskstats version 1
+[Wed Jul 15 08:57:29 2026] page_owner is disabled
+[Wed Jul 15 08:57:29 2026] Key type trusted registered
+[Wed Jul 15 08:57:29 2026] Key type encrypted registered
+[Wed Jul 15 08:57:29 2026] IMA: No TPM chip found, activating TPM-bypass! (rc=-19)
+[Wed Jul 15 08:57:29 2026] BERT: Boot Error Record Table support is disabled. Enable it by using bert_enable as kernel parameter.
+[Wed Jul 15 08:57:29 2026]   Magic number: 2:423:978
+[Wed Jul 15 08:57:29 2026] rtc_cmos 00:00: setting system clock to 2026-07-15 08:57:29 UTC (1784105849)
+[Wed Jul 15 08:57:29 2026] Freeing unused kernel memory: 1980k freed
+[Wed Jul 15 08:57:29 2026] Write protecting the kernel read-only data: 12288k
+[Wed Jul 15 08:57:29 2026] Freeing unused kernel memory: 384k freed
+[Wed Jul 15 08:57:29 2026] Freeing unused kernel memory: 532k freed
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] systemd[1]: systemd 219 running in system mode. (+PAM +AUDIT +SELINUX +IMA -APPARMOR +SMACK +SYSVINIT +UTMP +LIBCRYPTSETUP +GCRYPT +GNUTLS +ACL +XZ +LZ4 -SECCOMP +BLKID +ELFUTILS +KMOD +IDN)
+[Wed Jul 15 08:57:29 2026] systemd[1]: Detected virtualization microsoft.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Detected architecture x86-64.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Running in initial RAM disk.
+[Wed Jul 15 08:57:29 2026] systemd[1]: No hostname configured.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Set hostname to <localhost>.
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] systemd[1]: Initializing machine ID from random generator.
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] random: systemd: uninitialized urandom read (16 bytes read)
+[Wed Jul 15 08:57:29 2026] systemd[1]: Created slice Root Slice.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Created slice System Slice.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Listening on Journal Socket.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Starting Journal Service...
+[Wed Jul 15 08:57:29 2026] systemd[1]: Started Dispatch Password Requests to Console Directory Watch.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Reached target Paths.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Listening on udev Control Socket.
+[Wed Jul 15 08:57:29 2026] psmouse serio1: alps: Unknown ALPS touchpad: E7=12 00 64, EC=12 00 64
+[Wed Jul 15 08:57:29 2026] systemd[1]: Reached target Local File Systems.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Reached target Swap.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Reached target Timers.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Starting Create list of required static device nodes for the current kernel...
+[Wed Jul 15 08:57:29 2026] systemd[1]: Reached target Slices.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Listening on udev Kernel Socket.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Reached target Sockets.
+[Wed Jul 15 08:57:29 2026] systemd[1]: Starting dracut cmdline hook...
+[Wed Jul 15 08:57:29 2026] random: fast init done
+[Wed Jul 15 08:57:29 2026] systemd[1]: Starting Apply Kernel Variables...
+[Wed Jul 15 08:57:29 2026] systemd[1]: Started Journal Service.
+[Wed Jul 15 08:57:29 2026] device-mapper: uevent: version 1.0.3
+[Wed Jul 15 08:57:29 2026] device-mapper: ioctl: 4.37.1-ioctl (2018-04-03) initialised: dm-devel@redhat.com
+[Wed Jul 15 08:57:29 2026] RPC: Registered named UNIX socket transport module.
+[Wed Jul 15 08:57:29 2026] RPC: Registered udp transport module.
+[Wed Jul 15 08:57:29 2026] RPC: Registered tcp transport module.
+[Wed Jul 15 08:57:29 2026] RPC: Registered tcp NFSv4.1 backchannel transport module.
+[Wed Jul 15 08:57:29 2026] psmouse serio1: trackpoint: failed to get extended button data, assuming 3 buttons
+[Wed Jul 15 08:57:29 2026] Floppy drive(s): fd0 is 1.44M
+[Wed Jul 15 08:57:29 2026] hv_vmbus: Vmbus version:5.0
+[Wed Jul 15 08:57:29 2026] hv_vmbus: Unknown GUID: c376c1c3-d276-48d2-90a9-c04748072c60
+[Wed Jul 15 08:57:29 2026] FDC 0 is an 82078.
+[Wed Jul 15 08:57:29 2026] libata version 3.00 loaded.
+[Wed Jul 15 08:57:29 2026] ata_piix 0000:00:07.1: version 2.13
+[Wed Jul 15 08:57:29 2026] ata_piix 0000:00:07.1: Hyper-V Virtual Machine detected, ATA device ignore set
+[Wed Jul 15 08:57:29 2026] hv_vmbus: registering driver hid_hyperv
+[Wed Jul 15 08:57:29 2026] hv_vmbus: registering driver hv_netvsc
+[Wed Jul 15 08:57:29 2026] hv_vmbus: registering driver hyperv_keyboard
+[Wed Jul 15 08:57:29 2026] scsi host0: ata_piix
+[Wed Jul 15 08:57:29 2026] scsi host1: ata_piix
+[Wed Jul 15 08:57:29 2026] ata1: PATA max UDMA/33 cmd 0x1f0 ctl 0x3f6 bmdma 0xffa0 irq 14
+[Wed Jul 15 08:57:29 2026] ata2: PATA max UDMA/33 cmd 0x170 ctl 0x376 bmdma 0xffa8 irq 15
+[Wed Jul 15 08:57:29 2026] input: Microsoft Vmbus HID-compliant Mouse as /devices/virtual/input/input2
+[Wed Jul 15 08:57:29 2026] hid-generic 0006:045E:0621.0001: input: <UNKNOWN> HID v0.01 Mouse [Microsoft Vmbus HID-compliant Mouse] on 
+[Wed Jul 15 08:57:29 2026] hv_vmbus: registering driver hv_storvsc
+[Wed Jul 15 08:57:30 2026] ata1.01: NODEV after polling detection
+[Wed Jul 15 08:57:30 2026] ata1.00: host indicates ignore ATA devices, ignored
+[Wed Jul 15 08:57:30 2026] scsi host2: storvsc_host_t
+[Wed Jul 15 08:57:30 2026] scsi 2:0:0:0: Direct-Access     Msft     Virtual Disk     1.0  PQ: 0 ANSI: 5
+[Wed Jul 15 08:57:30 2026] scsi host3: storvsc_host_t
+[Wed Jul 15 08:57:30 2026] scsi host4: storvsc_host_t
+[Wed Jul 15 08:57:30 2026] scsi 4:0:0:0: Direct-Access     Msft     Virtual Disk     1.0  PQ: 0 ANSI: 5
+[Wed Jul 15 08:57:30 2026] scsi 4:0:0:1: Direct-Access     Msft     Virtual Disk     1.0  PQ: 0 ANSI: 5
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:0: [sdb] 104857600 512-byte logical blocks: (53.6 GB/50.0 GiB)
+[Wed Jul 15 08:57:30 2026] sd 2:0:0:0: [sda] 41943040 512-byte logical blocks: (21.4 GB/20.0 GiB)
+[Wed Jul 15 08:57:30 2026] sd 2:0:0:0: [sda] 4096-byte physical blocks
+[Wed Jul 15 08:57:30 2026] sd 2:0:0:0: [sda] Write Protect is off
+[Wed Jul 15 08:57:30 2026] sd 2:0:0:0: [sda] Mode Sense: 0f 00 10 00
+[Wed Jul 15 08:57:30 2026] sd 2:0:0:0: [sda] Write cache: enabled, read cache: enabled, supports DPO and FUA
+[Wed Jul 15 08:57:30 2026]  sda: sda1
+[Wed Jul 15 08:57:30 2026] sd 2:0:0:0: [sda] Attached SCSI disk
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:1: [sdc] 104857600 512-byte logical blocks: (53.6 GB/50.0 GiB)
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:1: [sdc] 4096-byte physical blocks
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:0: [sdb] 4096-byte physical blocks
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:1: [sdc] Write Protect is off
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:1: [sdc] Mode Sense: 0f 00 10 00
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:1: [sdc] Write cache: disabled, read cache: enabled, supports DPO and FUA
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:0: [sdb] Write Protect is off
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:0: [sdb] Mode Sense: 0f 00 10 00
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:0: [sdb] Write cache: disabled, read cache: enabled, supports DPO and FUA
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:0: [sdb] Attached SCSI disk
+[Wed Jul 15 08:57:30 2026] sd 4:0:0:1: [sdc] Attached SCSI disk
+[Wed Jul 15 08:57:30 2026] SGI XFS with ACLs, security attributes, no debug enabled
+[Wed Jul 15 08:57:30 2026] XFS (sda1): Mounting V5 Filesystem
+[Wed Jul 15 08:57:30 2026] random: crng init done
+[Wed Jul 15 08:57:30 2026] XFS (sda1): Ending clean mount
+[Wed Jul 15 08:57:31 2026] systemd-journald[106]: Received SIGTERM from PID 1 (systemd).
+[Wed Jul 15 08:57:31 2026] SELinux:  Disabled at runtime.
+[Wed Jul 15 08:57:31 2026] SELinux:  Unregistering netfilter hooks
+[Wed Jul 15 08:57:31 2026] type=1404 audit(1784105851.735:2): selinux=0 auid=4294967295 ses=4294967295
+[Wed Jul 15 08:57:31 2026] ip_tables: (C) 2000-2006 Netfilter Core Team
+[Wed Jul 15 08:57:31 2026] systemd[1]: Inserted module 'ip_tables'
+[Wed Jul 15 08:57:31 2026] blk_update_request: I/O error, dev fd0, sector 0
+[Wed Jul 15 08:57:32 2026] Adding 4194300k swap on /SWAP.  Priority:-2 extents:3 across:5702652k FS
+[Wed Jul 15 08:57:32 2026] systemd-journald[508]: Received request to flush runtime journal from PID 1
+[Wed Jul 15 08:57:32 2026] cryptd: max_cpu_qlen set to 1000
+[Wed Jul 15 08:57:32 2026] input: PC Speaker as /devices/platform/pcspkr/input/input3
+[Wed Jul 15 08:57:33 2026] hv_vmbus: registering driver hyperv_fb
+[Wed Jul 15 08:57:33 2026] hyperv_fb: Synthvid Version major 3, minor 5
+[Wed Jul 15 08:57:33 2026] hyperv_fb: Screen resolution: 1024x768, Color depth: 32
+[Wed Jul 15 08:57:33 2026] piix4_smbus 0000:00:07.3: SMBus base address uninitialized - upgrade BIOS or use force_addr=0xaddr
+[Wed Jul 15 08:57:33 2026] Console: switching to colour frame buffer device 128x48
+[Wed Jul 15 08:57:33 2026] AVX2 version of gcm_enc/dec engaged.
+[Wed Jul 15 08:57:33 2026] AES CTR mode by8 optimization enabled
+[Wed Jul 15 08:57:33 2026] alg: No test for __gcm-aes-aesni (__driver-gcm-aes-aesni)
+[Wed Jul 15 08:57:33 2026] alg: No test for __generic-gcm-aes-aesni (__driver-generic-gcm-aes-aesni)
+[Wed Jul 15 08:57:33 2026] psmouse serio1: trackpoint: IBM TrackPoint firmware: 0x01, buttons: 3/3
+[Wed Jul 15 08:57:33 2026] input: TPPS/2 IBM TrackPoint as /devices/platform/i8042/serio1/input/input4
+[Wed Jul 15 08:57:33 2026] input: AT Translated Set 2 keyboard as /devices/LNXSYSTM:00/device:00/PNP0A03:00/device:08/VMBUS:01/d34b2567-b9b6-42b9-8778-0a4ec0b955bf/serio2/input/input5
+[Wed Jul 15 08:57:33 2026] hv_vmbus: registering driver hv_balloon
+[Wed Jul 15 08:57:33 2026] hv_balloon: Using Dynamic Memory protocol version 2.0
+[Wed Jul 15 08:57:33 2026] sd 2:0:0:0: Attached scsi generic sg0 type 0
+[Wed Jul 15 08:57:33 2026] sd 4:0:0:0: Attached scsi generic sg1 type 0
+[Wed Jul 15 08:57:33 2026] sd 4:0:0:1: Attached scsi generic sg2 type 0
+[Wed Jul 15 08:57:33 2026] pps_core: LinuxPPS API ver. 1 registered
+[Wed Jul 15 08:57:33 2026] pps_core: Software ver. 5.3.6 - Copyright 2005-2007 Rodolfo Giometti <giometti@linux.it>
+[Wed Jul 15 08:57:33 2026] PTP clock support registered
+[Wed Jul 15 08:57:33 2026] hv_vmbus: registering driver hv_pci
+[Wed Jul 15 08:57:33 2026] hv_utils: Registering HyperV Utility Driver
+[Wed Jul 15 08:57:33 2026] hv_pci a3be58b4-a7ab-4b36-902f-c424967fbbf2: PCI VMBus probing: Using version 0x10002
+[Wed Jul 15 08:57:33 2026] hv_vmbus: registering driver hv_util
+[Wed Jul 15 08:57:33 2026] hv_pci a3be58b4-a7ab-4b36-902f-c424967fbbf2: PCI host bridge to bus a7ab:00
+[Wed Jul 15 08:57:33 2026] pci_bus a7ab:00: root bus resource [mem 0xfc0000000-0xfc00fffff window]
+[Wed Jul 15 08:57:33 2026] pci a7ab:00:02.0: [15b3:1018] type 00 class 0x020000
+[Wed Jul 15 08:57:33 2026] pci a7ab:00:02.0: reg 0x10: [mem 0xfc0000000-0xfc00fffff 64bit pref]
+[Wed Jul 15 08:57:33 2026] pci a7ab:00:02.0: 0.000 Gb/s available PCIe bandwidth, limited by Unknown speed x0 link at a7ab:00:02.0 (capable of 126.016 Gb/s with 8 GT/s x16 link)
+[Wed Jul 15 08:57:33 2026] pci a7ab:00:02.0: BAR 0: assigned [mem 0xfc0000000-0xfc00fffff 64bit pref]
+[Wed Jul 15 08:57:33 2026] hv_utils: Heartbeat IC version 3.0
+[Wed Jul 15 08:57:33 2026] hv_utils: Shutdown IC version 3.0
+[Wed Jul 15 08:57:33 2026] hv_utils: TimeSync IC version 4.0
+[Wed Jul 15 08:57:33 2026] mlx5_core a7ab:00:02.0: firmware version: 16.30.5026
+[Wed Jul 15 08:57:33 2026] mlx5_core a7ab:00:02.0: handle_hca_cap:475:(pid 568): log_max_qp value in current profile is 18, changing it to HCA capability limit (12)
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: irq 24 for MSI/MSI-X
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: irq 25 for MSI/MSI-X
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: irq 26 for MSI/MSI-X
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: irq 27 for MSI/MSI-X
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: irq 28 for MSI/MSI-X
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: irq 29 for MSI/MSI-X
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: irq 30 for MSI/MSI-X
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: irq 31 for MSI/MSI-X
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: slow_pci_heuristic:4521:(pid 568): Max link speed = 100000, PCI BW = 0
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0: MLX5E: StrdRq(1) RqSz(8) StrdSz(2048) RxCqeCmprss(0)
+[Wed Jul 15 08:57:34 2026] hv_netvsc 7ced8d28-ba29-7ced-8d28-ba297ced8d28 eth0: VF registering: eth1
+[Wed Jul 15 08:57:34 2026] mlx5_core a7ab:00:02.0 eth1: joined to eth0
+[Wed Jul 15 08:57:34 2026] mlx5_ib: Mellanox Connect-IB Infiniband driver v5.0-0
+[Wed Jul 15 08:57:35 2026] XFS (dm-0): Mounting V5 Filesystem
+[Wed Jul 15 08:57:35 2026] XFS (dm-0): Ending clean mount
+[Wed Jul 15 08:57:35 2026] type=1305 audit(1784105856.291:3): audit_pid=694 old=0 auid=4294967295 ses=4294967295 res=1
+[Wed Jul 15 08:57:36 2026] nf_conntrack version 0.5.0 (65536 buckets, 262144 max)
+[Wed Jul 15 08:57:36 2026] blk_update_request: I/O error, dev fd0, sector 0
+[Wed Jul 15 08:57:37 2026] blk_update_request: I/O error, dev fd0, sector 0
+[Wed Jul 15 08:57:37 2026] mlx5_core a7ab:00:02.0 eth1: Link up
+[Wed Jul 15 08:57:37 2026] hv_netvsc 7ced8d28-ba29-7ced-8d28-ba297ced8d28 eth0: Data path switched to VF: eth1
+[Wed Jul 15 08:57:37 2026] IPv6: ADDRCONF(NETDEV_UP): eth0: link is not ready
+[Wed Jul 15 08:57:37 2026] IPv6: ADDRCONF(NETDEV_CHANGE): eth0: link becomes ready
+[Wed Jul 15 08:57:40 2026] ip_local_port_range: prefer different parity for start/end values.
+[Wed Jul 15 08:57:40 2026] warning: `snmpd' uses legacy ethtool link settings API, link modes are only partially reported
+[Wed Jul 15 08:58:20 2026] hv_balloon: Max. dynamic memory size: 8192 MB
+[Thu Jul 23 11:26:36 2026] systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+[Thu Jul 23 11:26:36 2026] systemd cpuset=/ mems_allowed=0
+[Thu Jul 23 11:26:36 2026] CPU: 3 PID: 1 Comm: systemd Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+[Thu Jul 23 11:26:36 2026] Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+[Thu Jul 23 11:26:36 2026] Call Trace:
+[Thu Jul 23 11:26:36 2026]  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+[Thu Jul 23 11:26:36 2026]  [<ffffffff81b7e648>] dump_header+0x90/0x229
+[Thu Jul 23 11:26:36 2026]  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+[Thu Jul 23 11:26:36 2026]  [<ffffffff8155db1f>] ? delayacct_end+0x8f/0xb0
+[Thu Jul 23 11:26:36 2026]  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+[Thu Jul 23 11:26:36 2026]  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+[Thu Jul 23 11:26:36 2026]  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+[Thu Jul 23 11:26:36 2026]  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+[Thu Jul 23 11:26:36 2026]  [<ffffffff81618ea8>] alloc_pages_current+0x98/0x110
+[Thu Jul 23 11:26:36 2026]  [<ffffffff815bdb07>] __page_cache_alloc+0x97/0xb0
+[Thu Jul 23 11:26:36 2026]  [<ffffffff815c0aa0>] filemap_fault+0x270/0x420
+[Thu Jul 23 11:26:36 2026]  [<ffffffffc04a891e>] __xfs_filemap_fault+0x7e/0x1d0 [xfs]
+[Thu Jul 23 11:26:36 2026]  [<ffffffffc04a8b1c>] xfs_filemap_fault+0x2c/0x30 [xfs]
+[Thu Jul 23 11:26:36 2026]  [<ffffffff815ee2aa>] __do_fault.isra.61+0x8a/0x100
+[Thu Jul 23 11:26:36 2026]  [<ffffffff815ee85c>] do_read_fault.isra.63+0x4c/0x1b0
+[Thu Jul 23 11:26:36 2026]  [<ffffffff815f60a0>] handle_mm_fault+0xa20/0xfb0
+[Thu Jul 23 11:26:36 2026]  [<ffffffff816661e5>] ? __d_free+0x35/0x40
+[Thu Jul 23 11:26:36 2026]  [<ffffffff81b90653>] __do_page_fault+0x213/0x500
+[Thu Jul 23 11:26:36 2026]  [<ffffffff81b90975>] do_page_fault+0x35/0x90
+[Thu Jul 23 11:26:36 2026]  [<ffffffff81b8cb7f>] ? error_exit+0x1f/0x60
+[Thu Jul 23 11:26:36 2026]  [<ffffffff81b8c778>] page_fault+0x28/0x30
+[Thu Jul 23 11:26:36 2026] Mem-Info:
+[Thu Jul 23 11:26:36 2026] active_anon:1556316 inactive_anon:294390 isolated_anon:0
+ active_file:795 inactive_file:1785 isolated_file:0
+ unevictable:0 dirty:2 writeback:64 unstable:0
+ slab_reclaimable:19542 slab_unreclaimable:47049
+ mapped:24077 shmem:183541 pagetables:7769 bounce:0
+ free:33384 free_pcp:302 free_cma:0
+[Thu Jul 23 11:26:36 2026] Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+[Thu Jul 23 11:26:37 2026] lowmem_reserve[]: 0 782 7802 7802
+[Thu Jul 23 11:26:37 2026] Node 0 DMA32 free:36172kB min:6764kB low:8452kB high:10144kB active_anon:327544kB inactive_anon:331292kB active_file:0kB inactive_file:756kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:0kB writeback:0kB mapped:9604kB shmem:43784kB slab_reclaimable:13932kB slab_unreclaimable:76044kB kernel_stack:992kB pagetables:3528kB unstable:0kB bounce:0kB free_pcp:760kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:657 all_unreclaimable? no
+[Thu Jul 23 11:26:37 2026] lowmem_reserve[]: 0 0 7020 7020
+[Thu Jul 23 11:26:37 2026] Node 0 Normal free:72536kB min:60680kB low:75848kB high:91020kB active_anon:5897720kB inactive_anon:846268kB active_file:3984kB inactive_file:13332kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:7340032kB managed:7191432kB mlocked:0kB dirty:8kB writeback:0kB mapped:86704kB shmem:690380kB slab_reclaimable:64236kB slab_unreclaimable:112152kB kernel_stack:3072kB pagetables:27548kB unstable:0kB bounce:0kB free_pcp:1300kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:27291 all_unreclaimable? yes
+[Thu Jul 23 11:26:37 2026] lowmem_reserve[]: 0 0 0 0
+[Thu Jul 23 11:26:37 2026] Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+[Thu Jul 23 11:26:37 2026] Node 0 DMA32: 1003*4kB (UEM) 612*8kB (UEM) 372*16kB (UEM) 269*32kB (UEM) 97*64kB (UEM) 10*128kB (UEM) 2*256kB (UM) 4*512kB (UM) 3*1024kB (UM) 0*2048kB 0*4096kB = 36588kB
+[Thu Jul 23 11:26:37 2026] Node 0 Normal: 17850*4kB (UE) 0*8kB 0*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 71400kB
+[Thu Jul 23 11:26:37 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Thu Jul 23 11:26:37 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Thu Jul 23 11:26:37 2026] 188229 total pagecache pages
+[Thu Jul 23 11:26:37 2026] 824 pages in swap cache
+[Thu Jul 23 11:26:37 2026] Swap cache stats: add 6365992, delete 6365162, find 1419677/1791021
+[Thu Jul 23 11:26:37 2026] Free swap  = 0kB
+[Thu Jul 23 11:26:37 2026] Total swap = 4194300kB
+[Thu Jul 23 11:26:37 2026] 2097038 pages RAM
+[Thu Jul 23 11:26:37 2026] 0 pages HighMem/MovableOnly
+[Thu Jul 23 11:26:37 2026] 94779 pages reserved
+[Thu Jul 23 11:26:37 2026] [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+[Thu Jul 23 11:26:37 2026] [  508]     0   508    18053     7076      42       56             0 systemd-journal
+[Thu Jul 23 11:26:37 2026] [  537]     0   537    66027        0      31      118             0 lvmetad
+[Thu Jul 23 11:26:37 2026] [  552]     0   552    11338        1      23      122         -1000 systemd-udevd
+[Thu Jul 23 11:26:37 2026] [  694]     0   694    13883       30      27       81         -1000 auditd
+[Thu Jul 23 11:26:37 2026] [  721]     0   721     6596       47      18       36             0 systemd-logind
+[Thu Jul 23 11:26:37 2026] [  724]   999   724   153090      115      61     1553             0 polkitd
+[Thu Jul 23 11:26:37 2026] [  725]    81   725    14555       84      33       80          -900 dbus-daemon
+[Thu Jul 23 11:26:37 2026] [  728]    32   728    17314       14      37      122             0 rpcbind
+[Thu Jul 23 11:26:37 2026] [  737]     0   737     5385       43      14       32             0 irqbalance
+[Thu Jul 23 11:26:37 2026] [  757]   998   757    29452       28      29       86             0 chronyd
+[Thu Jul 23 11:26:37 2026] [  769]     0   769    48802        0      35      130             0 gssproxy
+[Thu Jul 23 11:26:37 2026] [ 1043]     0  1043    25736        0      50      515             0 dhclient
+[Thu Jul 23 11:26:37 2026] [ 1101]     0  1101   143570      150      98     2691             0 tuned
+[Thu Jul 23 11:26:37 2026] [ 1219]     0  1219    22437       18      44      241             0 master
+[Thu Jul 23 11:26:37 2026] [ 1231]    89  1231    22507       39      46      232             0 qmgr
+[Thu Jul 23 11:26:37 2026] [ 1291]     0  1291    57084      122      64      984             0 snmpd
+[Thu Jul 23 11:26:37 2026] [ 1294]     0  1294   140116     3862     122      487             0 rsyslogd
+[Thu Jul 23 11:26:37 2026] [ 1296]     0  1296    60543        2      74     3304             0 python
+[Thu Jul 23 11:26:37 2026] [ 1314]     0  1314    31597       38      18      118             0 crond
+[Thu Jul 23 11:26:37 2026] [ 1594]     0  1594    27552        2      11       32             0 agetty
+[Thu Jul 23 11:26:37 2026] [ 1595]     0  1595    27552        1      10       32             0 agetty
+[Thu Jul 23 11:26:37 2026] [ 1829]     0  1829   195601     8347     242    17105             0 titanagent
+[Thu Jul 23 11:26:37 2026] [ 1835]     0  1835    21936       81      13       26             0 titan_monitor
+[Thu Jul 23 11:26:37 2026] [ 7044]     0  7044   135177     2517      84     2478             0 python
+[Thu Jul 23 11:26:37 2026] [29504]   997 29504    20278        8      39      198             0 zabbix_agentd
+[Thu Jul 23 11:26:37 2026] [29505]   997 29505    20278      124      39      182             0 zabbix_agentd
+[Thu Jul 23 11:26:37 2026] [29506]   997 29506    20278        6      41      226             0 zabbix_agentd
+[Thu Jul 23 11:26:37 2026] [29507]   997 29507    20278        6      41      226             0 zabbix_agentd
+[Thu Jul 23 11:26:37 2026] [29508]   997 29508    20278        7      41      225             0 zabbix_agentd
+[Thu Jul 23 11:26:37 2026] [29509]   997 29509    20315       83      41      207             0 zabbix_agentd
+[Thu Jul 23 11:26:37 2026] [ 6570]     0  6570   153767      112      43      575             0 nginx
+[Thu Jul 23 11:26:37 2026] [22988]     0 22988    28235       23      55      235         -1000 sshd
+[Thu Jul 23 11:26:37 2026] [19293]     0 19293   164971    20731     118     9885             0 nginx
+[Thu Jul 23 11:26:37 2026] [19294]     0 19294   164971    20645     118     9889             0 nginx
+[Thu Jul 23 11:26:37 2026] [19295]     0 19295   164971    20743     118     9874             0 nginx
+[Thu Jul 23 11:26:37 2026] [19296]     0 19296  2618615  1646598    4867   821089             0 nginx
+[Thu Jul 23 11:26:37 2026] [19297]     0 19297   153735     6694      67      522             0 nginx
+[Thu Jul 23 11:26:37 2026] [16505]     0 16505    22490      267      44        0             0 local
+[Thu Jul 23 11:26:37 2026] [17094]    89 17094    22463      256      45        0             0 pickup
+[Thu Jul 23 11:26:37 2026] [17401]     0 17401    22490      267      47        0             0 local
+[Thu Jul 23 11:26:37 2026] [19790]    89 19790    22473      258      45        0             0 bounce
+[Thu Jul 23 11:26:37 2026] [20143]    89 20143    22500      264      45        0             0 cleanup
+[Thu Jul 23 11:26:37 2026] [20725]    89 20725    22473      260      47        0             0 bounce
+[Thu Jul 23 11:26:37 2026] [20882]    89 20882    22464      256      46        0             0 trivial-rewrite
+[Thu Jul 23 11:26:37 2026] [21359]     0 21359    46258      776      45       97             0 crond
+[Thu Jul 23 11:26:37 2026] [21361]     0 21361    45618      129      44      102             0 crond
+[Thu Jul 23 11:26:37 2026] [21362]     0 21362    46258      776      45       97             0 crond
+[Thu Jul 23 11:26:37 2026] [21363]     0 21363    46258      776      45       97             0 crond
+[Thu Jul 23 11:26:37 2026] [21368]     0 21368    28321       44      11        0             0 sh
+[Thu Jul 23 11:26:37 2026] [21372]     0 21372    28321       43      12        0             0 bash
+[Thu Jul 23 11:26:37 2026] [21374]     0 21374    28388      129      11        0             0 bash
+[Thu Jul 23 11:26:37 2026] [21465]     0 21465    22454      251      44        0             0 sendmail
+[Thu Jul 23 11:26:37 2026] [21469]     0 21469    22454      252      44        0             0 sendmail
+[Thu Jul 23 11:26:37 2026] [21480]     0 21480    22454      249      46        0             0 sendmail
+[Thu Jul 23 11:26:37 2026] [21493]     0 21493    21890      100      41        0             0 postdrop
+[Thu Jul 23 11:26:37 2026] [21494]     0 21494    21890      100      41        0             0 postdrop
+[Thu Jul 23 11:26:37 2026] [21495]     0 21495    21890       99      42        0             0 postdrop
+[Thu Jul 23 11:26:37 2026] [21530]     0 21530   179855       44      15        0             0 start-amazon-cl
+[Thu Jul 23 11:26:37 2026] [21534]     0 21534    28388      129      11        0             0 bash
+[Thu Jul 23 11:26:37 2026] [21535]     0 21535    31348       84      18        0             0 ls
+[Thu Jul 23 11:26:37 2026] [21536]     0 21536    27018       23      10        0             0 cut
+[Thu Jul 23 11:26:37 2026] [21537]   997 21537    20315      141      44      127             0 zabbix_agentd
+[Thu Jul 23 11:26:37 2026] Out of memory: Kill process 19296 (nginx) score 786 or sacrifice child
+[Thu Jul 23 11:26:37 2026] Killed process 19296 (nginx), UID 0, total-vm:10474460kB, anon-rss:6576012kB, file-rss:336kB, shmem-rss:9996kB
+[Fri Jul 24 09:04:00 2026] hrtimer: interrupt took 9900 ns
+[Sat Jul 25 00:42:33 2026] python invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+[Sat Jul 25 00:42:33 2026] python cpuset=/ mems_allowed=0
+[Sat Jul 25 00:42:33 2026] CPU: 0 PID: 7044 Comm: python Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+[Sat Jul 25 00:42:33 2026] Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+[Sat Jul 25 00:42:33 2026] Call Trace:
+[Sat Jul 25 00:42:33 2026]  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+[Sat Jul 25 00:42:33 2026]  [<ffffffff81b7e648>] dump_header+0x90/0x229
+[Sat Jul 25 00:42:33 2026]  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+[Sat Jul 25 00:42:33 2026]  [<ffffffff8155db1f>] ? delayacct_end+0x8f/0xb0
+[Sat Jul 25 00:42:33 2026]  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+[Sat Jul 25 00:42:33 2026]  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+[Sat Jul 25 00:42:33 2026]  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+[Sat Jul 25 00:42:33 2026]  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+[Sat Jul 25 00:42:33 2026]  [<ffffffff81618ea8>] alloc_pages_current+0x98/0x110
+[Sat Jul 25 00:42:33 2026]  [<ffffffff815bdb07>] __page_cache_alloc+0x97/0xb0
+[Sat Jul 25 00:42:33 2026]  [<ffffffff815c0aa0>] filemap_fault+0x270/0x420
+[Sat Jul 25 00:42:33 2026]  [<ffffffffc04a891e>] __xfs_filemap_fault+0x7e/0x1d0 [xfs]
+[Sat Jul 25 00:42:33 2026]  [<ffffffffc04a8b1c>] xfs_filemap_fault+0x2c/0x30 [xfs]
+[Sat Jul 25 00:42:33 2026]  [<ffffffff815ee2aa>] __do_fault.isra.61+0x8a/0x100
+[Sat Jul 25 00:42:33 2026]  [<ffffffff815ee85c>] do_read_fault.isra.63+0x4c/0x1b0
+[Sat Jul 25 00:42:33 2026]  [<ffffffff815f60a0>] handle_mm_fault+0xa20/0xfb0
+[Sat Jul 25 00:42:33 2026]  [<ffffffff81b90653>] __do_page_fault+0x213/0x500
+[Sat Jul 25 00:42:33 2026]  [<ffffffff81b90975>] do_page_fault+0x35/0x90
+[Sat Jul 25 00:42:33 2026]  [<ffffffff81b8c778>] page_fault+0x28/0x30
+[Sat Jul 25 00:42:33 2026] Mem-Info:
+[Sat Jul 25 00:42:33 2026] active_anon:1519693 inactive_anon:269230 isolated_anon:0
+ active_file:2479 inactive_file:2813 isolated_file:55
+ unevictable:0 dirty:0 writeback:0 unstable:0
+ slab_reclaimable:32755 slab_unreclaimable:96728
+ mapped:11019 shmem:325244 pagetables:7205 bounce:0
+ free:28408 free_pcp:433 free_cma:0
+[Sat Jul 25 00:42:33 2026] Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+[Sat Jul 25 00:42:33 2026] lowmem_reserve[]: 0 782 7802 7802
+[Sat Jul 25 00:42:33 2026] Node 0 DMA32 free:35636kB min:6764kB low:8452kB high:10144kB active_anon:237960kB inactive_anon:240228kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:0kB writeback:0kB mapped:11928kB shmem:70096kB slab_reclaimable:25940kB slab_unreclaimable:244344kB kernel_stack:1184kB pagetables:2744kB unstable:0kB bounce:0kB free_pcp:856kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:16 all_unreclaimable? yes
+[Sat Jul 25 00:42:33 2026] lowmem_reserve[]: 0 0 7020 7020
+[Sat Jul 25 00:42:33 2026] Node 0 Normal free:70332kB min:60680kB low:75848kB high:91020kB active_anon:5840812kB inactive_anon:836692kB active_file:6392kB inactive_file:6408kB unevictable:0kB isolated(anon):0kB isolated(file):220kB present:7340032kB managed:7191432kB mlocked:0kB dirty:0kB writeback:0kB mapped:32148kB shmem:1230880kB slab_reclaimable:105080kB slab_unreclaimable:142568kB kernel_stack:3120kB pagetables:26076kB unstable:0kB bounce:0kB free_pcp:1528kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:288 all_unreclaimable? no
+[Sat Jul 25 00:42:33 2026] lowmem_reserve[]: 0 0 0 0
+[Sat Jul 25 00:42:33 2026] Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+[Sat Jul 25 00:42:33 2026] Node 0 DMA32: 4395*4kB (UEM) 1026*8kB (UEM) 78*16kB (UEM) 24*32kB (EM) 15*64kB (UEM) 10*128kB (EM) 4*256kB (UM) 4*512kB (EM) 2*1024kB (M) 0*2048kB 0*4096kB = 35164kB
+[Sat Jul 25 00:42:33 2026] Node 0 Normal: 17359*4kB (UEM) 210*8kB (UEM) 40*16kB (UEM) 8*32kB (UEM) 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 72012kB
+[Sat Jul 25 00:42:33 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Sat Jul 25 00:42:33 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Sat Jul 25 00:42:33 2026] 330496 total pagecache pages
+[Sat Jul 25 00:42:33 2026] 212 pages in swap cache
+[Sat Jul 25 00:42:33 2026] Swap cache stats: add 10845926, delete 10845709, find 3915895/4530848
+[Sat Jul 25 00:42:33 2026] Free swap  = 0kB
+[Sat Jul 25 00:42:33 2026] Total swap = 4194300kB
+[Sat Jul 25 00:42:33 2026] 2097038 pages RAM
+[Sat Jul 25 00:42:33 2026] 0 pages HighMem/MovableOnly
+[Sat Jul 25 00:42:33 2026] 94779 pages reserved
+[Sat Jul 25 00:42:33 2026] [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+[Sat Jul 25 00:42:33 2026] [  508]     0   508    11909      560      30       55             0 systemd-journal
+[Sat Jul 25 00:42:33 2026] [  537]     0   537    66027        0      31      117             0 lvmetad
+[Sat Jul 25 00:42:33 2026] [  552]     0   552    11338        2      23      121         -1000 systemd-udevd
+[Sat Jul 25 00:42:33 2026] [  694]     0   694    13883       30      27       80         -1000 auditd
+[Sat Jul 25 00:42:33 2026] [  721]     0   721     6596       47      18       36             0 systemd-logind
+[Sat Jul 25 00:42:33 2026] [  724]   999   724   153090      119      61     1550             0 polkitd
+[Sat Jul 25 00:42:33 2026] [  725]    81   725    14555       79      33       80          -900 dbus-daemon
+[Sat Jul 25 00:42:33 2026] [  728]    32   728    17314       15      37      121             0 rpcbind
+[Sat Jul 25 00:42:33 2026] [  737]     0   737     5385       28      14       32             0 irqbalance
+[Sat Jul 25 00:42:33 2026] [  757]   998   757    29452       57      29       57             0 chronyd
+[Sat Jul 25 00:42:33 2026] [  769]     0   769    48802        0      35      129             0 gssproxy
+[Sat Jul 25 00:42:33 2026] [ 1043]     0  1043    25736        1      50      514             0 dhclient
+[Sat Jul 25 00:42:33 2026] [ 1101]     0  1101   143570      124      98     2705             0 tuned
+[Sat Jul 25 00:42:33 2026] [ 1219]     0  1219    22437       19      44      240             0 master
+[Sat Jul 25 00:42:33 2026] [ 1231]    89  1231    22507       39      46      233             0 qmgr
+[Sat Jul 25 00:42:33 2026] [ 1291]     0  1291    57084      136      64      984             0 snmpd
+[Sat Jul 25 00:42:33 2026] [ 1294]     0  1294   133972      321     112      437             0 rsyslogd
+[Sat Jul 25 00:42:33 2026] [ 1296]     0  1296    60543        1      74     3305             0 python
+[Sat Jul 25 00:42:33 2026] [ 1314]     0  1314    31597       35      18      121             0 crond
+[Sat Jul 25 00:42:33 2026] [ 1594]     0  1594    27552        2      11       32             0 agetty
+[Sat Jul 25 00:42:33 2026] [ 1595]     0  1595    27552        2      10       31             0 agetty
+[Sat Jul 25 00:42:33 2026] [ 1829]     0  1829   195617     8695     242    17079             0 titanagent
+[Sat Jul 25 00:42:33 2026] [ 1835]     0  1835    21936       97      13       33             0 titan_monitor
+[Sat Jul 25 00:42:33 2026] [ 7044]     0  7044   135177     1492      84     3503             0 python
+[Sat Jul 25 00:42:33 2026] [29504]   997 29504    20278        9      39      197             0 zabbix_agentd
+[Sat Jul 25 00:42:33 2026] [29505]   997 29505    20278      100      39      182             0 zabbix_agentd
+[Sat Jul 25 00:42:33 2026] [29506]   997 29506    20278        7      41      225             0 zabbix_agentd
+[Sat Jul 25 00:42:33 2026] [29507]   997 29507    20278        7      41      225             0 zabbix_agentd
+[Sat Jul 25 00:42:33 2026] [29508]   997 29508    20278        7      41      225             0 zabbix_agentd
+[Sat Jul 25 00:42:33 2026] [29509]   997 29509    20315       72      41      207             0 zabbix_agentd
+[Sat Jul 25 00:42:33 2026] [ 6570]     0  6570   153767      128      43      558             0 nginx
+[Sat Jul 25 00:42:33 2026] [22988]     0 22988    28235        0      55      261         -1000 sshd
+[Sat Jul 25 00:42:33 2026] [19293]     0 19293   164971     8142     118     9965             0 nginx
+[Sat Jul 25 00:42:33 2026] [19294]     0 19294   164971     8011     118     9870             0 nginx
+[Sat Jul 25 00:42:33 2026] [19295]     0 19295  2294935  1445020    4277   699602             0 nginx
+[Sat Jul 25 00:42:33 2026] [19297]     0 19297   153735     6147      67      523             0 nginx
+[Sat Jul 25 00:42:33 2026] [21574]     0 21574   164971     8661     118     9870             0 nginx
+[Sat Jul 25 00:42:33 2026] [ 1943]    89  1943    22464      256      44        0             0 trivial-rewrite
+[Sat Jul 25 00:42:33 2026] [ 3039]    89  3039    22463      256      44        0             0 pickup
+[Sat Jul 25 00:42:33 2026] [ 4554]     0  4554    46259      760      45       97             0 crond
+[Sat Jul 25 00:42:33 2026] [ 4555]     0  4555    45618      129      44      102             0 crond
+[Sat Jul 25 00:42:33 2026] [ 4556]     0  4556    45618      129      44      102             0 crond
+[Sat Jul 25 00:42:33 2026] [ 4557]     0  4557    46259      759      45       97             0 crond
+[Sat Jul 25 00:42:33 2026] [ 4558]     0  4558    46259      764      45       97             0 crond
+[Sat Jul 25 00:42:33 2026] [ 4563]    89  4563    22500      264      45        0             0 cleanup
+[Sat Jul 25 00:42:33 2026] [ 4569]     0  4569    22490      268      45        0             0 local
+[Sat Jul 25 00:42:33 2026] [ 4571]     0  4571    22490      266      47        0             0 local
+[Sat Jul 25 00:42:33 2026] [ 4572]    89  4572    22473      260      45        0             0 bounce
+[Sat Jul 25 00:42:33 2026] [ 4575]    89  4575    22473      250      44        0             0 bounce
+[Sat Jul 25 00:42:33 2026] [ 4580]     0  4580    28321       44      11        0             0 sh
+[Sat Jul 25 00:42:33 2026] [ 4581]     0  4581    28321       85      12        0             0 sh
+[Sat Jul 25 00:42:33 2026] [ 4582]     0  4582    28321       48      11        0             0 sh
+[Sat Jul 25 00:42:33 2026] [ 4583]     0  4583    28321       48      11        0             0 sh
+[Sat Jul 25 00:42:33 2026] [ 4584]     0  4584    28321       48      12        0             0 sh
+[Sat Jul 25 00:42:33 2026] [ 4587]     0  4587    28321       42      13        0             0 bash
+[Sat Jul 25 00:42:33 2026] [ 4588]     0  4588    28321       45      10        0             0 sh
+[Sat Jul 25 00:42:33 2026] [ 4592]     0  4592    28388      119      13        0             0 bash
+[Sat Jul 25 00:42:33 2026] [ 4611]     0  4611    44738      217      41        0             0 curl
+[Sat Jul 25 00:42:33 2026] [ 4612]     0  4612    44738      218      40        0             0 curl
+[Sat Jul 25 00:42:33 2026] [ 4613]     0  4613    29260       37      13        0             0 sed
+[Sat Jul 25 00:42:33 2026] [ 4614]     0  4614    29260       36      14        0             0 sed
+[Sat Jul 25 00:42:33 2026] [ 4615]     0  4615    28203       33      11        0             0 grep
+[Sat Jul 25 00:42:33 2026] [ 4616]     0  4616    28203       33      11        0             0 grep
+[Sat Jul 25 00:42:33 2026] [ 4659]     0  4659    21897      102      41        0             0 sendmail
+[Sat Jul 25 00:42:33 2026] [ 4660]     0  4660    21897      100      41        0             0 sendmail
+[Sat Jul 25 00:42:33 2026] [ 4665]     0  4665    12276       73      26        0             0 ps
+[Sat Jul 25 00:42:33 2026] [ 4666]     0  4666    16310       64      30        0             0 sendmail
+[Sat Jul 25 00:42:33 2026] [ 4667]     0  4667    28090       29      12        0             0 hwclock
+[Sat Jul 25 00:42:33 2026] Out of memory: Kill process 19295 (nginx) score 683 or sacrifice child
+[Sat Jul 25 00:42:33 2026] Killed process 19295 (nginx), UID 0, total-vm:9179740kB, anon-rss:5767324kB, file-rss:0kB, shmem-rss:12752kB
+[Sat Aug  1 00:54:46 2026] systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+[Sat Aug  1 00:54:46 2026] systemd cpuset=/ mems_allowed=0
+[Sat Aug  1 00:54:46 2026] CPU: 0 PID: 1 Comm: systemd Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+[Sat Aug  1 00:54:46 2026] Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+[Sat Aug  1 00:54:46 2026] Call Trace:
+[Sat Aug  1 00:54:46 2026]  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+[Sat Aug  1 00:54:46 2026]  [<ffffffff81b7e648>] dump_header+0x90/0x229
+[Sat Aug  1 00:54:46 2026]  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+[Sat Aug  1 00:54:46 2026]  [<ffffffff8155db1f>] ? delayacct_end+0x8f/0xb0
+[Sat Aug  1 00:54:46 2026]  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+[Sat Aug  1 00:54:46 2026]  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+[Sat Aug  1 00:54:46 2026]  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+[Sat Aug  1 00:54:46 2026]  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+[Sat Aug  1 00:54:46 2026]  [<ffffffff81618ea8>] alloc_pages_current+0x98/0x110
+[Sat Aug  1 00:54:46 2026]  [<ffffffff815bdb07>] __page_cache_alloc+0x97/0xb0
+[Sat Aug  1 00:54:46 2026]  [<ffffffff815c0aa0>] filemap_fault+0x270/0x420
+[Sat Aug  1 00:54:46 2026]  [<ffffffffc04a891e>] __xfs_filemap_fault+0x7e/0x1d0 [xfs]
+[Sat Aug  1 00:54:46 2026]  [<ffffffffc04a8b1c>] xfs_filemap_fault+0x2c/0x30 [xfs]
+[Sat Aug  1 00:54:46 2026]  [<ffffffff815ee2aa>] __do_fault.isra.61+0x8a/0x100
+[Sat Aug  1 00:54:46 2026]  [<ffffffff815ee85c>] do_read_fault.isra.63+0x4c/0x1b0
+[Sat Aug  1 00:54:46 2026]  [<ffffffff815f60a0>] handle_mm_fault+0xa20/0xfb0
+[Sat Aug  1 00:54:46 2026]  [<ffffffff81b90653>] __do_page_fault+0x213/0x500
+[Sat Aug  1 00:54:46 2026]  [<ffffffff81b90975>] do_page_fault+0x35/0x90
+[Sat Aug  1 00:54:46 2026]  [<ffffffff81b8c778>] page_fault+0x28/0x30
+[Sat Aug  1 00:54:46 2026] Mem-Info:
+[Sat Aug  1 00:54:46 2026] active_anon:1521419 inactive_anon:270287 isolated_anon:0
+ active_file:2019 inactive_file:3727 isolated_file:32
+ unevictable:0 dirty:0 writeback:0 unstable:0
+ slab_reclaimable:33403 slab_unreclaimable:94741
+ mapped:23675 shmem:323685 pagetables:7234 bounce:0
+ free:27913 free_pcp:192 free_cma:0
+[Sat Aug  1 00:54:46 2026] Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+[Sat Aug  1 00:54:46 2026] lowmem_reserve[]: 0 782 7802 7802
+[Sat Aug  1 00:54:46 2026] Node 0 DMA32 free:35252kB min:6764kB low:8452kB high:10144kB active_anon:244800kB inactive_anon:245164kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:0kB writeback:0kB mapped:12100kB shmem:56564kB slab_reclaimable:26608kB slab_unreclaimable:233468kB kernel_stack:1296kB pagetables:3344kB unstable:0kB bounce:0kB free_pcp:740kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:416 all_unreclaimable? yes
+[Sat Aug  1 00:54:46 2026] lowmem_reserve[]: 0 0 7020 7020
+[Sat Aug  1 00:54:46 2026] Node 0 Normal free:66016kB min:60680kB low:75848kB high:91020kB active_anon:5840876kB inactive_anon:835984kB active_file:7600kB inactive_file:8736kB unevictable:0kB isolated(anon):0kB isolated(file):128kB present:7340032kB managed:7191432kB mlocked:0kB dirty:0kB writeback:0kB mapped:82600kB shmem:1238176kB slab_reclaimable:107004kB slab_unreclaimable:144708kB kernel_stack:3072kB pagetables:25592kB unstable:0kB bounce:0kB free_pcp:1680kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:5075 all_unreclaimable? no
+[Sat Aug  1 00:54:46 2026] lowmem_reserve[]: 0 0 0 0
+[Sat Aug  1 00:54:46 2026] Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+[Sat Aug  1 00:54:46 2026] Node 0 DMA32: 913*4kB (UEM) 838*8kB (UEM) 225*16kB (UEM) 95*32kB (UEM) 51*64kB (UM) 25*128kB (UM) 14*256kB (UM) 3*512kB (UM) 5*1024kB (M) 1*2048kB (U) 0*4096kB = 35748kB
+[Sat Aug  1 00:54:46 2026] Node 0 Normal: 17260*4kB (UEM) 232*8kB (UEM) 1*16kB (E) 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 70912kB
+[Sat Aug  1 00:54:46 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Sat Aug  1 00:54:46 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Sat Aug  1 00:54:46 2026] 327065 total pagecache pages
+[Sat Aug  1 00:54:46 2026] 149 pages in swap cache
+[Sat Aug  1 00:54:46 2026] Swap cache stats: add 15703551, delete 15703396, find 14721103/15577121
+[Sat Aug  1 00:54:46 2026] Free swap  = 0kB
+[Sat Aug  1 00:54:46 2026] Total swap = 4194300kB
+[Sat Aug  1 00:54:46 2026] 2097038 pages RAM
+[Sat Aug  1 00:54:46 2026] 0 pages HighMem/MovableOnly
+[Sat Aug  1 00:54:46 2026] 94779 pages reserved
+[Sat Aug  1 00:54:46 2026] [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+[Sat Aug  1 00:54:46 2026] [  508]     0   508    16005      353      38       56             0 systemd-journal
+[Sat Aug  1 00:54:46 2026] [  537]     0   537    66027        0      31      117             0 lvmetad
+[Sat Aug  1 00:54:46 2026] [  552]     0   552    11338        2      23      121         -1000 systemd-udevd
+[Sat Aug  1 00:54:46 2026] [  694]     0   694    13883       30      27       80         -1000 auditd
+[Sat Aug  1 00:54:46 2026] [  721]     0   721     6596       50      18       34             0 systemd-logind
+[Sat Aug  1 00:54:46 2026] [  724]   999   724   153090      121      61     1548             0 polkitd
+[Sat Aug  1 00:54:46 2026] [  725]    81   725    14555       83      33       77          -900 dbus-daemon
+[Sat Aug  1 00:54:46 2026] [  728]    32   728    17314       15      37      121             0 rpcbind
+[Sat Aug  1 00:54:46 2026] [  737]     0   737     5385       27      14       32             0 irqbalance
+[Sat Aug  1 00:54:46 2026] [  757]   998   757    29452       28      29       86             0 chronyd
+[Sat Aug  1 00:54:46 2026] [  769]     0   769    48802        0      35      129             0 gssproxy
+[Sat Aug  1 00:54:46 2026] [ 1043]     0  1043    25736        1      50      514             0 dhclient
+[Sat Aug  1 00:54:46 2026] [ 1101]     0  1101   143570      121      98     2705             0 tuned
+[Sat Aug  1 00:54:46 2026] [ 1219]     0  1219    22437       19      44      240             0 master
+[Sat Aug  1 00:54:46 2026] [ 1231]    89  1231    22507       41      46      231             0 qmgr
+[Sat Aug  1 00:54:46 2026] [ 1291]     0  1291    57084      119      64      983             0 snmpd
+[Sat Aug  1 00:54:46 2026] [ 1294]     0  1294   138068      251     120      487             0 rsyslogd
+[Sat Aug  1 00:54:46 2026] [ 1296]     0  1296    60543        1      74     3305             0 python
+[Sat Aug  1 00:54:46 2026] [ 1314]     0  1314    31597       38      18      118             0 crond
+[Sat Aug  1 00:54:46 2026] [ 1594]     0  1594    27552        2      11       32             0 agetty
+[Sat Aug  1 00:54:46 2026] [ 1595]     0  1595    27552        2      10       31             0 agetty
+[Sat Aug  1 00:54:46 2026] [ 1829]     0  1829   184218     8656     220    17047             0 titanagent
+[Sat Aug  1 00:54:46 2026] [ 1835]     0  1835    21936       77      13       23             0 titan_monitor
+[Sat Aug  1 00:54:46 2026] [ 7044]     0  7044   135370     1394      84     3992             0 python
+[Sat Aug  1 00:54:46 2026] [29504]   997 29504    20278        8      39      197             0 zabbix_agentd
+[Sat Aug  1 00:54:46 2026] [29505]   997 29505    20278      100      39      182             0 zabbix_agentd
+[Sat Aug  1 00:54:46 2026] [29506]   997 29506    20278        7      41      225             0 zabbix_agentd
+[Sat Aug  1 00:54:46 2026] [29507]   997 29507    20278        7      41      225             0 zabbix_agentd
+[Sat Aug  1 00:54:46 2026] [29508]   997 29508    20278        7      41      225             0 zabbix_agentd
+[Sat Aug  1 00:54:46 2026] [29509]   997 29509    20315       72      41      210             0 zabbix_agentd
+[Sat Aug  1 00:54:46 2026] [ 6570]     0  6570   153767      122      43      562             0 nginx
+[Sat Aug  1 00:54:46 2026] [22988]     0 22988    28235        0      55      261         -1000 sshd
+[Sat Aug  1 00:54:46 2026] [19293]     0 19293  2295545  1448262    4302   696159             0 nginx
+[Sat Aug  1 00:54:46 2026] [19294]     0 19294   164971    20578     141     9938             0 nginx
+[Sat Aug  1 00:54:46 2026] [19297]     0 19297   153735    14136      90      525             0 nginx
+[Sat Aug  1 00:54:46 2026] [21574]     0 21574   165004    19689     141    10071             0 nginx
+[Sat Aug  1 00:54:46 2026] [ 4703]     0  4703   165038    21525     141    10027             0 nginx
+[Sat Aug  1 00:54:46 2026] [19225]    89 19225    22463      255      44        1             0 pickup
+[Sat Aug  1 00:54:46 2026] [19475]    89 19475    22500      262      44        2             0 cleanup
+[Sat Aug  1 00:54:46 2026] [19483]    89 19483    22464      255      46        1             0 trivial-rewrite
+[Sat Aug  1 00:54:46 2026] [19485]     0 19485    22490      267      42        0             0 local
+[Sat Aug  1 00:54:46 2026] [19488]     0 19488    22490      134      45      133             0 local
+[Sat Aug  1 00:54:46 2026] [19489]    89 19489    22473      126      44      133             0 bounce
+[Sat Aug  1 00:54:46 2026] [19500]    89 19500    22473      223      44       37             0 bounce
+[Sat Aug  1 00:54:46 2026] [19526]     0 19526    22490      268      45        0             0 local
+[Sat Aug  1 00:54:46 2026] [19866]     0 19866   179983      546      19        0             0 start-amazon-cl
+[Sat Aug  1 00:54:46 2026] [19871]     0 19871   180039      612      21        0             0 config-translat
+[Sat Aug  1 00:54:46 2026] [19884]     0 19884    46258      776      45       97             0 crond
+[Sat Aug  1 00:54:46 2026] [19885]     0 19885    45618      132      44       99             0 crond
+[Sat Aug  1 00:54:46 2026] [19886]     0 19886    45618      132      44       99             0 crond
+[Sat Aug  1 00:54:46 2026] [19887]     0 19887    46258      776      45       97             0 crond
+[Sat Aug  1 00:54:46 2026] [19888]     0 19888    46259      775      45       97             0 crond
+[Sat Aug  1 00:54:46 2026] [19914]     0 19914    28321       44      13        0             0 sh
+[Sat Aug  1 00:54:46 2026] [19915]     0 19915    28321       44      11        0             0 sh
+[Sat Aug  1 00:54:46 2026] [19918]     0 19918    28321       44      12        0             0 sh
+[Sat Aug  1 00:54:46 2026] [19919]     0 19919    28321       46      12        0             0 bash
+[Sat Aug  1 00:54:46 2026] [19920]     0 19920    28321       45      12        0             0 bash
+[Sat Aug  1 00:54:46 2026] [19921]     0 19921    28321       45      12        0             0 sh
+[Sat Aug  1 00:54:46 2026] [19927]     0 19927    28355      187      12        0             0 bash
+[Sat Aug  1 00:54:46 2026] [19926]     0 19926    28388      204      12        0             0 bash
+[Sat Aug  1 00:54:46 2026] [19964]     0 19964    15743       78      30        0             0 sendmail
+[Sat Aug  1 00:54:46 2026] [19965]     0 19965    15743       81      28        0             0 sendmail
+[Sat Aug  1 00:54:46 2026] [19977]   997 19977    28852      169      13        0             0 sh
+[Sat Aug  1 00:54:46 2026] [19985]     0 19985    12801       65      23        0             0 sendmail
+[Sat Aug  1 00:54:46 2026] [19986]     0 19986    28090       27      11        0             0 hwclock
+[Sat Aug  1 00:54:46 2026] [19993]     0 19993     1074       44       7        0             0 date
+[Sat Aug  1 00:54:46 2026] [19994]     0 19994     1074       43       7        0             0 date
+[Sat Aug  1 00:54:46 2026] [19995]   997 19995     1068       36       5        0             0 who
+[Sat Aug  1 00:54:46 2026] [19996]   997 19996     1068       36       6        0             0 wc
+[Sat Aug  1 00:54:46 2026] Out of memory: Kill process 19293 (nginx) score 683 or sacrifice child
+[Sat Aug  1 00:54:46 2026] Killed process 19293 (nginx), UID 0, total-vm:9182180kB, anon-rss:5783588kB, file-rss:0kB, shmem-rss:9460kB
+[Tue Aug  4 23:18:16 2026] local invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+[Tue Aug  4 23:18:16 2026] local cpuset=/ mems_allowed=0
+[Tue Aug  4 23:18:16 2026] CPU: 2 PID: 7176 Comm: local Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+[Tue Aug  4 23:18:16 2026] Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+[Tue Aug  4 23:18:16 2026] Call Trace:
+[Tue Aug  4 23:18:16 2026]  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+[Tue Aug  4 23:18:16 2026]  [<ffffffff81b7e648>] dump_header+0x90/0x229
+[Tue Aug  4 23:18:16 2026]  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+[Tue Aug  4 23:18:16 2026]  [<ffffffff8155db1f>] ? delayacct_end+0x8f/0xb0
+[Tue Aug  4 23:18:16 2026]  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+[Tue Aug  4 23:18:16 2026]  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+[Tue Aug  4 23:18:16 2026]  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+[Tue Aug  4 23:18:16 2026]  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+[Tue Aug  4 23:18:16 2026]  [<ffffffff81618ea8>] alloc_pages_current+0x98/0x110
+[Tue Aug  4 23:18:16 2026]  [<ffffffff815bdb07>] __page_cache_alloc+0x97/0xb0
+[Tue Aug  4 23:18:16 2026]  [<ffffffff815c0aa0>] filemap_fault+0x270/0x420
+[Tue Aug  4 23:18:16 2026]  [<ffffffffc04a891e>] __xfs_filemap_fault+0x7e/0x1d0 [xfs]
+[Tue Aug  4 23:18:16 2026]  [<ffffffffc04a8b1c>] xfs_filemap_fault+0x2c/0x30 [xfs]
+[Tue Aug  4 23:18:16 2026]  [<ffffffff815ee2aa>] __do_fault.isra.61+0x8a/0x100
+[Tue Aug  4 23:18:16 2026]  [<ffffffff815ee85c>] do_read_fault.isra.63+0x4c/0x1b0
+[Tue Aug  4 23:18:16 2026]  [<ffffffff815f60a0>] handle_mm_fault+0xa20/0xfb0
+[Tue Aug  4 23:18:16 2026]  [<ffffffff8164d4b3>] ? do_sync_read+0x93/0xe0
+[Tue Aug  4 23:18:16 2026]  [<ffffffff81b90653>] __do_page_fault+0x213/0x500
+[Tue Aug  4 23:18:16 2026]  [<ffffffff81b90975>] do_page_fault+0x35/0x90
+[Tue Aug  4 23:18:16 2026]  [<ffffffff81b8c778>] page_fault+0x28/0x30
+[Tue Aug  4 23:18:16 2026] Mem-Info:
+[Tue Aug  4 23:18:16 2026] active_anon:1513076 inactive_anon:265920 isolated_anon:0
+ active_file:1860 inactive_file:1923 isolated_file:12
+ unevictable:0 dirty:0 writeback:2 unstable:0
+ slab_reclaimable:35821 slab_unreclaimable:104198
+ mapped:18541 shmem:318117 pagetables:7258 bounce:0
+ free:30592 free_pcp:398 free_cma:0
+[Tue Aug  4 23:18:16 2026] Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+[Tue Aug  4 23:18:16 2026] lowmem_reserve[]: 0 782 7802 7802
+[Tue Aug  4 23:18:16 2026] Node 0 DMA32 free:35188kB min:6764kB low:8452kB high:10144kB active_anon:227944kB inactive_anon:228300kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:0kB writeback:0kB mapped:13556kB shmem:65308kB slab_reclaimable:27372kB slab_unreclaimable:267540kB kernel_stack:1024kB pagetables:3356kB unstable:0kB bounce:0kB free_pcp:580kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:11 all_unreclaimable? yes
+[Tue Aug  4 23:18:16 2026] lowmem_reserve[]: 0 0 7020 7020
+[Tue Aug  4 23:18:16 2026] Node 0 Normal free:74372kB min:60680kB low:75848kB high:91020kB active_anon:5824360kB inactive_anon:835376kB active_file:6052kB inactive_file:5904kB unevictable:0kB isolated(anon):0kB isolated(file):304kB present:7340032kB managed:7191432kB mlocked:0kB dirty:0kB writeback:0kB mapped:60864kB shmem:1207416kB slab_reclaimable:115912kB slab_unreclaimable:149252kB kernel_stack:3152kB pagetables:25676kB unstable:0kB bounce:0kB free_pcp:1056kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:17953 all_unreclaimable? yes
+[Tue Aug  4 23:18:16 2026] lowmem_reserve[]: 0 0 0 0
+[Tue Aug  4 23:18:16 2026] Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+[Tue Aug  4 23:18:16 2026] Node 0 DMA32: 1159*4kB (UEM) 474*8kB (UEM) 464*16kB (UEM) 116*32kB (UEM) 50*64kB (UEM) 16*128kB (UM) 13*256kB (UM) 10*512kB (M) 2*1024kB (UM) 0*2048kB 0*4096kB = 35308kB
+[Tue Aug  4 23:18:16 2026] Node 0 Normal: 18873*4kB (UEM) 280*8kB (UEM) 64*16kB (UEM) 10*32kB (UM) 1*64kB (M) 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 79140kB
+[Tue Aug  4 23:18:16 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Tue Aug  4 23:18:16 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Tue Aug  4 23:18:16 2026] 320262 total pagecache pages
+[Tue Aug  4 23:18:16 2026] 86 pages in swap cache
+[Tue Aug  4 23:18:16 2026] Swap cache stats: add 19825773, delete 19825673, find 20709121/21806617
+[Tue Aug  4 23:18:16 2026] Free swap  = 0kB
+[Tue Aug  4 23:18:16 2026] Total swap = 4194300kB
+[Tue Aug  4 23:18:16 2026] 2097038 pages RAM
+[Tue Aug  4 23:18:16 2026] 0 pages HighMem/MovableOnly
+[Tue Aug  4 23:18:16 2026] 94779 pages reserved
+[Tue Aug  4 23:18:16 2026] [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+[Tue Aug  4 23:18:16 2026] [  508]     0   508    18053     4267      42       57             0 systemd-journal
+[Tue Aug  4 23:18:16 2026] [  537]     0   537    66027        0      31      117             0 lvmetad
+[Tue Aug  4 23:18:16 2026] [  552]     0   552    11338        2      23      121         -1000 systemd-udevd
+[Tue Aug  4 23:18:16 2026] [  694]     0   694    13883       30      27       80         -1000 auditd
+[Tue Aug  4 23:18:16 2026] [  721]     0   721     6596       44      18       39             0 systemd-logind
+[Tue Aug  4 23:18:16 2026] [  724]   999   724   153090      121      61     1549             0 polkitd
+[Tue Aug  4 23:18:16 2026] [  725]    81   725    14555       79      33       81          -900 dbus-daemon
+[Tue Aug  4 23:18:16 2026] [  728]    32   728    17314       15      37      121             0 rpcbind
+[Tue Aug  4 23:18:16 2026] [  737]     0   737     5385       36      14       32             0 irqbalance
+[Tue Aug  4 23:18:16 2026] [  757]   998   757    29452       29      29       85             0 chronyd
+[Tue Aug  4 23:18:16 2026] [  769]     0   769    48802        0      35      129             0 gssproxy
+[Tue Aug  4 23:18:16 2026] [ 1043]     0  1043    25736        1      50      514             0 dhclient
+[Tue Aug  4 23:18:16 2026] [ 1101]     0  1101   143570      120      98     2706             0 tuned
+[Tue Aug  4 23:18:16 2026] [ 1219]     0  1219    22437       19      44      240             0 master
+[Tue Aug  4 23:18:16 2026] [ 1231]    89  1231    22507       41      46      231             0 qmgr
+[Tue Aug  4 23:18:16 2026] [ 1291]     0  1291    57083      152      64      983             0 snmpd
+[Tue Aug  4 23:18:16 2026] [ 1294]     0  1294   140116     2304     122      502             0 rsyslogd
+[Tue Aug  4 23:18:16 2026] [ 1296]     0  1296    60543        1      74     3305             0 python
+[Tue Aug  4 23:18:16 2026] [ 1314]     0  1314    31597       29      18      127             0 crond
+[Tue Aug  4 23:18:16 2026] [ 1594]     0  1594    27552        2      11       32             0 agetty
+[Tue Aug  4 23:18:16 2026] [ 1595]     0  1595    27552        2      10       31             0 agetty
+[Tue Aug  4 23:18:16 2026] [ 1829]     0  1829   188053    10115     228    16095             0 titanagent
+[Tue Aug  4 23:18:16 2026] [ 1835]     0  1835    21936       70      13       29             0 titan_monitor
+[Tue Aug  4 23:18:16 2026] [ 7044]     0  7044   135370     2276      84     3110             0 python
+[Tue Aug  4 23:18:16 2026] [29504]   997 29504    20278        8      39      197             0 zabbix_agentd
+[Tue Aug  4 23:18:16 2026] [29505]   997 29505    20278       98      39      182             0 zabbix_agentd
+[Tue Aug  4 23:18:16 2026] [29506]   997 29506    20278        7      41      225             0 zabbix_agentd
+[Tue Aug  4 23:18:16 2026] [29507]   997 29507    20278        7      41      225             0 zabbix_agentd
+[Tue Aug  4 23:18:16 2026] [29508]   997 29508    20278        7      41      225             0 zabbix_agentd
+[Tue Aug  4 23:18:16 2026] [29509]   997 29509    20315       74      41      206             0 zabbix_agentd
+[Tue Aug  4 23:18:16 2026] [ 6570]     0  6570   153767      108      43      577             0 nginx
+[Tue Aug  4 23:18:16 2026] [22988]     0 22988    28235        0      55      269         -1000 sshd
+[Tue Aug  4 23:18:16 2026] [19294]     0 19294   164971    14478     155    10034             0 nginx
+[Tue Aug  4 23:18:16 2026] [19297]     0 19297   153735    10802     104      527             0 nginx
+[Tue Aug  4 23:18:16 2026] [21574]     0 21574   165004    14641     155    10149             0 nginx
+[Tue Aug  4 23:18:16 2026] [ 4703]     0  4703   165038    14844     155    10173             0 nginx
+[Tue Aug  4 23:18:16 2026] [20048]     0 20048  2220574  1441884    4156   630734             0 nginx
+[Tue Aug  4 23:18:16 2026] [ 3639]    89  3639    22500      263      43        0             0 cleanup
+[Tue Aug  4 23:18:16 2026] [ 3716]    89  3716    22463      256      45        0             0 pickup
+[Tue Aug  4 23:18:16 2026] [ 5690]    89  5690    22500      263      45        0             0 cleanup
+[Tue Aug  4 23:18:16 2026] [ 6035]    89  6035    22464      257      44        0             0 trivial-rewrite
+[Tue Aug  4 23:18:16 2026] [ 6805]     0  6805    22490      267      45        0             0 local
+[Tue Aug  4 23:18:16 2026] [ 6806]    89  6806    22473      260      46        0             0 bounce
+[Tue Aug  4 23:18:16 2026] [ 6809]    89  6809    22473      259      48        0             0 bounce
+[Tue Aug  4 23:18:16 2026] [ 7176]     0  7176    22490      268      47        0             0 local
+[Tue Aug  4 23:18:16 2026] [ 7418]     0  7418    46258      767      45      106             0 crond
+[Tue Aug  4 23:18:16 2026] [ 7420]     0  7420    45618      120      44      111             0 crond
+[Tue Aug  4 23:18:16 2026] [ 7421]     0  7421    46258      767      45      106             0 crond
+[Tue Aug  4 23:18:16 2026] [ 7422]     0  7422    46258      767      45      106             0 crond
+[Tue Aug  4 23:18:16 2026] [ 7427]     0  7427    28321       43      11        0             0 sh
+[Tue Aug  4 23:18:16 2026] [ 7429]     0  7429    28321       44      12        0             0 bash
+[Tue Aug  4 23:18:16 2026] [ 7433]     0  7433    28388      128      11        0             0 bash
+[Tue Aug  4 23:18:16 2026] [ 7506]     0  7506    22454      249      44        0             0 sendmail
+[Tue Aug  4 23:18:16 2026] [ 7505]     0  7505    22454      248      45        0             0 sendmail
+[Tue Aug  4 23:18:16 2026] [ 7536]     0  7536    28388      128      11        0             0 bash
+[Tue Aug  4 23:18:16 2026] [ 7537]     0  7537    28388      129      11        0             0 bash
+[Tue Aug  4 23:18:16 2026] [ 7538]     0  7538    40461      119      35        0             0 top
+[Tue Aug  4 23:18:16 2026] [ 7539]     0  7539    28203       33      12        0             0 grep
+[Tue Aug  4 23:18:16 2026] [ 7540]     0  7540    28411       38      12        0             0 awk
+[Tue Aug  4 23:18:16 2026] [ 7543]     0  7543    22454      248      47        0             0 sendmail
+[Tue Aug  4 23:18:16 2026] [ 7551]     0  7551    22447      253      48        0             0 postdrop
+[Tue Aug  4 23:18:16 2026] [ 7552]     0  7552    22447      251      47        0             0 postdrop
+[Tue Aug  4 23:18:16 2026] [ 7553]     0  7553    22447      253      47        0             0 postdrop
+[Tue Aug  4 23:18:16 2026] [ 7554]     0  7554     4032       33      12        1             0 iptables
+[Tue Aug  4 23:18:16 2026] [ 7556]   997  7556    28314       31      11        0             0 sh
+[Tue Aug  4 23:18:16 2026] Out of memory: Kill process 20048 (nginx) score 660 or sacrifice child
+[Tue Aug  4 23:18:16 2026] Killed process 20048 (nginx), UID 0, total-vm:8882296kB, anon-rss:5745508kB, file-rss:32kB, shmem-rss:21792kB
+[Wed Aug  5 23:32:11 2026] kthreadd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+[Wed Aug  5 23:32:11 2026] kthreadd cpuset=/ mems_allowed=0
+[Wed Aug  5 23:32:11 2026] CPU: 0 PID: 2 Comm: kthreadd Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+[Wed Aug  5 23:32:11 2026] Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+[Wed Aug  5 23:32:11 2026] Call Trace:
+[Wed Aug  5 23:32:11 2026]  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+[Wed Aug  5 23:32:11 2026]  [<ffffffff81b7e648>] dump_header+0x90/0x229
+[Wed Aug  5 23:32:11 2026]  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+[Wed Aug  5 23:32:11 2026]  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+[Wed Aug  5 23:32:11 2026]  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+[Wed Aug  5 23:32:11 2026]  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+[Wed Aug  5 23:32:11 2026]  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+[Wed Aug  5 23:32:11 2026]  [<ffffffff814c5d60>] ? insert_kthread_work+0x40/0x40
+[Wed Aug  5 23:32:11 2026]  [<ffffffff814987fd>] copy_process+0x1dd/0x1a80
+[Wed Aug  5 23:32:11 2026]  [<ffffffff814e258c>] ? set_next_entity+0x3c/0xe0
+[Wed Aug  5 23:32:11 2026]  [<ffffffff8149a251>] do_fork+0x91/0x330
+[Wed Aug  5 23:32:11 2026]  [<ffffffff81b88e60>] ? __schedule+0x320/0x680
+[Wed Aug  5 23:32:11 2026]  [<ffffffff8149a516>] kernel_thread+0x26/0x30
+[Wed Aug  5 23:32:11 2026]  [<ffffffff814c6811>] kthreadd+0x2e1/0x320
+[Wed Aug  5 23:32:11 2026]  [<ffffffff814c6530>] ? kthread_create_on_cpu+0x60/0x60
+[Wed Aug  5 23:32:11 2026]  [<ffffffff81b95df7>] ret_from_fork_nospec_begin+0x21/0x21
+[Wed Aug  5 23:32:11 2026]  [<ffffffff814c6530>] ? kthread_create_on_cpu+0x60/0x60
+[Wed Aug  5 23:32:11 2026] Mem-Info:
+[Wed Aug  5 23:32:11 2026] active_anon:1503809 inactive_anon:275810 isolated_anon:32
+ active_file:942 inactive_file:2439 isolated_file:0
+ unevictable:0 dirty:4 writeback:2 unstable:0
+ slab_reclaimable:35876 slab_unreclaimable:101623
+ mapped:22285 shmem:359918 pagetables:7072 bounce:0
+ free:32930 free_pcp:684 free_cma:0
+[Wed Aug  5 23:32:11 2026] Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+[Wed Aug  5 23:32:11 2026] lowmem_reserve[]: 0 782 7802 7802
+[Wed Aug  5 23:32:11 2026] Node 0 DMA32 free:45176kB min:6764kB low:8452kB high:10144kB active_anon:261560kB inactive_anon:276568kB active_file:1252kB inactive_file:1300kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:16kB writeback:0kB mapped:12704kB shmem:209016kB slab_reclaimable:24476kB slab_unreclaimable:177572kB kernel_stack:976kB pagetables:2744kB unstable:0kB bounce:0kB free_pcp:1732kB local_pcp:408kB free_cma:0kB writeback_tmp:0kB pages_scanned:3701 all_unreclaimable? no
+[Wed Aug  5 23:32:11 2026] lowmem_reserve[]: 0 0 7020 7020
+[Wed Aug  5 23:32:11 2026] Node 0 Normal free:75624kB min:60680kB low:75848kB high:91020kB active_anon:5753676kB inactive_anon:826672kB active_file:1996kB inactive_file:5200kB unevictable:0kB isolated(anon):128kB isolated(file):0kB present:7340032kB managed:7191432kB mlocked:0kB dirty:0kB writeback:8kB mapped:76692kB shmem:1230656kB slab_reclaimable:119028kB slab_unreclaimable:228668kB kernel_stack:3152kB pagetables:25544kB unstable:0kB bounce:0kB free_pcp:1324kB local_pcp:544kB free_cma:0kB writeback_tmp:0kB pages_scanned:9987 all_unreclaimable? no
+[Wed Aug  5 23:32:11 2026] lowmem_reserve[]: 0 0 0 0
+[Wed Aug  5 23:32:11 2026] Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+[Wed Aug  5 23:32:11 2026] Node 0 DMA32: 5913*4kB (UEM) 2276*8kB (UEM) 127*16kB (UEM) 4*32kB (U) 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 44020kB
+[Wed Aug  5 23:32:11 2026] Node 0 Normal: 10353*4kB (UE) 4311*8kB (UE) 0*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 75900kB
+[Wed Aug  5 23:32:11 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Wed Aug  5 23:32:11 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Wed Aug  5 23:32:11 2026] 362119 total pagecache pages
+[Wed Aug  5 23:32:11 2026] 307 pages in swap cache
+[Wed Aug  5 23:32:11 2026] Swap cache stats: add 24011741, delete 24011417, find 22365976/23749878
+[Wed Aug  5 23:32:11 2026] Free swap  = 0kB
+[Wed Aug  5 23:32:11 2026] Total swap = 4194300kB
+[Wed Aug  5 23:32:11 2026] 2097038 pages RAM
+[Wed Aug  5 23:32:11 2026] 0 pages HighMem/MovableOnly
+[Wed Aug  5 23:32:11 2026] 94779 pages reserved
+[Wed Aug  5 23:32:11 2026] [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+[Wed Aug  5 23:32:11 2026] [  508]     0   508     9861      421      26       55             0 systemd-journal
+[Wed Aug  5 23:32:11 2026] [  537]     0   537    66027        0      31      117             0 lvmetad
+[Wed Aug  5 23:32:11 2026] [  552]     0   552    11338        2      23      121         -1000 systemd-udevd
+[Wed Aug  5 23:32:11 2026] [  694]     0   694    13883       30      27       80         -1000 auditd
+[Wed Aug  5 23:32:11 2026] [  721]     0   721     6596       45      18       38             0 systemd-logind
+[Wed Aug  5 23:32:11 2026] [  724]   999   724   153090      120      61     1550             0 polkitd
+[Wed Aug  5 23:32:11 2026] [  725]    81   725    14555       79      33       81          -900 dbus-daemon
+[Wed Aug  5 23:32:11 2026] [  728]    32   728    17314       15      37      121             0 rpcbind
+[Wed Aug  5 23:32:11 2026] [  737]     0   737     5385       28      14       32             0 irqbalance
+[Wed Aug  5 23:32:11 2026] [  757]   998   757    29452       29      29       85             0 chronyd
+[Wed Aug  5 23:32:11 2026] [  769]     0   769    48802        0      35      129             0 gssproxy
+[Wed Aug  5 23:32:11 2026] [ 1043]     0  1043    25736        1      50      514             0 dhclient
+[Wed Aug  5 23:32:11 2026] [ 1101]     0  1101   143570      106      98     2720             0 tuned
+[Wed Aug  5 23:32:11 2026] [ 1219]     0  1219    22437       19      44      240             0 master
+[Wed Aug  5 23:32:11 2026] [ 1231]    89  1231    22507       39      46      233             0 qmgr
+[Wed Aug  5 23:32:11 2026] [ 1291]     0  1291    57083      112      64      983             0 snmpd
+[Wed Aug  5 23:32:11 2026] [ 1294]     0  1294   131924      299     109      476             0 rsyslogd
+[Wed Aug  5 23:32:11 2026] [ 1296]     0  1296    60543        2      74     3304             0 python
+[Wed Aug  5 23:32:11 2026] [ 1314]     0  1314    31597       29      18      127             0 crond
+[Wed Aug  5 23:32:11 2026] [ 1594]     0  1594    27552        2      11       32             0 agetty
+[Wed Aug  5 23:32:11 2026] [ 1595]     0  1595    27552        2      10       31             0 agetty
+[Wed Aug  5 23:32:11 2026] [ 1829]     0  1829   188069    10122     228    16277             0 titanagent
+[Wed Aug  5 23:32:11 2026] [ 1835]     0  1835    21936       67      13       26             0 titan_monitor
+[Wed Aug  5 23:32:11 2026] [ 7044]     0  7044   135370     3370      84     2017             0 python
+[Wed Aug  5 23:32:11 2026] [29504]   997 29504    20278        8      39      197             0 zabbix_agentd
+[Wed Aug  5 23:32:11 2026] [29505]   997 29505    20278       95      39      182             0 zabbix_agentd
+[Wed Aug  5 23:32:11 2026] [29506]   997 29506    20278        7      41      225             0 zabbix_agentd
+[Wed Aug  5 23:32:11 2026] [29507]   997 29507    20278        7      41      225             0 zabbix_agentd
+[Wed Aug  5 23:32:11 2026] [29508]   997 29508    20278        7      41      225             0 zabbix_agentd
+[Wed Aug  5 23:32:11 2026] [29509]   997 29509    20315       62      41      218             0 zabbix_agentd
+[Wed Aug  5 23:32:11 2026] [ 6570]     0  6570   153767      103      43      582             0 nginx
+[Wed Aug  5 23:32:11 2026] [22988]     0 22988    28235        2      55      257         -1000 sshd
+[Wed Aug  5 23:32:11 2026] [19294]     0 19294   164971    20605     157     9929             0 nginx
+[Wed Aug  5 23:32:11 2026] [19297]     0 19297   153735    14739     106      534             0 nginx
+[Wed Aug  5 23:32:11 2026] [21574]     0 21574   165004    20839     157    10084             0 nginx
+[Wed Aug  5 23:32:11 2026] [ 4703]     0  4703   165038    21253     157    10113             0 nginx
+[Wed Aug  5 23:32:11 2026] [ 7570]     0  7570  2236795  1406042    4203   688242             0 nginx
+[Wed Aug  5 23:32:11 2026] [32133]     0 32133    22490      268      45        0             0 local
+[Wed Aug  5 23:32:11 2026] [32493]    89 32493    22463      255      47        0             0 pickup
+[Wed Aug  5 23:32:11 2026] [  838]     0   838    22490      267      45        0             0 local
+[Wed Aug  5 23:32:11 2026] [ 1206]    89  1206    22464      255      45        0             0 trivial-rewrite
+[Wed Aug  5 23:32:11 2026] [ 3075]    89  3075    22500      263      44        0             0 cleanup
+[Wed Aug  5 23:32:11 2026] [ 3627]     0  3627    22490      268      45        0             0 local
+[Wed Aug  5 23:32:11 2026] [ 4563]    89  4563    22473      255      44        0             0 bounce
+[Wed Aug  5 23:32:11 2026] [ 4618]     0  4618    46258      775      45       98             0 crond
+[Wed Aug  5 23:32:11 2026] [ 4620]     0  4620    45618      128      44      103             0 crond
+[Wed Aug  5 23:32:11 2026] [ 4621]     0  4621    46258      775      45       98             0 crond
+[Wed Aug  5 23:32:11 2026] [ 4622]     0  4622    46259      760      45       98             0 crond
+[Wed Aug  5 23:32:11 2026] [ 4624]     0  4624    28321       44      11        0             0 sh
+[Wed Aug  5 23:32:11 2026] [ 4626]     0  4626    28321       44      12        0             0 sh
+[Wed Aug  5 23:32:11 2026] [ 4628]     0  4628    28321       46      11        0             0 sh
+[Wed Aug  5 23:32:11 2026] [ 4629]     0  4629    28321       43      13        0             0 bash
+[Wed Aug  5 23:32:11 2026] [ 4634]     0  4634    28388      130      12        0             0 bash
+[Wed Aug  5 23:32:11 2026] [ 4692]     0  4692    21898      225      40        0             0 sendmail
+[Wed Aug  5 23:32:11 2026] [ 4693]     0  4693    21898      227      43        0             0 sendmail
+[Wed Aug  5 23:32:11 2026] [ 4734]     0  4734    28388      130      11        0             0 bash
+[Wed Aug  5 23:32:11 2026] [ 4735]     0  4735    28388      131      11        0             0 bash
+[Wed Aug  5 23:32:11 2026] [ 4736]     0  4736    13390       78      29        0             0 top
+[Wed Aug  5 23:32:11 2026] [ 4737]     0  4737    28203       33      12        0             0 grep
+[Wed Aug  5 23:32:11 2026] [ 4738]     0  4738    28411       38      12        0             0 awk
+[Wed Aug  5 23:32:11 2026] [ 4742]     0  4742     4604       41      14        0             0 iptables
+[Wed Aug  5 23:32:11 2026] [ 4744]     0  4744     7715       31      16        0             0 sendmail
+[Wed Aug  5 23:32:11 2026] [ 4745]     0  4745     2134       25       9        0             0 hwclock
+[Wed Aug  5 23:32:11 2026] Out of memory: Kill process 7570 (nginx) score 667 or sacrifice child
+[Wed Aug  5 23:32:11 2026] Killed process 7570 (nginx), UID 0, total-vm:8947180kB, anon-rss:5580236kB, file-rss:140kB, shmem-rss:43928kB
+[Thu Aug  6 05:09:09 2026] Process accounting resumed
+[Thu Aug  6 05:22:24 2026] Process accounting resumed
+[Thu Aug  6 05:22:46 2026] Process accounting resumed
+[Thu Aug  6 05:24:15 2026] Process accounting resumed
+[Thu Aug  6 05:24:38 2026] Process accounting resumed
+[Thu Aug  6 05:28:08 2026] Process accounting resumed
+[Sun Aug  9 23:36:01 2026] gdbus invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+[Sun Aug  9 23:36:01 2026] gdbus cpuset=/ mems_allowed=0
+[Sun Aug  9 23:36:01 2026] CPU: 2 PID: 763 Comm: gdbus Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+[Sun Aug  9 23:36:01 2026] Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+[Sun Aug  9 23:36:01 2026] Call Trace:
+[Sun Aug  9 23:36:01 2026]  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+[Sun Aug  9 23:36:01 2026]  [<ffffffff81b7e648>] dump_header+0x90/0x229
+[Sun Aug  9 23:36:01 2026]  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+[Sun Aug  9 23:36:01 2026]  [<ffffffff8155db1f>] ? delayacct_end+0x8f/0xb0
+[Sun Aug  9 23:36:01 2026]  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+[Sun Aug  9 23:36:01 2026]  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+[Sun Aug  9 23:36:01 2026]  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+[Sun Aug  9 23:36:01 2026]  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+[Sun Aug  9 23:36:01 2026]  [<ffffffff81618ea8>] alloc_pages_current+0x98/0x110
+[Sun Aug  9 23:36:01 2026]  [<ffffffff815bdb07>] __page_cache_alloc+0x97/0xb0
+[Sun Aug  9 23:36:01 2026]  [<ffffffff815c0aa0>] filemap_fault+0x270/0x420
+[Sun Aug  9 23:36:01 2026]  [<ffffffffc04a891e>] __xfs_filemap_fault+0x7e/0x1d0 [xfs]
+[Sun Aug  9 23:36:01 2026]  [<ffffffffc04a8b1c>] xfs_filemap_fault+0x2c/0x30 [xfs]
+[Sun Aug  9 23:36:01 2026]  [<ffffffff815ee2aa>] __do_fault.isra.61+0x8a/0x100
+[Sun Aug  9 23:36:01 2026]  [<ffffffff815ee85c>] do_read_fault.isra.63+0x4c/0x1b0
+[Sun Aug  9 23:36:01 2026]  [<ffffffff815f60a0>] handle_mm_fault+0xa20/0xfb0
+[Sun Aug  9 23:36:01 2026]  [<ffffffff81b90653>] __do_page_fault+0x213/0x500
+[Sun Aug  9 23:36:01 2026]  [<ffffffff81b90975>] do_page_fault+0x35/0x90
+[Sun Aug  9 23:36:01 2026]  [<ffffffff81b8c778>] page_fault+0x28/0x30
+[Sun Aug  9 23:36:01 2026] Mem-Info:
+[Sun Aug  9 23:36:01 2026] active_anon:1513179 inactive_anon:269051 isolated_anon:0
+ active_file:2323 inactive_file:2384 isolated_file:112
+ unevictable:0 dirty:1 writeback:2 unstable:0
+ slab_reclaimable:35983 slab_unreclaimable:101393
+ mapped:14956 shmem:331459 pagetables:7245 bounce:0
+ free:28567 free_pcp:702 free_cma:0
+[Sun Aug  9 23:36:01 2026] Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+[Sun Aug  9 23:36:01 2026] lowmem_reserve[]: 0 782 7802 7802
+[Sun Aug  9 23:36:01 2026] Node 0 DMA32 free:35220kB min:6764kB low:8452kB high:10144kB active_anon:245340kB inactive_anon:245740kB active_file:0kB inactive_file:332kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:0kB writeback:0kB mapped:12712kB shmem:78760kB slab_reclaimable:29900kB slab_unreclaimable:229892kB kernel_stack:1216kB pagetables:3016kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:1095 all_unreclaimable? yes
+[Sun Aug  9 23:36:01 2026] lowmem_reserve[]: 0 0 7020 7020
+[Sun Aug  9 23:36:01 2026] Node 0 Normal free:73768kB min:60680kB low:75848kB high:91020kB active_anon:5807376kB inactive_anon:830464kB active_file:3748kB inactive_file:5064kB unevictable:0kB isolated(anon):0kB isolated(file):448kB present:7340032kB managed:7191432kB mlocked:0kB dirty:4kB writeback:264kB mapped:47880kB shmem:1246820kB slab_reclaimable:114032kB slab_unreclaimable:175680kB kernel_stack:3152kB pagetables:25964kB unstable:0kB bounce:0kB free_pcp:972kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:13879 all_unreclaimable? yes
+[Sun Aug  9 23:36:02 2026] lowmem_reserve[]: 0 0 0 0
+[Sun Aug  9 23:36:02 2026] Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+[Sun Aug  9 23:36:02 2026] Node 0 DMA32: 920*4kB (UEM) 1082*8kB (UEM) 210*16kB (UEM) 177*32kB (EM) 66*64kB (UEM) 37*128kB (UEM) 15*256kB (UM) 4*512kB (UM) 0*1024kB 0*2048kB 0*4096kB = 36208kB
+[Sun Aug  9 23:36:02 2026] Node 0 Normal: 18312*4kB (UEM) 3*8kB (UM) 0*16kB 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 73272kB
+[Sun Aug  9 23:36:02 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Sun Aug  9 23:36:02 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Sun Aug  9 23:36:02 2026] 334082 total pagecache pages
+[Sun Aug  9 23:36:02 2026] 238 pages in swap cache
+[Sun Aug  9 23:36:02 2026] Swap cache stats: add 28825548, delete 28825292, find 28626856/30327644
+[Sun Aug  9 23:36:02 2026] Free swap  = 0kB
+[Sun Aug  9 23:36:02 2026] Total swap = 4194300kB
+[Sun Aug  9 23:36:02 2026] 2097038 pages RAM
+[Sun Aug  9 23:36:02 2026] 0 pages HighMem/MovableOnly
+[Sun Aug  9 23:36:02 2026] 94779 pages reserved
+[Sun Aug  9 23:36:02 2026] [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+[Sun Aug  9 23:36:02 2026] [  508]     0   508    11909      115      30       56             0 systemd-journal
+[Sun Aug  9 23:36:02 2026] [  537]     0   537    66027        0      31      117             0 lvmetad
+[Sun Aug  9 23:36:02 2026] [  552]     0   552    11338        2      23      121         -1000 systemd-udevd
+[Sun Aug  9 23:36:02 2026] [  694]     0   694    13883       30      27       80         -1000 auditd
+[Sun Aug  9 23:36:02 2026] [  721]     0   721     6654       47      18       96             0 systemd-logind
+[Sun Aug  9 23:36:02 2026] [  724]   999   724   153090      119      61     1551             0 polkitd
+[Sun Aug  9 23:36:02 2026] [  725]    81   725    14555       88      33       79          -900 dbus-daemon
+[Sun Aug  9 23:36:02 2026] [  728]    32   728    17314       15      37      121             0 rpcbind
+[Sun Aug  9 23:36:02 2026] [  737]     0   737     5385       28      14       32             0 irqbalance
+[Sun Aug  9 23:36:02 2026] [  757]   998   757    29452       29      29       85             0 chronyd
+[Sun Aug  9 23:36:02 2026] [  769]     0   769    48802        0      35      129             0 gssproxy
+[Sun Aug  9 23:36:02 2026] [ 1043]     0  1043    25736        1      50      514             0 dhclient
+[Sun Aug  9 23:36:02 2026] [ 1101]     0  1101   143570      133      98     2698             0 tuned
+[Sun Aug  9 23:36:02 2026] [ 1219]     0  1219    22437       19      44      240             0 master
+[Sun Aug  9 23:36:02 2026] [ 1231]    89  1231    22507       40      46      232             0 qmgr
+[Sun Aug  9 23:36:02 2026] [ 1291]     0  1291    57083      112      64      983             0 snmpd
+[Sun Aug  9 23:36:02 2026] [ 1294]     0  1294   131924      235     109      495             0 rsyslogd
+[Sun Aug  9 23:36:02 2026] [ 1296]     0  1296    60543        1      74     3305             0 python
+[Sun Aug  9 23:36:02 2026] [ 1314]     0  1314    31605       30      18      136             0 crond
+[Sun Aug  9 23:36:02 2026] [ 1594]     0  1594    27552        2      11       32             0 agetty
+[Sun Aug  9 23:36:02 2026] [ 1595]     0  1595    27552        2      10       31             0 agetty
+[Sun Aug  9 23:36:02 2026] [ 1829]     0  1829   188070    10173     228    16362             0 titanagent
+[Sun Aug  9 23:36:02 2026] [ 1835]     0  1835    21936      156      13       23             0 titan_monitor
+[Sun Aug  9 23:36:02 2026] [ 7044]     0  7044   135370     1032      84     4365             0 python
+[Sun Aug  9 23:36:02 2026] [29504]   997 29504    20278        8      39      197             0 zabbix_agentd
+[Sun Aug  9 23:36:02 2026] [29505]   997 29505    20278       87      39      182             0 zabbix_agentd
+[Sun Aug  9 23:36:02 2026] [29506]   997 29506    20278        7      41      225             0 zabbix_agentd
+[Sun Aug  9 23:36:02 2026] [29507]   997 29507    20278        7      41      225             0 zabbix_agentd
+[Sun Aug  9 23:36:02 2026] [29508]   997 29508    20278        7      41      225             0 zabbix_agentd
+[Sun Aug  9 23:36:02 2026] [29509]   997 29509    20315       71      41      206             0 zabbix_agentd
+[Sun Aug  9 23:36:02 2026] [ 6570]     0  6570   153768      109      43      576             0 nginx
+[Sun Aug  9 23:36:02 2026] [22988]     0 22988    28235        1      55      257         -1000 sshd
+[Sun Aug  9 23:36:02 2026] [10287]     0 10287   164807    10208     166    10849             0 nginx
+[Sun Aug  9 23:36:02 2026] [10289]     0 10289   165027    11121     166    10336             0 nginx
+[Sun Aug  9 23:36:02 2026] [10290]     0 10290  2234949  1432660    4208   651382             0 nginx
+[Sun Aug  9 23:36:02 2026] [10291]     0 10291   153736     7383     115      528             0 nginx
+[Sun Aug  9 23:36:02 2026] [21813]     0 21813   164839    11431     166    10736             0 nginx
+[Sun Aug  9 23:36:02 2026] [ 8971]     0  8971    22490      267      44        0             0 local
+[Sun Aug  9 23:36:02 2026] [ 9182]     0  9182    22490      267      47        0             0 local
+[Sun Aug  9 23:36:02 2026] [10451]    89 10451    22463      256      46        0             0 pickup
+[Sun Aug  9 23:36:02 2026] [10635]    89 10635    22464      256      47        0             0 trivial-rewrite
+[Sun Aug  9 23:36:02 2026] [11745]    89 11745    22473      259      45        0             0 bounce
+[Sun Aug  9 23:36:02 2026] [11800]    89 11800    22500      263      48        0             0 cleanup
+[Sun Aug  9 23:36:02 2026] [12922]    89 12922    22473      249      43        0             0 bounce
+[Sun Aug  9 23:36:02 2026] [12924]     0 12924    22490      255      47        0             0 local
+[Sun Aug  9 23:36:02 2026] [12945]     0 12945   179919      556      19        0             0 start-amazon-cl
+[Sun Aug  9 23:36:02 2026] [12949]     0 12949   180391      438      21        0             0 config-translat
+[Sun Aug  9 23:36:02 2026] [12956]     0 12956    46267      742      45      105             0 crond
+[Sun Aug  9 23:36:02 2026] [12957]     0 12957    46267      782      45      105             0 crond
+[Sun Aug  9 23:36:02 2026] [12958]     0 12958    45626      136      44      107             0 crond
+[Sun Aug  9 23:36:02 2026] [12991]     0 12991    28321       45      11        0             0 sh
+[Sun Aug  9 23:36:02 2026] [12992]     0 12992    28321       43      12        0             0 sh
+[Sun Aug  9 23:36:02 2026] [12993]     0 12993    28321       46      12        0             0 sh
+[Sun Aug  9 23:36:02 2026] [12994]     0 12994    28321       43      11        0             0 sh
+[Sun Aug  9 23:36:02 2026] [12995]     0 12995     5912       93      18        0             0 ntpdate
+[Sun Aug  9 23:36:02 2026] [12999]     0 12999    44739      232      42        0             0 curl
+[Sun Aug  9 23:36:02 2026] [13000]     0 13000    29261       39      14        0             0 sed
+[Sun Aug  9 23:36:02 2026] [13001]     0 13001    28204       43      12        0             0 grep
+[Sun Aug  9 23:36:02 2026] [13002]     0 13002    44739      220      43        0             0 curl
+[Sun Aug  9 23:36:02 2026] [13003]     0 13003    29261       38      14        0             0 sed
+[Sun Aug  9 23:36:02 2026] [13004]     0 13004    28204       43      12        0             0 grep
+[Sun Aug  9 23:36:02 2026] [13006]     0 13006     7715       42      15        0             0 sendmail
+[Sun Aug  9 23:36:02 2026] [13007]     0 13007     7715       42      15        0             0 sendmail
+[Sun Aug  9 23:36:02 2026] [13008]   997 13008     2366       25       9        0             0 sh
+[Sun Aug  9 23:36:02 2026] [13009]     0 13009    32669       52      19      118             0 crond
+[Sun Aug  9 23:36:02 2026] [13010]     0 13010    32669       52      19      118             0 crond
+[Sun Aug  9 23:36:02 2026] [13011]     0 13011    32669       75      19      118             0 crond
+[Sun Aug  9 23:36:02 2026] [13012]     0 13012    32669       74      19      118             0 crond
+[Sun Aug  9 23:36:02 2026] [13013]     0 13013    32669       73      19      118             0 crond
+[Sun Aug  9 23:36:02 2026] Out of memory: Kill process 10290 (nginx) score 663 or sacrifice child
+[Sun Aug  9 23:36:02 2026] Killed process 10290 (nginx), UID 0, total-vm:8939796kB, anon-rss:5720296kB, file-rss:264kB, shmem-rss:10276kB
+[Mon Aug 10 08:17:09 2026] Process accounting resumed
+[Mon Aug 10 08:17:32 2026] Process accounting resumed
+[Mon Aug 17 23:32:37 2026] titanagent invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+[Mon Aug 17 23:32:37 2026] titanagent cpuset=/ mems_allowed=0
+[Mon Aug 17 23:32:37 2026] CPU: 0 PID: 18610 Comm: titanagent Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+[Mon Aug 17 23:32:37 2026] Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+[Mon Aug 17 23:32:37 2026] Call Trace:
+[Mon Aug 17 23:32:37 2026]  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+[Mon Aug 17 23:32:37 2026]  [<ffffffff81b7e648>] dump_header+0x90/0x229
+[Mon Aug 17 23:32:37 2026]  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+[Mon Aug 17 23:32:37 2026]  [<ffffffff8155db1f>] ? delayacct_end+0x8f/0xb0
+[Mon Aug 17 23:32:37 2026]  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+[Mon Aug 17 23:32:37 2026]  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+[Mon Aug 17 23:32:37 2026]  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+[Mon Aug 17 23:32:37 2026]  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+[Mon Aug 17 23:32:37 2026]  [<ffffffff81618ea8>] alloc_pages_current+0x98/0x110
+[Mon Aug 17 23:32:37 2026]  [<ffffffff815bdb07>] __page_cache_alloc+0x97/0xb0
+[Mon Aug 17 23:32:37 2026]  [<ffffffff815c0aa0>] filemap_fault+0x270/0x420
+[Mon Aug 17 23:32:37 2026]  [<ffffffffc04a891e>] __xfs_filemap_fault+0x7e/0x1d0 [xfs]
+[Mon Aug 17 23:32:37 2026]  [<ffffffffc04a8b1c>] xfs_filemap_fault+0x2c/0x30 [xfs]
+[Mon Aug 17 23:32:37 2026]  [<ffffffff815ee2aa>] __do_fault.isra.61+0x8a/0x100
+[Mon Aug 17 23:32:37 2026]  [<ffffffff81435c19>] ? sched_clock+0x9/0x10
+[Mon Aug 17 23:32:37 2026]  [<ffffffff814e6021>] ? put_prev_entity+0x31/0x400
+[Mon Aug 17 23:32:37 2026]  [<ffffffff815ee85c>] do_read_fault.isra.63+0x4c/0x1b0
+[Mon Aug 17 23:32:37 2026]  [<ffffffff815f60a0>] handle_mm_fault+0xa20/0xfb0
+[Mon Aug 17 23:32:37 2026]  [<ffffffff814ca3b9>] ? hrtimer_try_to_cancel+0x29/0x120
+[Mon Aug 17 23:32:37 2026]  [<ffffffff81b90653>] __do_page_fault+0x213/0x500
+[Mon Aug 17 23:32:37 2026]  [<ffffffff81b90975>] do_page_fault+0x35/0x90
+[Mon Aug 17 23:32:37 2026]  [<ffffffff81b8c778>] page_fault+0x28/0x30
+[Mon Aug 17 23:32:37 2026] Mem-Info:
+[Mon Aug 17 23:32:37 2026] active_anon:1512727 inactive_anon:265917 isolated_anon:0
+ active_file:1290 inactive_file:1392 isolated_file:64
+ unevictable:0 dirty:0 writeback:0 unstable:0
+ slab_reclaimable:37616 slab_unreclaimable:102299
+ mapped:16925 shmem:325404 pagetables:7274 bounce:0
+ free:32026 free_pcp:257 free_cma:0
+[Mon Aug 17 23:32:37 2026] Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+[Mon Aug 17 23:32:37 2026] lowmem_reserve[]: 0 782 7802 7802
+[Mon Aug 17 23:32:37 2026] Node 0 DMA32 free:34596kB min:6764kB low:8452kB high:10144kB active_anon:226928kB inactive_anon:227652kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:0kB writeback:0kB mapped:13988kB shmem:62652kB slab_reclaimable:36240kB slab_unreclaimable:261424kB kernel_stack:960kB pagetables:2780kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+[Mon Aug 17 23:32:37 2026] lowmem_reserve[]: 0 0 7020 7020
+[Mon Aug 17 23:32:37 2026] Node 0 Normal free:78420kB min:60680kB low:75848kB high:91020kB active_anon:5823980kB inactive_anon:835824kB active_file:3868kB inactive_file:5076kB unevictable:0kB isolated(anon):0kB isolated(file):256kB present:7340032kB managed:7191432kB mlocked:0kB dirty:0kB writeback:0kB mapped:53968kB shmem:1238964kB slab_reclaimable:114224kB slab_unreclaimable:147520kB kernel_stack:3168kB pagetables:26316kB unstable:0kB bounce:0kB free_pcp:1032kB local_pcp:196kB free_cma:0kB writeback_tmp:0kB pages_scanned:32 all_unreclaimable? no
+[Mon Aug 17 23:32:37 2026] lowmem_reserve[]: 0 0 0 0
+[Mon Aug 17 23:32:37 2026] Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+[Mon Aug 17 23:32:37 2026] Node 0 DMA32: 2033*4kB (UEM) 690*8kB (UEM) 655*16kB (UEM) 74*32kB (UEM) 23*64kB (UEM) 9*128kB (UM) 7*256kB (UM) 2*512kB (M) 1*1024kB (M) 1*2048kB (M) 0*4096kB = 35012kB
+[Mon Aug 17 23:32:37 2026] Node 0 Normal: 18795*4kB (UEM) 77*8kB (UEM) 6*16kB (M) 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 75892kB
+[Mon Aug 17 23:32:37 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Mon Aug 17 23:32:37 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Mon Aug 17 23:32:37 2026] 328496 total pagecache pages
+[Mon Aug 17 23:32:37 2026] 126 pages in swap cache
+[Mon Aug 17 23:32:37 2026] Swap cache stats: add 33354257, delete 33354109, find 40668219/42620402
+[Mon Aug 17 23:32:37 2026] Free swap  = 0kB
+[Mon Aug 17 23:32:37 2026] Total swap = 4194300kB
+[Mon Aug 17 23:32:37 2026] 2097038 pages RAM
+[Mon Aug 17 23:32:37 2026] 0 pages HighMem/MovableOnly
+[Mon Aug 17 23:32:37 2026] 94779 pages reserved
+[Mon Aug 17 23:32:37 2026] [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+[Mon Aug 17 23:32:37 2026] [  508]     0   508    20101      742      46       55             0 systemd-journal
+[Mon Aug 17 23:32:37 2026] [  537]     0   537    66027        0      31      117             0 lvmetad
+[Mon Aug 17 23:32:37 2026] [  552]     0   552    11338        2      23      121         -1000 systemd-udevd
+[Mon Aug 17 23:32:37 2026] [  694]     0   694    13883       26      27       84         -1000 auditd
+[Mon Aug 17 23:32:37 2026] [  721]     0   721     6654       69      18       74             0 systemd-logind
+[Mon Aug 17 23:32:37 2026] [  724]   999   724   153090      120      61     1550             0 polkitd
+[Mon Aug 17 23:32:37 2026] [  725]    81   725    14555       79      33       81          -900 dbus-daemon
+[Mon Aug 17 23:32:37 2026] [  728]    32   728    17314       15      37      121             0 rpcbind
+[Mon Aug 17 23:32:37 2026] [  737]     0   737     5385       32      14       32             0 irqbalance
+[Mon Aug 17 23:32:37 2026] [  757]   998   757    29452       29      29       85             0 chronyd
+[Mon Aug 17 23:32:37 2026] [  769]     0   769    48802        0      35      129             0 gssproxy
+[Mon Aug 17 23:32:37 2026] [ 1043]     0  1043    25736        1      50      514             0 dhclient
+[Mon Aug 17 23:32:37 2026] [ 1101]     0  1101   143570      133      98     2698             0 tuned
+[Mon Aug 17 23:32:37 2026] [ 1219]     0  1219    22437       19      44      240             0 master
+[Mon Aug 17 23:32:37 2026] [ 1231]    89  1231    22507       39      46      233             0 qmgr
+[Mon Aug 17 23:32:37 2026] [ 1291]     0  1291    57083      112      64      983             0 snmpd
+[Mon Aug 17 23:32:37 2026] [ 1294]     0  1294   140116      560     122      495             0 rsyslogd
+[Mon Aug 17 23:32:37 2026] [ 1296]     0  1296    60543        0      74     3305             0 python
+[Mon Aug 17 23:32:37 2026] [ 1314]     0  1314    31605       29      18      137             0 crond
+[Mon Aug 17 23:32:37 2026] [ 1594]     0  1594    27552        2      11       32             0 agetty
+[Mon Aug 17 23:32:37 2026] [ 1595]     0  1595    27552        2      10       31             0 agetty
+[Mon Aug 17 23:32:37 2026] [ 1829]     0  1829   188116    10323     228    16225             0 titanagent
+[Mon Aug 17 23:32:37 2026] [ 1835]     0  1835    21936      149      13       26             0 titan_monitor
+[Mon Aug 17 23:32:37 2026] [29504]   997 29504    20278        8      39      197             0 zabbix_agentd
+[Mon Aug 17 23:32:37 2026] [29505]   997 29505    20278      131      39      182             0 zabbix_agentd
+[Mon Aug 17 23:32:37 2026] [29506]   997 29506    20278        7      41      225             0 zabbix_agentd
+[Mon Aug 17 23:32:37 2026] [29507]   997 29507    20278        7      41      225             0 zabbix_agentd
+[Mon Aug 17 23:32:37 2026] [29508]   997 29508    20278        7      41      225             0 zabbix_agentd
+[Mon Aug 17 23:32:37 2026] [29509]   997 29509    20315       74      41      206             0 zabbix_agentd
+[Mon Aug 17 23:32:37 2026] [ 6570]     0  6570   153768      105      43      580             0 nginx
+[Mon Aug 17 23:32:37 2026] [22988]     0 22988    28235        0      55      262         -1000 sshd
+[Mon Aug 17 23:32:37 2026] [10289]     0 10289   165059    13709     168    10650             0 nginx
+[Mon Aug 17 23:32:37 2026] [10291]     0 10291   153736    11289     117      532             0 nginx
+[Mon Aug 17 23:32:37 2026] [21813]     0 21813   164971    14338     168    10766             0 nginx
+[Mon Aug 17 23:32:37 2026] [13149]     0 13149   164972    13195     168    10492             0 nginx
+[Mon Aug 17 23:32:37 2026] [31676]     0 31676  2224321  1436840    4190   640285             0 nginx
+[Mon Aug 17 23:32:37 2026] [12753]     0 12753   135001     2442      82     1938             0 python
+[Mon Aug 17 23:32:37 2026] [15379]     0 15379    22490      268      44        0             0 local
+[Mon Aug 17 23:32:37 2026] [15597]    89 15597    22500      263      44        0             0 cleanup
+[Mon Aug 17 23:32:37 2026] [15962]    89 15962    22500      263      46        0             0 cleanup
+[Mon Aug 17 23:32:37 2026] [16116]     0 16116    22490      268      44        0             0 local
+[Mon Aug 17 23:32:37 2026] [17402]    89 17402    22464      257      44        0             0 trivial-rewrite
+[Mon Aug 17 23:32:37 2026] [18320]    89 18320    22473      259      46        0             0 bounce
+[Mon Aug 17 23:32:37 2026] [18925]    89 18925    22463      255      43        0             0 pickup
+[Mon Aug 17 23:32:37 2026] [18926]    89 18926    22473      258      46        0             0 bounce
+[Mon Aug 17 23:32:37 2026] [20273]     0 20273    46266      769      45      113             0 crond
+[Mon Aug 17 23:32:37 2026] [20275]     0 20275    45626      122      44      118             0 crond
+[Mon Aug 17 23:32:37 2026] [20276]     0 20276    46266      769      45      113             0 crond
+[Mon Aug 17 23:32:37 2026] [20277]     0 20277    46266      769      45      113             0 crond
+[Mon Aug 17 23:32:37 2026] [20278]     0 20278    28321       44      12        0             0 sh
+[Mon Aug 17 23:32:37 2026] [20284]     0 20284    28321       44      12        0             0 bash
+[Mon Aug 17 23:32:37 2026] [20287]     0 20287    28388      127      12        0             0 bash
+[Mon Aug 17 23:32:37 2026] [20346]     0 20346    22454      253      45        0             0 sendmail
+[Mon Aug 17 23:32:37 2026] [20347]     0 20347    22454      253      46        0             0 sendmail
+[Mon Aug 17 23:32:37 2026] [20367]     0 20367    22462      268      43        0             0 sendmail
+[Mon Aug 17 23:32:37 2026] [20403]     0 20403    28388      128      11        0             0 bash
+[Mon Aug 17 23:32:37 2026] [20404]     0 20404    28388      129      11        0             0 bash
+[Mon Aug 17 23:32:37 2026] [20405]     0 20405    40461      186      33        0             0 top
+[Mon Aug 17 23:32:37 2026] [20406]     0 20406    28203       33      11        0             0 grep
+[Mon Aug 17 23:32:37 2026] [20407]     0 20407    28411       37      12        0             0 awk
+[Mon Aug 17 23:32:38 2026] [20413]     0 20413    21890      100      41        0             0 postdrop
+[Mon Aug 17 23:32:38 2026] [20414]     0 20414    21890      100      41        0             0 postdrop
+[Mon Aug 17 23:32:38 2026] [20416]   997 20416    28852      194      12        0             0 sh
+[Mon Aug 17 23:32:38 2026] [20417]     0 20417     4606        1       4        0             0 start-amazon-cl
+[Mon Aug 17 23:32:38 2026] Out of memory: Kill process 31676 (nginx) score 661 or sacrifice child
+[Mon Aug 17 23:32:38 2026] Killed process 31676 (nginx), UID 0, total-vm:8897284kB, anon-rss:5722136kB, file-rss:0kB, shmem-rss:24332kB
+[Tue Aug 18 23:26:05 2026] systemd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+[Tue Aug 18 23:26:05 2026] systemd cpuset=/ mems_allowed=0
+[Tue Aug 18 23:26:05 2026] CPU: 3 PID: 1 Comm: systemd Kdump: loaded Not tainted 3.10.0-1160.31.1.el7.x86_64 #1
+[Tue Aug 18 23:26:05 2026] Hardware name: Microsoft Corporation Virtual Machine/Virtual Machine, BIOS 090008  02/27/2023
+[Tue Aug 18 23:26:05 2026] Call Trace:
+[Tue Aug 18 23:26:05 2026]  [<ffffffff81b835a9>] dump_stack+0x19/0x1b
+[Tue Aug 18 23:26:05 2026]  [<ffffffff81b7e648>] dump_header+0x90/0x229
+[Tue Aug 18 23:26:05 2026]  [<ffffffff81506492>] ? ktime_get_ts64+0x52/0xf0
+[Tue Aug 18 23:26:05 2026]  [<ffffffff8155db1f>] ? delayacct_end+0x8f/0xb0
+[Tue Aug 18 23:26:05 2026]  [<ffffffff815c204d>] oom_kill_process+0x2cd/0x490
+[Tue Aug 18 23:26:05 2026]  [<ffffffff815c1a3d>] ? oom_unkillable_task+0xcd/0x120
+[Tue Aug 18 23:26:05 2026]  [<ffffffff815c273a>] out_of_memory+0x31a/0x500
+[Tue Aug 18 23:26:05 2026]  [<ffffffff815c9354>] __alloc_pages_nodemask+0xad4/0xbe0
+[Tue Aug 18 23:26:05 2026]  [<ffffffff814987fd>] copy_process+0x1dd/0x1a80
+[Tue Aug 18 23:26:05 2026]  [<ffffffff8149a251>] do_fork+0x91/0x330
+[Tue Aug 18 23:26:05 2026]  [<ffffffff8149a576>] SyS_clone+0x16/0x20
+[Tue Aug 18 23:26:05 2026]  [<ffffffff81b96374>] stub_clone+0x44/0x70
+[Tue Aug 18 23:26:05 2026]  [<ffffffff81b95f92>] ? system_call_fastpath+0x25/0x2a
+[Tue Aug 18 23:26:05 2026] Mem-Info:
+[Tue Aug 18 23:26:05 2026] active_anon:1504671 inactive_anon:269433 isolated_anon:0
+ active_file:1349 inactive_file:1215 isolated_file:0
+ unevictable:0 dirty:20 writeback:64 unstable:0
+ slab_reclaimable:37797 slab_unreclaimable:102018
+ mapped:29054 shmem:352809 pagetables:7103 bounce:0
+ free:36587 free_pcp:583 free_cma:0
+[Tue Aug 18 23:26:05 2026] Node 0 DMA free:15876kB min:132kB low:164kB high:196kB active_anon:0kB inactive_anon:0kB active_file:0kB inactive_file:0kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:15992kB managed:15908kB mlocked:0kB dirty:0kB writeback:0kB mapped:0kB shmem:0kB slab_reclaimable:0kB slab_unreclaimable:0kB kernel_stack:0kB pagetables:0kB unstable:0kB bounce:0kB free_pcp:0kB local_pcp:0kB free_cma:0kB writeback_tmp:0kB pages_scanned:0 all_unreclaimable? yes
+[Tue Aug 18 23:26:05 2026] lowmem_reserve[]: 0 782 7802 7802
+[Tue Aug 18 23:26:05 2026] Node 0 DMA32 free:46880kB min:6764kB low:8452kB high:10144kB active_anon:243232kB inactive_anon:248332kB active_file:3168kB inactive_file:3152kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:1032128kB managed:801696kB mlocked:0kB dirty:76kB writeback:0kB mapped:14920kB shmem:246556kB slab_reclaimable:31624kB slab_unreclaimable:210672kB kernel_stack:912kB pagetables:1996kB unstable:0kB bounce:0kB free_pcp:1252kB local_pcp:8kB free_cma:0kB writeback_tmp:0kB pages_scanned:79 all_unreclaimable? no
+[Tue Aug 18 23:26:05 2026] lowmem_reserve[]: 0 0 7020 7020
+[Tue Aug 18 23:26:05 2026] Node 0 Normal free:86604kB min:60680kB low:75848kB high:91020kB active_anon:5775452kB inactive_anon:829400kB active_file:660kB inactive_file:548kB unevictable:0kB isolated(anon):0kB isolated(file):0kB present:7340032kB managed:7191432kB mlocked:0kB dirty:4kB writeback:256kB mapped:101040kB shmem:1164680kB slab_reclaimable:119564kB slab_unreclaimable:197228kB kernel_stack:3184kB pagetables:26416kB unstable:0kB bounce:0kB free_pcp:1292kB local_pcp:172kB free_cma:0kB writeback_tmp:0kB pages_scanned:1892 all_unreclaimable? yes
+[Tue Aug 18 23:26:05 2026] lowmem_reserve[]: 0 0 0 0
+[Tue Aug 18 23:26:05 2026] Node 0 DMA: 1*4kB (U) 0*8kB 0*16kB 0*32kB 2*64kB (U) 1*128kB (U) 1*256kB (U) 0*512kB 1*1024kB (U) 1*2048kB (M) 3*4096kB (M) = 15876kB
+[Tue Aug 18 23:26:05 2026] Node 0 DMA32: 6492*4kB (UEM) 2119*8kB (UEM) 3*16kB (UM) 0*32kB 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 42968kB
+[Tue Aug 18 23:26:05 2026] Node 0 Normal: 13246*4kB (UEM) 3313*8kB (UEM) 72*16kB (EM) 4*32kB (M) 0*64kB 0*128kB 0*256kB 0*512kB 0*1024kB 0*2048kB 0*4096kB = 80768kB
+[Tue Aug 18 23:26:05 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=1048576kB
+[Tue Aug 18 23:26:05 2026] Node 0 hugepages_total=0 hugepages_free=0 hugepages_surp=0 hugepages_size=2048kB
+[Tue Aug 18 23:26:05 2026] 357555 total pagecache pages
+[Tue Aug 18 23:26:05 2026] 714 pages in swap cache
+[Tue Aug 18 23:26:05 2026] Swap cache stats: add 37406117, delete 37405374, find 42336731/44557626
+[Tue Aug 18 23:26:05 2026] Free swap  = 0kB
+[Tue Aug 18 23:26:05 2026] Total swap = 4194300kB
+[Tue Aug 18 23:26:05 2026] 2097038 pages RAM
+[Tue Aug 18 23:26:05 2026] 0 pages HighMem/MovableOnly
+[Tue Aug 18 23:26:05 2026] 94779 pages reserved
+[Tue Aug 18 23:26:05 2026] [ pid ]   uid  tgid total_vm      rss nr_ptes swapents oom_score_adj name
+[Tue Aug 18 23:26:05 2026] [  508]     0   508    11909     2355      30       54             0 systemd-journal
+[Tue Aug 18 23:26:05 2026] [  537]     0   537    66027        0      31      117             0 lvmetad
+[Tue Aug 18 23:26:05 2026] [  552]     0   552    11338        2      23      121         -1000 systemd-udevd
+[Tue Aug 18 23:26:05 2026] [  694]     0   694    13883       29      27       81         -1000 auditd
+[Tue Aug 18 23:26:05 2026] [  721]     0   721     6654       69      18       74             0 systemd-logind
+[Tue Aug 18 23:26:05 2026] [  724]   999   724   153090      170      61     1549             0 polkitd
+[Tue Aug 18 23:26:05 2026] [  725]    81   725    14555       82      33       80          -900 dbus-daemon
+[Tue Aug 18 23:26:05 2026] [  728]    32   728    17314       15      37      121             0 rpcbind
+[Tue Aug 18 23:26:05 2026] [  737]     0   737     5385       73      14       32             0 irqbalance
+[Tue Aug 18 23:26:05 2026] [  757]   998   757    29452       29      29       85             0 chronyd
+[Tue Aug 18 23:26:05 2026] [  769]     0   769    48802        0      35      129             0 gssproxy
+[Tue Aug 18 23:26:05 2026] [ 1043]     0  1043    25736        1      50      514             0 dhclient
+[Tue Aug 18 23:26:05 2026] [ 1101]     0  1101   143570      133      98     2698             0 tuned
+[Tue Aug 18 23:26:05 2026] [ 1219]     0  1219    22437       19      44      240             0 master
+[Tue Aug 18 23:26:05 2026] [ 1231]    89  1231    22507       39      46      233             0 qmgr
+[Tue Aug 18 23:26:05 2026] [ 1291]     0  1291    57083      117      64      983             0 snmpd
+[Tue Aug 18 23:26:05 2026] [ 1294]     0  1294   133972     1766     111      462             0 rsyslogd
+[Tue Aug 18 23:26:05 2026] [ 1296]     0  1296    60543        1      74     3304             0 python
+[Tue Aug 18 23:26:05 2026] [ 1314]     0  1314    31605       31      18      137             0 crond
+[Tue Aug 18 23:26:05 2026] [ 1594]     0  1594    27552        2      11       32             0 agetty
+[Tue Aug 18 23:26:05 2026] [ 1595]     0  1595    27552        2      10       31             0 agetty
+[Tue Aug 18 23:26:05 2026] [ 1829]     0  1829   188100    10333     228    16044             0 titanagent
+[Tue Aug 18 23:26:05 2026] [ 1835]     0  1835    21936      116      13       27             0 titan_monitor
+[Tue Aug 18 23:26:05 2026] [29504]   997 29504    20278        8      39      197             0 zabbix_agentd
+[Tue Aug 18 23:26:05 2026] [29505]   997 29505    20278      133      39      182             0 zabbix_agentd
+[Tue Aug 18 23:26:05 2026] [29506]   997 29506    20278        7      41      225             0 zabbix_agentd
+[Tue Aug 18 23:26:05 2026] [29507]   997 29507    20278        7      41      225             0 zabbix_agentd
+[Tue Aug 18 23:26:05 2026] [29508]   997 29508    20278        6      41      226             0 zabbix_agentd
+[Tue Aug 18 23:26:05 2026] [29509]   997 29509    20315       78      41      211             0 zabbix_agentd
+[Tue Aug 18 23:26:05 2026] [ 6570]     0  6570   153768      103      43      582             0 nginx
+[Tue Aug 18 23:26:05 2026] [22988]     0 22988    28235        0      55      262         -1000 sshd
+[Tue Aug 18 23:26:05 2026] [10289]     0 10289   165059    25811     168    10634             0 nginx
+[Tue Aug 18 23:26:05 2026] [10291]     0 10291   153736    14950     117      532             0 nginx
+[Tue Aug 18 23:26:05 2026] [21813]     0 21813   164971    25334     168    10989             0 nginx
+[Tue Aug 18 23:26:05 2026] [13149]     0 13149  2223906  1415645    4189   672259             0 nginx
+[Tue Aug 18 23:26:05 2026] [12753]     0 12753   135000     2766      82     1640             0 python
+[Tue Aug 18 23:26:05 2026] [20441]     0 20441   165005    26528     168     9846             0 nginx
+[Tue Aug 18 23:26:05 2026] [ 3320]    89  3320    22500      264      45        0             0 cleanup
+[Tue Aug 18 23:26:05 2026] [ 3685]    89  3685    22473      259      45        0             0 bounce
+[Tue Aug 18 23:26:05 2026] [ 4046]    89  4046    22463      256      44        0             0 pickup
+[Tue Aug 18 23:26:05 2026] [ 4049]     0  4049    22490      267      46        0             0 local
+[Tue Aug 18 23:26:05 2026] [ 4243]    89  4243    22473      263      44        0             0 bounce
+[Tue Aug 18 23:26:05 2026] [ 4262]    89  4262    22473      259      44        0             0 bounce
+[Tue Aug 18 23:26:05 2026] [ 6065]    89  6065    22464      255      45        0             0 trivial-rewrite
+[Tue Aug 18 23:26:05 2026] [ 6981]     0  6981    22490      266      45        0             0 local
+[Tue Aug 18 23:26:05 2026] [ 7072]     0  7072    46266      782      45      109             0 crond
+[Tue Aug 18 23:26:05 2026] [ 7074]     0  7074    45626      129      44      114             0 crond
+[Tue Aug 18 23:26:05 2026] [ 7075]     0  7075    46266      782      45      109             0 crond
+[Tue Aug 18 23:26:05 2026] [ 7076]     0  7076    45626      129      44      114             0 crond
+[Tue Aug 18 23:26:05 2026] [ 7078]     0  7078    28321       45      12        0             0 sh
+[Tue Aug 18 23:26:05 2026] [ 7079]     0  7079    28321       43      12        0             0 sh
+[Tue Aug 18 23:26:05 2026] [ 7083]     0  7083    28321       45      11        0             0 bash
+[Tue Aug 18 23:26:05 2026] [ 7084]     0  7084    28321       45      11        0             0 sh
+[Tue Aug 18 23:26:05 2026] [ 7085]     0  7085    28388      130      11        0             0 bash
+[Tue Aug 18 23:26:05 2026] [ 7086]     0  7086     5912       91      17        0             0 ntpdate
+[Tue Aug 18 23:26:05 2026] [ 7148]     0  7148    22454      360      44        0             0 sendmail
+[Tue Aug 18 23:26:05 2026] [ 7149]     0  7149    22454      360      43        0             0 sendmail
+[Tue Aug 18 23:26:05 2026] [ 7189]     0  7189    28388      130      11        0             0 bash
+[Tue Aug 18 23:26:05 2026] [ 7190]     0  7190    28388      142      11        0             0 bash
+[Tue Aug 18 23:26:05 2026] [ 7191]     0  7191    13390      121      30        0             0 top
+[Tue Aug 18 23:26:05 2026] [ 7192]     0  7192    28203      108      12        0             0 grep
+[Tue Aug 18 23:26:05 2026] [ 7193]     0  7193    28411       69      11        0             0 awk
+[Tue Aug 18 23:26:05 2026] [ 7194]     0  7194    11200       99      22        0             0 postdrop
+[Tue Aug 18 23:26:05 2026] [ 7195]     0  7195    11760       97      21        0             0 postdrop
+[Tue Aug 18 23:26:05 2026] Out of memory: Kill process 13149 (nginx) score 665 or sacrifice child
+[Tue Aug 18 23:26:05 2026] Killed process 13149 (nginx), UID 0, total-vm:8895624kB, anon-rss:5592612kB, file-rss:28kB, shmem-rss:69920kB
+[Wed Aug 19 01:20:04 2026] Process accounting resumed
+[Wed Aug 19 01:21:53 2026] Process accounting resumed
+[Wed Aug 19 05:47:23 2026] blk_update_request: I/O error, dev fd0, sector 0

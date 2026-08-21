@@ -1,0 +1,2 @@
+$ cat /proc/29038/stack
+[<ffffffffffffffff>] 0xffffffffffffffff

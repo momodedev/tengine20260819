@@ -1,0 +1,103 @@
+Aug 19 05:47:17 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:47:17 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:47:17 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:47:17 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.
+Aug 19 05:47:19 ip-10-2-1-119 rz[27950]: [root] collect-tengine-guest-diagnostics.sh/ZMODEM: 17371 Bytes, 69705 BPS
+Aug 19 05:47:24 ip-10-2-1-119 dbus[725]: [system] Activating via systemd: service name='org.freedesktop.hostname1' unit='dbus-org.freedesktop.hostname1.service'
+Aug 19 05:47:24 ip-10-2-1-119 systemd: Starting Hostname Service...
+Aug 19 05:47:24 ip-10-2-1-119 dbus[725]: [system] Successfully activated service 'org.freedesktop.hostname1'
+Aug 19 05:47:24 ip-10-2-1-119 systemd: Started Hostname Service.
+Aug 19 05:47:24 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+Aug 19 05:47:40 ip-10-2-1-119 su: (to root) chenzhanhong on pts/2
+Aug 19 05:48:01 ip-10-2-1-119 systemd: Started Session 207336 of user root.
+Aug 19 05:48:01 ip-10-2-1-119 systemd: Started Session 207337 of user root.
+Aug 19 05:48:01 ip-10-2-1-119 systemd: Started Session 207338 of user root.
+Aug 19 05:48:01 ip-10-2-1-119 systemd: Started Session 207339 of user root.
+Aug 19 05:48:01 ip-10-2-1-119 systemd: Started Session 207340 of user root.
+Aug 19 05:48:17 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service holdoff time over, scheduling restart.
+Aug 19 05:48:17 ip-10-2-1-119 systemd: Stopped Amazon CloudWatch Agent.
+Aug 19 05:48:17 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:48:17 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:48:17 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:48:17 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.
+Aug 19 05:49:01 ip-10-2-1-119 systemd: Started Session 207341 of user root.
+Aug 19 05:49:01 ip-10-2-1-119 systemd: Started Session 207342 of user root.
+Aug 19 05:49:01 ip-10-2-1-119 systemd: Started Session 207343 of user root.
+Aug 19 05:49:17 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service holdoff time over, scheduling restart.
+Aug 19 05:49:17 ip-10-2-1-119 systemd: Stopped Amazon CloudWatch Agent.
+Aug 19 05:49:17 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:49:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:49:18 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:49:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.
+Aug 19 05:50:01 ip-10-2-1-119 systemd: Started Session 207346 of user root.
+Aug 19 05:50:01 ip-10-2-1-119 systemd: Started Session 207345 of user root.
+Aug 19 05:50:01 ip-10-2-1-119 systemd: Started Session 207344 of user root.
+Aug 19 05:50:01 ip-10-2-1-119 systemd: Started Session 207348 of user root.
+Aug 19 05:50:01 ip-10-2-1-119 systemd: Started Session 207347 of user root.
+Aug 19 05:50:01 ip-10-2-1-119 systemd: Started Session 207349 of user root.
+Aug 19 05:50:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service holdoff time over, scheduling restart.
+Aug 19 05:50:18 ip-10-2-1-119 systemd: Stopped Amazon CloudWatch Agent.
+Aug 19 05:50:18 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:50:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:50:18 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:50:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.
+Aug 19 05:51:01 ip-10-2-1-119 systemd: Started Session 207350 of user root.
+Aug 19 05:51:01 ip-10-2-1-119 systemd: Started Session 207352 of user root.
+Aug 19 05:51:01 ip-10-2-1-119 systemd: Started Session 207351 of user root.
+Aug 19 05:51:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service holdoff time over, scheduling restart.
+Aug 19 05:51:18 ip-10-2-1-119 systemd: Stopped Amazon CloudWatch Agent.
+Aug 19 05:51:18 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:51:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:51:18 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:51:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.
+Aug 19 05:52:01 ip-10-2-1-119 systemd: Started Session 207355 of user root.
+Aug 19 05:52:01 ip-10-2-1-119 systemd: Started Session 207354 of user root.
+Aug 19 05:52:01 ip-10-2-1-119 systemd: Started Session 207353 of user root.
+Aug 19 05:52:01 ip-10-2-1-119 systemd: Started Session 207356 of user root.
+Aug 19 05:52:01 ip-10-2-1-119 systemd: Started Session 207357 of user root.
+Aug 19 05:52:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service holdoff time over, scheduling restart.
+Aug 19 05:52:18 ip-10-2-1-119 systemd: Stopped Amazon CloudWatch Agent.
+Aug 19 05:52:18 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:52:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:52:18 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:52:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.
+Aug 19 05:53:01 ip-10-2-1-119 systemd: Started Session 207358 of user root.
+Aug 19 05:53:01 ip-10-2-1-119 systemd: Started Session 207360 of user root.
+Aug 19 05:53:01 ip-10-2-1-119 systemd: Started Session 207359 of user root.
+Aug 19 05:53:18 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service holdoff time over, scheduling restart.
+Aug 19 05:53:18 ip-10-2-1-119 systemd: Stopped Amazon CloudWatch Agent.
+Aug 19 05:53:18 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:53:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:53:19 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:53:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.
+Aug 19 05:54:01 ip-10-2-1-119 systemd: Started Session 207361 of user root.
+Aug 19 05:54:01 ip-10-2-1-119 systemd: Started Session 207365 of user root.
+Aug 19 05:54:01 ip-10-2-1-119 systemd: Started Session 207363 of user root.
+Aug 19 05:54:01 ip-10-2-1-119 systemd: Started Session 207364 of user root.
+Aug 19 05:54:01 ip-10-2-1-119 systemd: Started Session 207362 of user root.
+Aug 19 05:54:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service holdoff time over, scheduling restart.
+Aug 19 05:54:19 ip-10-2-1-119 systemd: Stopped Amazon CloudWatch Agent.
+Aug 19 05:54:19 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:54:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:54:19 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:54:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.
+Aug 19 05:55:01 ip-10-2-1-119 systemd: Started Session 207367 of user root.
+Aug 19 05:55:01 ip-10-2-1-119 systemd: Started Session 207366 of user root.
+Aug 19 05:55:01 ip-10-2-1-119 systemd: Started Session 207368 of user root.
+Aug 19 05:55:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service holdoff time over, scheduling restart.
+Aug 19 05:55:19 ip-10-2-1-119 systemd: Stopped Amazon CloudWatch Agent.
+Aug 19 05:55:19 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:55:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:55:19 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:55:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.
+Aug 19 05:56:01 ip-10-2-1-119 systemd: Started Session 207369 of user root.
+Aug 19 05:56:01 ip-10-2-1-119 systemd: Started Session 207370 of user root.
+Aug 19 05:56:01 ip-10-2-1-119 systemd: Started Session 207371 of user root.
+Aug 19 05:56:01 ip-10-2-1-119 systemd: Started Session 207372 of user root.
+Aug 19 05:56:01 ip-10-2-1-119 systemd: Started Session 207373 of user root.
+Aug 19 05:56:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service holdoff time over, scheduling restart.
+Aug 19 05:56:19 ip-10-2-1-119 systemd: Stopped Amazon CloudWatch Agent.
+Aug 19 05:56:19 ip-10-2-1-119 systemd: Started Amazon CloudWatch Agent.
+Aug 19 05:56:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service: main process exited, code=exited, status=1/FAILURE
+Aug 19 05:56:19 ip-10-2-1-119 systemd: Unit amazon-cloudwatch-agent.service entered failed state.
+Aug 19 05:56:19 ip-10-2-1-119 systemd: amazon-cloudwatch-agent.service failed.

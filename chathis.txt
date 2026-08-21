@@ -1,0 +1,282 @@
+User: Tengine version: Tengine/2.3.3
+nginx version: nginx/1.18.0
+
+To review the log in detail and analysis what is the issue in nginx in Linux
+
+GitHub Copilot: Read []()
+
+Read []()
+
+Read [](), lines 1 to 200
+
+Read []()
+
+Read []()
+
+Read []()
+
+Read []()
+
+Read [](), lines 1 to 60
+
+Read [](), lines 1 to 80
+
+Searched for text `29038` (`**/samples/*.txt`), 40 results
+
+Read []()
+
+Read [](), lines 1 to 50
+
+Read []()
+
+Searched for text `total` (`**/deep/**/pmap-x.txt`), 1 result
+
+No matches found. Your search pattern might be excluded completely by either the search.exclude settings or .*ignore files.
+If you believe that it should have results, you can check into the .*ignore files and the exclude setting (here are some excluded patterns for reference:[**/node_modules,**/bower_components,**/*.code-search]).
+Then if you want to include those files you can call the tool again by setting "includeIgnoredFiles" to true.
+
+Read [](), lines 1 to 100
+
+Read []()
+
+Read []()
+
+Read []()
+
+Read []()
+
+Read []()
+
+Read []()
+
+## Root Cause Analysis: Nginx Repeatedly Killed by OOM Killer
+
+### Summary
+Tengine/nginx is **not crashing on its own** — it is being killed by the Linux kernel's OOM killer because a single worker process leaks memory until the 8 GB VM runs out. This has happened **at least 7 times** over the past month (Jul 23, Jul 25, Aug 1, Aug 4, Aug 5, Aug 9, Aug 17, Aug 18), almost always between 23:00–01:00, and it is happening **again right now** in this diagnostic window.
+
+### Evidence
+
+**1. Recurring OOM kills of nginx** (`oom-summary.txt`, `messages-important.txt`):
+```
+Killed process 19296 (nginx) ... anon-rss:6576012kB   (Jul 23)
+Killed process 19295 (nginx) ... anon-rss:5767324kB   (Jul 25)
+Killed process 19293 (nginx) ... anon-rss:5783588kB   (Aug 1)
+Killed process 20048 (nginx) ... anon-rss:5745508kB   (Aug 4)
+Killed process 7570  (nginx) ... anon-rss:5580236kB   (Aug 5)
+Killed process 10290 (nginx) ... anon-rss:5720296kB   (Aug 9)
+Killed process 31676 (nginx) ... anon-rss:5722136kB   (Aug 17)
+Killed process 13149 (nginx) ... anon-rss:5592612kB   (Aug 18)
+```
+Every kill targets **one nginx worker** whose anonymous RSS has ballooned to 5.5–6.5 GB — while system RAM is only 8 GB and swap only 4 GB (`free.txt`).
+
+**2. It's actively leaking right now** — worker PID 29038, started 01:22:49 UTC, grew steadily across the 10 samples taken during this collection (samples/00001…00010):
+
+| time | RSS (kB) | %MEM |
+|---|---|---|
+| 05:47:27 | 2,769,564 | 34.5% |
+| 05:56:29 | 2,865,132 | 35.7% |
+
+That's **~10.6 MB/minute** of steady, linear growth — a textbook memory leak, not a traffic spike. Its 3 sibling workers (28982, 29021, 28954), started within seconds of the same time, stayed flat at ~167 MB each.
+
+**3. The leak is in the process heap, not caches/buffers/mmap.** `pmap-x.txt` shows one contiguous anonymous region already at **2.47 GB, 100% resident and dirty**:
+```
+0000000002741000 2527180 2527176 2527176 rw---   [ anon ]
+```
+This is classic unbounded `malloc`/heap growth inside the worker — not filesystem cache, not shared memory.
+
+**4. The worker is stuck/busy, not just leaking passively.** `ss-connections.txt` shows several client/upstream sockets sitting in **CLOSE-WAIT** for a long time (Recv-Q 533–1098 bytes unread), and the process state is `R` (running) pegged at 41–43% CPU on a single thread the entire sample window — consistent with a stuck request-processing loop that never finishes and keeps allocating.
+
+**5. Custom module involved.** The worker has `cjson.so` loaded and `lua-5.1.4` installed (`relevant-packages-filtered.txt`), plus custom log files open (`fd-list.txt`):
+```
+uc.2026-08-19.log
+na-filter-uc-80.2026-08-19.log
+```
+This indicates Tengine is built with `ngx_http_lua_module` and a custom Lua-based content/user filter ("na-filter"/"uc"). This is almost certainly where the leak lives (e.g., a global Lua table, cjson decode without release, or a coroutine that never yields/completes for certain requests routed to this worker).
+
+### Conclusion
+- **Not** a config/resource-limit problem (ulimits are unlimited for data/AS; `limits.txt`).
+- **Not** disk I/O related — the recurring `blk_update_request: I/O error, dev fd0` entries are for the virtual floppy device (`fd0`), a harmless Hyper-V/BIOS artifact, unrelated to nginx.
+- **Root cause:** a memory leak (likely in the custom Lua "na-filter"/"uc" module, or possibly in request handling that gets stuck in CLOSE-WAIT/retry loops) inside a single Tengine worker process. It grows ~10 MB/min until the worker's RSS reaches 5–7 GB, exhausting system memory (8 GB total, only 4 GB swap) and triggering the kernel OOM killer, which kills that worker (master respawns a new one, temporarily fixing it until the leak recurs).
+
+### Recommended next steps
+1. Capture `pmap -x` / heap growth over a longer window on the *same* worker PID to confirm the growth is monotonic and never freed.
+2. Review the custom Lua "na-filter"/"uc" module code for missing `collectgarbage()`, global-table accumulation, or unbounded caching per request.
+3. As a mitigation, set `worker_processes` + `lua_shared_dict`/`worker_rlimit_nofile` and configure `nginx` restart on high memory (e.g., `systemd` `MemoryMax` + auto-restart) as a stop-gap while the leak is fixed in code.
+4. Correlate leaked worker's traffic (client IPs it's serving) with `na-filter-uc-80` log to identify which request pattern triggers the leak/stuck loop. 
+
+
+
+Analysis complete — see the detailed root-cause report above.
+
+User: nginx -V 2>&1
+rpm -qa | grep -Ei 'tengine|nginx'
+nginx -T 2>&1 | grep -Ei 'lua|dyups|multi_upstream|upstream_check|sticky|debug'
+
+上面这两个命令可以在01和02分别跑一下吗？我们比较一下模块。
+
+GitHub Copilot: 
+
+我这边没有到“01”和“02”两台服务器的 SSH 连接权限，无法直接在远程主机上执行命令。目前你贴的两张截图内容其实是同一份输出（同一台主机 ip-10-2-1-119 的结果）。
+
+请选择以下方式之一：
+
+1. **你在两台机器上分别执行这三条命令，把输出贴给我**，我来帮你逐项比对差异（Lua 模块、dyups、multi_upstream、upstream_check、sticky、debug 相关配置等）；或
+2. **提供 01/02 两台机器的 SSH 连接方式**（如已在此工作区配置好的 SSH 主机名/密钥），我可以尝试通过终端连接后执行。 
+
+Asked a question (如何获取01/02输出)
+
+Ran terminal command: Get-Content ~/.ssh/config -ErrorAction SilentlyContinue
+
+Searched for regex `01|02|ssh|host|10-2-1|10\.2\.1` (`tengine20260819`), 100 results
+
+我没有到远程服务器 01/02 的 SSH 连接权限（本工作区里没有相应的 SSH 别名/凭据配置，`~/.ssh/config` 里也没有 01/02 的主机定义），当前工作区里只有 `ip-10-2-1-119` 这一台机器的诊断数据快照。因此我**无法**在这两台机器上直接执行这三条命令。
+
+由于你暂时不在，我先把可执行的比对方案准备好，你回来后照下面步骤做即可，我再帮你分析差异：
+
+**在 01 和 02 上分别执行并保存输出：**
+```bash
+{
+  echo "=== nginx -V ==="
+  /hwdata/app/tengine/sbin/nginx -V 2>&1
+  echo "=== rpm -qa ==="
+  rpm -qa | grep -Ei 'tengine|nginx'
+  echo "=== nginx -T (lua/dyups/...) ==="
+  /hwdata/app/tengine/sbin/nginx -T 2>&1 | grep -Ei 'lua|dyups|multi_upstream|upstream_check|sticky|debug'
+} > /tmp/nginx-modcheck-$(hostname).txt
+```
+把生成的 `/tmp/nginx-modcheck-<hostname>.txt` 内容贴给我（或上传两个文件），我会逐项对比：
+- `configure arguments` 里的模块列表（是否都带 `ngx_http_lua_module`、`dyups`、`upstream_check` 等）
+- 已安装的 RPM 包版本是否一致
+- `nginx -T` 里 Lua 相关指令（`content_by_lua_file`、`rewrite_by_lua_file`、`lua_shared_dict` 等）配置是否一致，这与我们之前在 01（ip-10-2-1-119）上定位到的“na-filter/uc Lua 模块疑似内存泄漏”问题直接相关。
+
+User: See the log of execution in the attached screen snapshot, and do the analysis deeply.
+
+GitHub Copilot: ## Deep Analysis of the `nginx -V` / `nginx -T` Output (ties directly into the earlier OOM/leak finding)
+
+Both screenshots show identical output from the same host (`ip-10-2-1-119`), not a 01 vs 02 comparison — so this is a single-server deep-dive.
+
+### 1. Build info — confirms and extends the earlier leak hypothesis
+
+```
+Tengine/2.3.3, nginx/1.18.0
+built by gcc 4.8.5 20150623 (Red Hat 4.8.5-44)
+built with OpenSSL 1.0.2k-fips  26 Jan 2017
+```
+- **OpenSSL 1.0.2k (Jan 2017)** — this branch went EOL end of 2019. Everything since is unpatched: known CVEs in TLS renegotiation, padding oracle, and memory-handling bugs in 1.0.2 exist post-2019 that were never backported here. This is an independent security exposure, separate from the memory leak, but worth flagging.
+- **gcc 4.8.5 (2015)** — no modern stack-protector/PIE-by-default hardening; also means the LuaJIT/nginx binary lacks newer compiler mitigations.
+
+### 2. `configure arguments` — no dyups / no upstream_check / no sticky compiled in
+
+```
+--with-http_lua_module --with-luajit-...
+--add-module=ngx_http_reqstat_module
+--add-module=ngx_http_substitutions_filter_module
+--add-module=ngx_cache_purge
+--add-module=nginx-rtmp-module
+--add-module=set-misc-nginx-module
+```
+None of `dyups`, `multi_upstream`, `upstream_check`, or `sticky` modules appear anywhere in the build or in the `-T` grep. This **confirms** those features are not compiled in at all — so:
+- Nginx has **no active upstream health-checking**. If a backend goes slow/unresponsive, nginx will keep dispatching/retrying to it rather than proactively marking it down. This is consistent with the **stale CLOSE-WAIT sockets** we found earlier on worker 29038 (one to `10.69.3.37:80` as an upstream) — without `upstream_check`, a hung/slow upstream can leave connections and buffers pinned in a worker indefinitely.
+- No `sticky`/`dyups` — rules out session-affinity or dynamic-upstream reconfiguration as leak sources.
+
+### 3. Lua directives — this is the strongest lead
+
+```
+lua_shared_dict RequestId_data 50m;
+rewrite_by_lua_file conf/lua/key.lua;
+content_by_lua_file conf/lua/set_appSecrets_multi.lua;
+content_by_lua_file conf/lua/set_appSecrets.lua;
+content_by_lua '  ... (inline, truncated in terminal)
+rewrite_by_lua_file conf/lua/filter-key.lua;
+```
+...and the **entire block repeats a second time** (same 5 directives again). Two important observations:
+
+- **Duplicate `content_by_lua_file` in the same phase** (`set_appSecrets_multi.lua` immediately followed by `set_appSecrets.lua`) is a red flag: nginx only allows **one** active content-phase handler per location — when two are declared for the same location, only the last one nginx parses actually takes effect, silently. This strongly suggests **overlapping/duplicated server or location blocks** (likely one for `:80` and one for `:443`, each re-declaring the same Lua chain) — meaning if this is truly duplicated config rather than distinct locations, it's dead/confusing config that should be cleaned up, and it also means **every request across both HTTP and HTTPS vhosts triggers the same Lua chain twice as often**.
+- These scripts (`key.lua`, `filter-key.lua`, `set_appSecrets.lua`, `set_appSecrets_multi.lua`) are almost certainly the same custom auth/secret-filtering logic we saw earlier being logged as `na-filter-uc-80.log` / `uc.log`, and they run via **LuaJIT** with **cjson.so loaded** (confirmed in the worker's `pmap -x` memory map in the prior analysis). This matches perfectly with:
+  - The **single contiguous ~2.5GB anonymous heap region** growing linearly (~10MB/min) in worker 29038.
+  - LuaJIT allocates its GC arena via mmap as a **single growing region** — exactly the pattern seen in `pmap`. A per-request leak in Lua (e.g., a **global or module-level table used for secret/app-ID caching that's never evicted**, unclosed cjson-decoded objects, or closures captured in `RequestId_data` shared dict overflow logic) would produce precisely this signature.
+  - `set_appSecrets_multi.lua` — the "multi" naming implies it may cache secrets **per app/tenant** in a Lua table (not the 50MB `lua_shared_dict`, which is bounded and would just evict/error at capacity — the 2.5GB leak is far beyond that dict's 50m limit, so the leak is in **plain Lua/LuaJIT heap memory**, not the shared dict).
+
+### Conclusion — refined root cause
+The leak is very likely inside **`set_appSecrets_multi.lua` / `set_appSecrets.lua` / `key.lua` / `filter-key.lua`** — most probably an **unbounded Lua-level cache or table growth** (e.g., keyed by app ID, request ID, or JSON payload) that's never cleared, executed on **every single request** via `rewrite_by_lua_file` + `content_by_lua_file`. Combined with the missing `upstream_check` module, a slow/unhealthy upstream could make this worse by causing requests (and their associated Lua-side allocations) to pile up rather than fail fast.
+
+### Recommended next steps
+1. **Get the actual source** of `conf/lua/set_appSecrets_multi.lua`, `set_appSecrets.lua`, `key.lua`, `filter-key.lua` — look for any Lua table/array declared outside request scope (`local` at file/module level, or stored in `_G`) that gets appended to but never cleared or bounded.
+2. Check whether `content_by_lua_file set_appSecrets_multi.lua` and `set_appSecrets.lua` are truly in the same location — if so, resolve the duplicate content-phase declaration (dead code / config bug).
+3. Add `collectgarbage("collect")` instrumentation or LuaJIT GC stats logging (`collectgarbage("count")`) at request end to confirm growing retained memory.
+4. As a stopgap, since `upstream_check` isn't compiled in, consider adding it (Tengine ships it) or bound upstream `proxy_read_timeout`/`proxy_connect_timeout` more aggressively to avoid connections hanging in the leaking worker.
+5. Given OpenSSL 1.0.2k-fips and gcc 4.8.5 are both years past EOL, plan an upgrade of the Tengine build environment independent of this leak fix.
+
+User: @陈占鸿 麻烦再运行一下下面这个指令
+PID=29038
+/hwdata/app/tengine/sbin/nginx -V 2>&1 | tee /tmp/nginx-V.txt
+/hwdata/app/tengine/sbin/nginx -T 2>&1 | tee /tmp/nginx-T.txt
+tail -n 2000 /hwdata/app/tengine/logs/error.log > /tmp/tengine-error-tail.txt
+ 
+sudo perf record -F 99 -g -p "$PID" -o /tmp/perf-$PID.data -- sleep 60
+sudo perf report --stdio -i /tmp/perf-$PID.data > /tmp/perf-$PID.txt
+
+See log of the execution of the above commands, and do the deep analysis in detail according to this context
+
+GitHub Copilot: Read [](), lines 1 to 250
+
+## Deep Analysis of `perf-29038.txt` — This Confirms the Root Cause: an Infinite Loop, Not Just a Leak
+
+I only have the `perf report` output for PID 29038 available in this turn (the `nginx -V`/`nginx -T`/error.log tail files weren't attached) — but this one file is the smoking gun that ties everything together.
+
+### The critical finding
+
+```
+# Samples: 5K of event 'cpu-clock'
+# Event count (approx.): 59989898390     <- ~60 seconds of sampled CPU-clock time
+
+    99.88%    99.68%  nginx    nginx     [.] ngx_http_post_request
+```
+
+**99.68% of *self* time**, across the *entire 60-second* `perf record` window, is spent inside a single nginx core function: `ngx_http_post_request`. Everything else (kernel softirq, a long tail of unresolved LuaJIT JIT-compiled addresses at ~0.08% each) is noise.
+
+This is not "busy handling lots of requests" — real request processing would show time spread across `ngx_http_lua_*`, `SSL_read/write`, `recv`/`send` syscalls, JIT'd Lua code, cjson parsing, etc. Instead, **~100% of one CPU core, for 60 straight seconds, is consumed by nginx repeatedly re-posting the same request(s) to its internal posted-requests queue** (`ngx_http_post_request` appends a request to `c->data->posted_requests`; `ngx_http_run_posted_requests` then loops calling handlers on that list). Seeing virtually all self-time pinned in the *post* function itself (not the handlers it eventually calls) is the classic signature of a **livelock**: a request gets re-posted to itself (or a subrequest chain re-posts endlessly) without ever reaching completion.
+
+### How this explains every symptom we found so far
+
+| Earlier finding | Explained by this |
+|---|---|
+| Worker 29038 pegged at 41–43% CPU (~100% of 1 core) continuously | The busy loop in `ngx_http_post_request` never blocks/yields meaningfully — it just keeps re-queuing work |
+| ~10 MB/min linear heap growth, one giant 2.5GB `[anon]` region in `pmap` | The stuck request is **never finalized**, so its `r->pool` (and any subrequest pools chained under it) is never destroyed — every loop iteration that allocates anything (Lua VM state, cjson buffers, header buffers) leaks into that pool forever |
+| Sockets stuck in `CLOSE-WAIT` (fd 8, 19, 21, 22, 4 — some with non-zero Recv-Q for very long uptimes) | The request/connection tied to those sockets can't finish — nginx never calls `ngx_http_finalize_request`, so the connection is never cleanly closed even though the peer already closed |
+| Only **this one worker** ballooned while its 3 siblings stayed flat | Only this worker happened to get the specific request (or subrequest pattern) that triggers the loop — it's a **specific trigger condition**, not a blanket per-request leak |
+| Duplicate `content_by_lua_file set_appSecrets_multi.lua;` / `set_appSecrets.lua;` seen in `nginx -T` for what looks like the same location | Strong candidate trigger: when two content-phase handlers are registered for the same phase/location, or when a Lua content handler issues a subrequest (`ngx.location.capture`) that doesn't correctly finalize (`r->count` bookkeeping), nginx/ngx_http_lua_module has known bug patterns where the request keeps getting re-posted instead of completing — exactly matching `ngx_http_post_request` livelock |
+| Recurring OOM-kills roughly every 1–9 days, always killing "nginx" | Once a request hits this trigger, that worker is permanently stuck in the loop and leaking until OOM — happens whenever a specific (probably rare/edge-case) request pattern occurs |
+
+### Root cause (refined)
+This is **not a passive memory leak** — it's a **livelock bug in the request-posting logic**, most likely triggered by the Lua auth/secret-filter chain (`key.lua` → `set_appSecrets_multi.lua`/`set_appSecrets.lua` → `filter-key.lua`), where a subrequest or duplicate content-handler registration causes a request to be re-posted to `posted_requests` indefinitely instead of finalizing. The stuck request's memory pool grows unbounded on every loop iteration, its CPU core is pinned at 100%, and its sockets never close — until the accumulated RSS across the system triggers the kernel OOM killer, which kills that worker (temporarily "fixing" it until the same trigger recurs).
+
+### Recommended next steps
+1. **Get the actual stack, not just the flat symbol** — run `perf record` with `--call-graph dwarf` (or `fp`) instead of default, then `perf report --stdio -g` to see the **caller chain into `ngx_http_post_request`** (e.g., is it called from `ngx_http_lua_content_wev_handler`, `ngx_http_upstream_next`, or a subrequest-finalize path?). That pinpoints exactly which code path re-posts.
+2. Attach `gdb -p 29038` (safe, read-only) and run `bt` a few times a few seconds apart to see if the C stack is identical each time (confirms tight loop) and which nginx/module frame is looping.
+3. Review `set_appSecrets_multi.lua`/`set_appSecrets.lua`/`key.lua`/`filter-key.lua` for `ngx.location.capture`, `ngx.exec`, or multiple `content_by_lua*` registrations in the same location — and check the actual `nginx.conf`/`vhost` files (not just the collapsed `-T` grep) to confirm whether those two `content_by_lua_file` lines really are in the same `location` block (duplicate handler registration is a known trigger for posted-request mishandling).
+4. Get `tail -n 2000 error.log` from the actual stuck worker's timeframe (not yet provided) — look for repeated identical error/warn lines or `upstream timed out` right before the CPU/memory spike starts, which would confirm the specific request/upstream interaction that triggers the loop.
+5. As an immediate mitigation: enable a memory-based auto-restart for workers (`worker_shutdown_timeout`, or an external watchdog killing/restarting any worker whose RSS exceeds e.g. 1.5GB) so a stuck worker is recycled long before it OOMs the whole box.**99.68% of *self* time**, across the *entire 60-second* `perf record` window, is spent inside a single nginx core function: `ngx_http_post_request`. Everything else (kernel softirq, a long tail of unresolved LuaJIT JIT-compiled addresses at ~0.08% each) is noise.
+
+This is not "busy handling lots of requests" — real request processing would show time spread across `ngx_http_lua_*`, `SSL_read/write`, `recv`/`send` syscalls, JIT'd Lua code, cjson parsing, etc. Instead, **~100% of one CPU core, for 60 straight seconds, is consumed by nginx repeatedly re-posting the same request(s) to its internal posted-requests queue** (`ngx_http_post_request` appends a request to `c->data->posted_requests`; `ngx_http_run_posted_requests` then loops calling handlers on that list). Seeing virtually all self-time pinned in the *post* function itself (not the handlers it eventually calls) is the classic signature of a **livelock**: a request gets re-posted to itself (or a subrequest chain re-posts endlessly) without ever reaching completion.
+
+### How this explains every symptom we found so far
+
+| Earlier finding | Explained by this |
+|---|---|
+| Worker 29038 pegged at 41–43% CPU (~100% of 1 core) continuously | The busy loop in `ngx_http_post_request` never blocks/yields meaningfully — it just keeps re-queuing work |
+| ~10 MB/min linear heap growth, one giant 2.5GB `[anon]` region in `pmap` | The stuck request is **never finalized**, so its `r->pool` (and any subrequest pools chained under it) is never destroyed — every loop iteration that allocates anything (Lua VM state, cjson buffers, header buffers) leaks into that pool forever |
+| Sockets stuck in `CLOSE-WAIT` (fd 8, 19, 21, 22, 4 — some with non-zero Recv-Q for very long uptimes) | The request/connection tied to those sockets can't finish — nginx never calls `ngx_http_finalize_request`, so the connection is never cleanly closed even though the peer already closed |
+| Only **this one worker** ballooned while its 3 siblings stayed flat | Only this worker happened to get the specific request (or subrequest pattern) that triggers the loop — it's a **specific trigger condition**, not a blanket per-request leak |
+| Duplicate `content_by_lua_file set_appSecrets_multi.lua;` / `set_appSecrets.lua;` seen in `nginx -T` for what looks like the same location | Strong candidate trigger: when two content-phase handlers are registered for the same phase/location, or when a Lua content handler issues a subrequest (`ngx.location.capture`) that doesn't correctly finalize (`r->count` bookkeeping), nginx/ngx_http_lua_module has known bug patterns where the request keeps getting re-posted instead of completing — exactly matching `ngx_http_post_request` livelock |
+| Recurring OOM-kills roughly every 1–9 days, always killing "nginx" | Once a request hits this trigger, that worker is permanently stuck in the loop and leaking until OOM — happens whenever a specific (probably rare/edge-case) request pattern occurs |
+
+### Root cause (refined)
+This is **not a passive memory leak** — it's a **livelock bug in the request-posting logic**, most likely triggered by the Lua auth/secret-filter chain (`key.lua` → `set_appSecrets_multi.lua`/`set_appSecrets.lua` → `filter-key.lua`), where a subrequest or duplicate content-handler registration causes a request to be re-posted to `posted_requests` indefinitely instead of finalizing. The stuck request's memory pool grows unbounded on every loop iteration, its CPU core is pinned at 100%, and its sockets never close — until the accumulated RSS across the system triggers the kernel OOM killer, which kills that worker (temporarily "fixing" it until the same trigger recurs).
+
+### Recommended next steps
+1. **Get the actual stack, not just the flat symbol** — run `perf record` with `--call-graph dwarf` (or `fp`) instead of default, then `perf report --stdio -g` to see the **caller chain into `ngx_http_post_request`** (e.g., is it called from `ngx_http_lua_content_wev_handler`, `ngx_http_upstream_next`, or a subrequest-finalize path?). That pinpoints exactly which code path re-posts.
+2. Attach `gdb -p 29038` (safe, read-only) and run `bt` a few times a few seconds apart to see if the C stack is identical each time (confirms tight loop) and which nginx/module frame is looping.
+3. Review `set_appSecrets_multi.lua`/`set_appSecrets.lua`/`key.lua`/`filter-key.lua` for `ngx.location.capture`, `ngx.exec`, or multiple `content_by_lua*` registrations in the same location — and check the actual `nginx.conf`/`vhost` files (not just the collapsed `-T` grep) to confirm whether those two `content_by_lua_file` lines really are in the same `location` block (duplicate handler registration is a known trigger for posted-request mishandling).
+4. Get `tail -n 2000 error.log` from the actual stuck worker's timeframe (not yet provided) — look for repeated identical error/warn lines or `upstream timed out` right before the CPU/memory spike starts, which would confirm the specific request/upstream interaction that triggers the loop.
+5. As an immediate mitigation: enable a memory-based auto-restart for workers (`worker_shutdown_timeout`, or an external watchdog killing/restarting any worker whose RSS exceeds e.g. 1.5GB) so a stuck worker is recycled long before it OOMs the whole box.

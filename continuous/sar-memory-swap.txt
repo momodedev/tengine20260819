@@ -1,0 +1,109 @@
+Linux 3.10.0-1160.31.1.el7.x86_64 (ip-10-2-1-119.ec2.internal) 	08/19/2026 	_x86_64_	(4 CPU)
+
+05:47:27 AM  pswpin/s pswpout/s
+05:48:27 AM      0.08      0.00
+
+05:47:27 AM  pgpgin/s pgpgout/s   fault/s  majflt/s  pgfree/s pgscank/s pgscand/s pgsteal/s    %vmeff
+05:48:27 AM      2.33    157.73   3028.53      0.10   1335.78      0.00      0.00      0.00      0.00
+
+05:47:27 AM kbmemfree kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:48:27 AM    190824   7818212     97.62      2244   4186076   5401572     44.26   6297136    774428      1744
+
+05:47:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+05:48:27 AM   3619180    575120     13.71      8164      1.42
+
+05:48:27 AM  pswpin/s pswpout/s
+05:49:27 AM      0.00      0.00
+
+05:48:27 AM  pgpgin/s pgpgout/s   fault/s  majflt/s  pgfree/s pgscank/s pgscand/s pgsteal/s    %vmeff
+05:49:27 AM      0.00     81.50   1360.52      0.00    762.12      0.00      0.00      0.00      0.00
+
+05:48:27 AM kbmemfree kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:49:27 AM    180952   7828084     97.74      2244   4185044   5410012     44.33   6310172    771792       236
+
+05:48:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+05:49:27 AM   3619180    575120     13.71      8160      1.42
+
+05:49:27 AM  pswpin/s pswpout/s
+05:50:27 AM      0.00      0.00
+
+05:49:27 AM  pgpgin/s pgpgout/s   fault/s  majflt/s  pgfree/s pgscank/s pgscand/s pgsteal/s    %vmeff
+05:50:27 AM      0.00     55.17   2267.15      0.00   1043.63      0.00      0.00      0.00      0.00
+
+05:49:27 AM kbmemfree kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:50:27 AM    174208   7834828     97.82      2244   4183912   5415460     44.38   6321000    769296       188
+
+05:49:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+05:50:27 AM   3619180    575120     13.71      8160      1.42
+
+05:50:27 AM  pswpin/s pswpout/s
+05:51:27 AM      0.00      0.00
+
+05:50:27 AM  pgpgin/s pgpgout/s   fault/s  majflt/s  pgfree/s pgscank/s pgscand/s pgsteal/s    %vmeff
+05:51:27 AM      0.00     46.78   1397.72      0.00    770.85      0.00      0.00      0.00      0.00
+
+05:50:27 AM kbmemfree kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:51:27 AM    166864   7842172     97.92      2244   4182660   5422248     44.43   6332544    766892       676
+
+05:50:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+05:51:27 AM   3619180    575120     13.71      8156      1.42
+
+05:51:27 AM  pswpin/s pswpout/s
+05:52:27 AM      0.00      0.00
+
+05:51:27 AM  pgpgin/s pgpgout/s   fault/s  majflt/s  pgfree/s pgscank/s pgscand/s pgsteal/s    %vmeff
+05:52:27 AM      0.00     64.15   2126.63      0.00    994.40      0.00      0.00      0.00      0.00
+
+05:51:27 AM kbmemfree kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:52:27 AM    159180   7849856     98.01      2244   4181148   5429044     44.49   6344300    764212       128
+
+05:51:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+05:52:27 AM   3619180    575120     13.71      8148      1.42
+
+05:52:27 AM  pswpin/s pswpout/s
+05:53:27 AM      0.13      0.00
+
+05:52:27 AM  pgpgin/s pgpgout/s   fault/s  majflt/s  pgfree/s pgscank/s pgscand/s pgsteal/s    %vmeff
+05:53:27 AM      0.53     53.57   1337.12      0.03    733.32      0.00      0.00      0.00      0.00
+
+05:52:27 AM kbmemfree kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:53:27 AM    149460   7859576     98.13      2244   4179584   5437452     44.56   6357076    761672       112
+
+05:52:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+05:53:27 AM   3619180    575120     13.71      8172      1.42
+
+05:53:27 AM  pswpin/s pswpout/s
+05:54:27 AM      0.03      5.98
+
+05:53:27 AM  pgpgin/s pgpgout/s   fault/s  majflt/s  pgfree/s pgscank/s pgscand/s pgsteal/s    %vmeff
+05:54:27 AM    105.73     78.23   2200.73      0.37   1209.63    195.32      0.00    189.27     96.90
+
+05:53:27 AM kbmemfree kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:54:27 AM    180884   7828152     97.74      2244   4139408   5444072     44.61   6020624   1068112       124
+
+05:53:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+05:54:27 AM   3618132    576168     13.74      8064      1.40
+
+05:54:27 AM  pswpin/s pswpout/s
+05:55:27 AM      0.02      0.00
+
+05:54:27 AM  pgpgin/s pgpgout/s   fault/s  majflt/s  pgfree/s pgscank/s pgscand/s pgsteal/s    %vmeff
+05:55:27 AM     12.93     53.23   1289.63      0.18    703.33      0.00      0.00      0.00      0.00
+
+05:54:27 AM kbmemfree kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:55:27 AM    172732   7836304     97.84      2244   4138476   5451380     44.67   6034500   1064500        92
+
+05:54:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+05:55:27 AM   3618132    576168     13.74      8068      1.40
+
+05:55:27 AM  pswpin/s pswpout/s
+05:56:27 AM      0.03      0.00
+
+05:55:27 AM  pgpgin/s pgpgout/s   fault/s  majflt/s  pgfree/s pgscank/s pgscand/s pgsteal/s    %vmeff
+05:56:27 AM      0.20     53.33   2132.68      0.03   1007.70      0.00      0.00      0.00      0.00
+
+05:55:27 AM kbmemfree kbmemused  %memused kbbuffers  kbcached  kbcommit   %commit  kbactive   kbinact   kbdirty
+05:56:27 AM    163888   7845148     97.95      2244   4137520   5460776     44.75   6046724   1061788       112
+
+05:55:27 AM kbswpfree kbswpused  %swpused  kbswpcad   %swpcad
+05:56:27 AM   3618132    576168     13.74      8072      1.40

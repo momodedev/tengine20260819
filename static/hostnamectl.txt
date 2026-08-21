@@ -1,0 +1,11 @@
+$ hostnamectl
+   Static hostname: ip-10-2-1-119.ec2.internal
+         Icon name: computer-vm
+           Chassis: vm
+        Machine ID: b30d0f2110ac3807b210c19ede3ce88f
+           Boot ID: 666bd831905d4cefb616896cda05af35
+    Virtualization: microsoft
+  Operating System: CentOS Linux 7 (Core)
+       CPE OS Name: cpe:/o:centos:centos:7
+            Kernel: Linux 3.10.0-1160.31.1.el7.x86_64
+      Architecture: x86-64

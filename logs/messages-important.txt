@@ -1,0 +1,78 @@
+$ bash -o pipefail -c grep\ -hEin\ \'oom-killer\|out\ of\ memory\|killed\ process\|segfault\|hung\ task\|blocked\ for\ more\ than\|I/O\ error\|EXT4-fs\ error\|XFS.\*error\|storvsc.\*error\|scsi.\*error\'\ /var/log/messages\*\ 2\>/dev/null\ \|\|\ true
+1522:Aug 19 05:47:24 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+6710:Jul 10 02:00:16 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+6858:Jul 10 02:00:25 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+6863:Jul 10 02:00:25 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7192:Jul 10 02:05:30 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7193:Jul 10 02:05:30 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7208:Jul 10 02:05:30 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7209:Jul 10 02:05:30 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7223:Jul 10 02:05:30 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7224:Jul 10 02:05:30 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7270:Jul 10 02:05:31 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7272:Jul 10 02:05:31 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7273:Jul 10 02:05:32 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7274:Jul 10 02:05:32 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7297:Jul 10 02:05:42 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7298:Jul 10 02:05:42 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7485:Jul 10 02:20:33 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7486:Jul 10 02:20:33 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7903:Jul 10 02:35:33 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+7904:Jul 10 02:35:33 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+8058:Jul 10 02:50:33 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+8059:Jul 10 02:50:33 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+8212:Jul 10 03:05:34 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+8213:Jul 10 03:05:34 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+83:Jul 10 03:20:35 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+84:Jul 10 03:20:35 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+237:Jul 10 03:35:35 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+238:Jul 10 03:35:35 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+392:Jul 10 03:50:36 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+393:Jul 10 03:50:36 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+548:Jul 10 04:05:36 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+549:Jul 10 04:05:36 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+703:Jul 10 04:20:37 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+704:Jul 10 04:20:37 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+860:Jul 10 04:35:37 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+861:Jul 10 04:35:37 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+1016:Jul 10 04:50:38 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+1017:Jul 10 04:50:38 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+1170:Jul 10 05:05:38 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+1171:Jul 10 05:05:38 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+1329:Jul 10 05:20:39 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+1330:Jul 10 05:20:39 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+1375:Jul 10 05:24:56 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+1376:Jul 10 05:24:56 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+2214:Jul 10 05:29:01 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+2390:Jul 10 05:29:08 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+2391:Jul 10 05:29:08 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+3020:Jul 10 05:29:49 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+3199:Jul 10 05:29:55 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+3200:Jul 10 05:29:56 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+4621:Jul 15 08:57:32 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+4800:Jul 15 08:57:37 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+4801:Jul 15 08:57:37 ip-10-2-1-119 kernel: blk_update_request: I/O error, dev fd0, sector 0
+4783:Jul 23 11:26:38 ip-10-2-1-119 kernel: systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+4893:Jul 23 11:26:38 ip-10-2-1-119 kernel: Out of memory: Kill process 19296 (nginx) score 786 or sacrifice child
+4894:Jul 23 11:26:38 ip-10-2-1-119 kernel: Killed process 19296 (nginx), UID 0, total-vm:10474460kB, anon-rss:6576012kB, file-rss:336kB, shmem-rss:9996kB
+12926:Jul 25 00:42:34 ip-10-2-1-119 kernel: python invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+13040:Jul 25 00:42:35 ip-10-2-1-119 kernel: Out of memory: Kill process 19295 (nginx) score 683 or sacrifice child
+13041:Jul 25 00:42:35 ip-10-2-1-119 kernel: Killed process 19295 (nginx), UID 0, total-vm:9179740kB, anon-rss:5767324kB, file-rss:0kB, shmem-rss:12752kB
+12997:Aug  1 00:54:47 ip-10-2-1-119 kernel: systemd invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+13112:Aug  1 00:54:48 ip-10-2-1-119 kernel: Out of memory: Kill process 19293 (nginx) score 683 or sacrifice child
+13113:Aug  1 00:54:48 ip-10-2-1-119 kernel: Killed process 19293 (nginx), UID 0, total-vm:9182180kB, anon-rss:5783588kB, file-rss:0kB, shmem-rss:9460kB
+12234:Aug  4 23:18:17 ip-10-2-1-119 kernel: local invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+12346:Aug  4 23:18:18 ip-10-2-1-119 kernel: Out of memory: Kill process 20048 (nginx) score 660 or sacrifice child
+12347:Aug  4 23:18:18 ip-10-2-1-119 kernel: Killed process 20048 (nginx), UID 0, total-vm:8882296kB, anon-rss:5745508kB, file-rss:32kB, shmem-rss:21792kB
+12368:Aug  5 23:32:12 ip-10-2-1-119 kernel: kthreadd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+12475:Aug  5 23:32:12 ip-10-2-1-119 kernel: Out of memory: Kill process 7570 (nginx) score 667 or sacrifice child
+12476:Aug  5 23:32:12 ip-10-2-1-119 kernel: Killed process 7570 (nginx), UID 0, total-vm:8947180kB, anon-rss:5580236kB, file-rss:140kB, shmem-rss:43928kB
+12386:Aug  9 23:36:03 ip-10-2-1-119 kernel: gdbus invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+12501:Aug  9 23:36:03 ip-10-2-1-119 kernel: Out of memory: Kill process 10290 (nginx) score 663 or sacrifice child
+12502:Aug  9 23:36:03 ip-10-2-1-119 kernel: Killed process 10290 (nginx), UID 0, total-vm:8939796kB, anon-rss:5720296kB, file-rss:264kB, shmem-rss:10276kB
+12416:Aug 17 23:32:38 ip-10-2-1-119 kernel: titanagent invoked oom-killer: gfp_mask=0x201da, order=0, oom_score_adj=0
+12529:Aug 17 23:32:38 ip-10-2-1-119 kernel: Out of memory: Kill process 31676 (nginx) score 661 or sacrifice child
+12530:Aug 17 23:32:38 ip-10-2-1-119 kernel: Killed process 31676 (nginx), UID 0, total-vm:8897284kB, anon-rss:5722136kB, file-rss:0kB, shmem-rss:24332kB
+12101:Aug 18 23:26:06 ip-10-2-1-119 kernel: systemd invoked oom-killer: gfp_mask=0x3000d0, order=2, oom_score_adj=0
+12205:Aug 18 23:26:06 ip-10-2-1-119 kernel: Out of memory: Kill process 13149 (nginx) score 665 or sacrifice child
+12206:Aug 18 23:26:06 ip-10-2-1-119 kernel: Killed process 13149 (nginx), UID 0, total-vm:8895624kB, anon-rss:5592612kB, file-rss:28kB, shmem-rss:69920kB

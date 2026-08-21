@@ -1,0 +1,6 @@
+$ pvs -a -o +devices
+  PV         VG   Fmt  Attr PSize   PFree   Devices    
+  /dev/sda1            ---       0       0             
+  /dev/sdb   hwvg lvm2 a--  <50.00g      0  /dev/sdb(0)
+  /dev/sdc   hwvg lvm2 a--  <50.00g 116.00m /dev/sdc(0)
+  /dev/sdc   hwvg lvm2 a--  <50.00g 116.00m            

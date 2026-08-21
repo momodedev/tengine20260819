@@ -1,0 +1,10 @@
+pcre-8.32-17.el7.x86_64
+pcre-devel-8.32-17.el7.x86_64
+sysstat-10.1.5-19.el7.x86_64
+openssl-1.0.2k-21.el7_9.x86_64
+openssl-libs-1.0.2k-21.el7_9.x86_64
+lua-5.1.4-15.el7.x86_64
+zabbix-release-3.4-2.el7.noarch
+zabbix-agent-3.4.15-1.el7.x86_64
+openssl-devel-1.0.2k-21.el7_9.x86_64
+amazon-cloudwatch-agent-1.247349.0b251399-1.x86_64

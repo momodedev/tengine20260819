@@ -1,0 +1,8 @@
+$ cat /proc/29038/io
+rchar: 568291521
+wchar: 1832858607
+syscr: 1521788
+syscw: 3880766
+read_bytes: 487424
+write_bytes: 2295914496
+cancelled_write_bytes: 1760890880

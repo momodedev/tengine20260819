@@ -1,0 +1,12 @@
+$ ss -s
+Total: 287 (kernel 919)
+TCP:   28 (estab 9, closed 1, orphaned 0, synrecv 0, timewait 0/0), ports 0
+
+Transport Total     IP        IPv6
+*	  919       -         -        
+RAW	  0         0         0        
+UDP	  12        9         3        
+TCP	  27        23        4        
+INET	  39        32        7        
+FRAG	  0         0         0        
+
